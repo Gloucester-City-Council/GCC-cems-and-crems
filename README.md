@@ -1,23 +1,111 @@
 # GCC-cems-and-crems
-Bereavement services website
 
+Gloucester Bereavement Services website: Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery.
 
-Gloucester Bereavement Services (crematorium and cemeteries) website. It is a static site with no build step.
+The site is plain HTML. Every page is its own `index.html` file in its own folder, and all pages share one stylesheet and one script. There is no build step, framework or database. Edit a page by editing its HTML file.
 
 ## Running it locally
 
     python3 -m http.server 8000
 
-Then open http://localhost:8000.
+Then open http://localhost:8000. Use a local server rather than opening the files directly, because the links point at folders (`fees/`), not files.
 
 ## What is where
 
 | Path | Contents |
 | --- | --- |
-| `index.html` | Page layout, styles and the content of every page |
+| `index.html` | Home page |
+| `arranging-a-funeral/`, `cremation/`, `burials/`, `memorials/`, `visiting-us/`, `support/`, `fees/`, `funeral-directors/`, `gallery/` | One folder per section. The section's own page is the folder's `index.html`. Each page in the section has a folder inside it. |
+| `contact/`, `accessibility/`, `forms/`, `search/` | Contact, accessibility statement, forms and search pages |
+| `forms/` | The forms page (`forms/index.html`) and the Word and PDF forms it links to |
+| `404.html` | "Page not found", shown by GitHub Pages for any address that doesn't exist |
+| `assets/site.css` | All styles |
+| `assets/site.js` | Menus, display settings, photo viewer and search |
+| `assets/settings.js` | Applies saved display settings before a page is drawn |
 | `img/` | Photos and logo |
-| `forms/` | Downloadable forms and documents |
-| `fonts/` | Web fonts |
-| `js/` | React 18.3.1 and the page runtime |
+| `fonts/` | Newsreader and Work Sans |
+| `sitemap.xml` | Every page address, for search engines |
+| `.nojekyll` | Tells GitHub Pages to publish the files as they are |
 
-The files were unpacked from a single-file offline export of the design. Maps load from Google, so they need an internet connection.
+## Page addresses
+
+Addresses follow the main menu, two levels at most. For example:
+
+- `/cremation/` is the Cremation page
+- `/cremation/collecting-ashes/` is a page in that section
+- `/fees/cremation/` is the cremation fees page
+
+The old site used addresses like `#/fees`. The home page sends those straight to the new address, so old links and bookmarks still work.
+
+## Editing a page
+
+Open the page's `index.html`. The content you will usually change sits between `<main id="main" tabindex="-1">` and `</main>`:
+
+- the breadcrumb trail (`<nav class="breadcrumbs">`)
+- the page title (`<h1 class="h1">`) and the sentence under it (`<p class="lede">`)
+- the sections, one `<div class="section">` for each `<h2>`
+- the contact box and related pages in `<aside class="sidebar">`
+
+If you change the page title, also change the `<title>` in the `<head>` and the `<meta name="description">`, which is the summary search engines show.
+
+If you add, remove or rename an `<h2>`, update both "On this page" lists. They appear twice: `otp--top` is shown on small screens and `otp--side` on large ones. Each link points at the heading's `id`.
+
+### Building blocks
+
+Copy an existing example from another page rather than writing these from scratch.
+
+| What | Markup |
+| --- | --- |
+| Paragraph | `<p>` |
+| Bulleted list | `<ul class="list">` |
+| Highlighted note | `<div class="note">` |
+| Button-style link | `<p class="cta"><a class="button">` |
+| List of links with a description and file size | `<ul class="link-list">` with `<a class="link-row">` |
+| Large links to other pages | `<ul class="cards">` with `<a class="card-link">` |
+| Fee table | `<table class="table table--fees">`, always with a `<caption>` |
+| Table with more than two columns | `<table class="table table--grid">` inside `<div class="table-wrap table-scroll" role="region" tabindex="0" aria-labelledby="...">` so it scrolls on small screens |
+| Products with photos and prices | `<ul class="items">` with `<li class="item">` |
+| Photo with caption | `<figure class="figure">` |
+| Photo gallery | `<ul class="gallery">` with `<a class="gallery-item">` linking to the full-size photo |
+| Map | `<div class="map">` |
+
+Write phone numbers as links (`<a class="tel" href="tel:01452396902">01452 396 902</a>`) and email addresses as `mailto:` links. Every image needs `alt` text that describes it, and `width` and `height` set to the image's real size.
+
+## Adding a page
+
+1. Copy the folder of a similar page and rename it. Keep folder names lower case, with hyphens between words.
+2. Edit the copy: `<title>`, `<meta name="description">`, breadcrumbs, `<h1>`, lede and content.
+3. Check the `../` at the start of every link and stylesheet path. The number of `../` must match how many folders deep the page is.
+4. Link to the new page from its section page. If it belongs in the main menu or footer, see the next section.
+5. Add it to the "All pages" list on `search/index.html`, or the site search won't find it. Search reads the pages in that list.
+6. Add its address to `sitemap.xml`.
+
+## Changing the menu, header or footer
+
+The header, main menu, footer and display settings panel are copied into every page. To change them, make the same change in every `index.html` and in `404.html`. Use find and replace across the folder, then check a few pages at different depths.
+
+`404.html` uses addresses that start with `/GCC-cems-and-crems/`, because GitHub Pages can show it at any address. If the site moves to another web address, change those paths.
+
+## Without JavaScript
+
+Every page works without JavaScript:
+
+- **Menu:** the main menu items are ordinary links to the section pages.
+- **Photos:** each photo opens as an image file.
+- **Search:** the search page lists every page.
+
+With JavaScript, the menu items open dropdowns, photos open in a viewer, and search shows results.
+
+## Display settings
+
+The round button at the bottom left of every page opens the display settings: text size (up to 150%) and high contrast. Choices are saved in the browser and carried from page to page. All font sizes in `assets/site.css` are in `rem`, so the text size setting and the browser's own text size both scale the whole page.
+
+## Accessibility
+
+`ACCESSIBILITY-CHANGES.md` lists what an audit of the old site found and what this version has fixed.
+
+## Not done yet
+
+- **Photos:** several are much larger than they need to be. Four of them are PNG files totalling 6.8MB.
+- **Maps:** the Google Maps embeds load as soon as a page opens, before any cookie choice.
+- **Accessibility statement:** it doesn't yet have the sections the accessibility regulations require.

@@ -6,6 +6,32 @@ Scope: the home page only (`#/`). The other pages in the site have not been audi
 
 The main problem is keyboard focus. Of the 56 items a keyboard user can tab to on the home page, 31 show no visible focus. They sit on the dark green header, venues band and footer, and the focus outline is the same dark green. The two changes under "Must fix" are the ones to make before go-live.
 
+## Status after the rebuild as plain HTML pages
+
+The site has since been rebuilt as one HTML page per folder. The old single-file `index.html` that the line numbers below refer to has been replaced. All six changes are in the new version:
+
+| Change | Status |
+|---|---|
+| 1. Focus on dark green surfaces | Fixed. The header, venues band and footer carry the class `dark`, and focused items on them get a yellow outline (`assets/site.css`). The white dropdown panels keep the dark outline. |
+| 2. Accessibility tools panel order | Fixed. The panel now comes after its button, focus moves into it when it opens, and Escape closes it and returns focus to the button. The panel is now called "Display settings" and keeps text size and high contrast only. |
+| 3. Menu `aria-controls` | Fixed. The dropdown panels are always in the page, hidden with the `hidden` attribute until opened. |
+| 4. Content outside page regions | Fixed. The utility bar is inside `<header>` and Back to top is inside `<main>`. |
+| 5. Phone numbers that can't be tapped | Fixed. Every phone number and email address in the text is a link. On the venue cards, the link is on the heading, so the Mulberry Room number can be tapped on its own. |
+| 6. Naming The Arbor | Done. A line under "Two spaces on site at Coney Hill" says both rooms are in The Arbor. |
+
+**Checks on the rebuilt site (all 50 pages):**
+- axe-core found no WCAG 2.2 A or AA violations.
+- Every link, anchor and image resolves.
+- The HTML validates (html-validate, recommended rules).
+- At 320px no tested page scrolls sideways. The 4-column table on "Types of cremation service" scrolls inside its own box.
+- Focus is visible on every tab stop of the home page.
+
+**Still open:**
+- The accessibility statement still needs the legally required sections from the model statement: compliance status, non-accessible content, the enforcement procedure and the date it was prepared.
+- Screen reader testing.
+- Windows high contrast mode.
+- The Google Maps embeds load before any cookie choice.
+
 ## How it was tested
 
 - The page was fetched with the Web-get MCP and rendered in headless Chrome. React 18.3.1 and the Newsreader and Work Sans fonts were served from local copies.
