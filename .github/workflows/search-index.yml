@@ -1,6 +1,7 @@
 name: Build search index
 
-# Rebuilds pagefind/ (the search index) and rag/ (page text in chunks) from the pages,
+# Rebuilds the page metadata (JSON-LD, Open Graph, Markdown copies, llms.txt, graph.jsonld),
+# pagefind/ (the search index) and rag/ (page text in chunks) from the pages,
 # and commits them back to the same branch if they changed.
 # It only runs on the branches listed here. It never pushes to a different branch.
 
@@ -10,6 +11,10 @@ on:
     paths-ignore:
       - "pagefind/**"
       - "rag/**"
+      - "llms.txt"
+      - "llms-full.txt"
+      - "graph.jsonld"
+      - "**/index.html.md"
   workflow_dispatch: {}
 
 permissions:
@@ -32,13 +37,15 @@ jobs:
       - name: Install dependencies
         run: npm ci --ignore-scripts
 
-      - name: Build search index and page chunks
-        run: npm run build:search
+      - name: Build metadata, search index and page chunks
+        run: npm run build
 
       - name: Check the output exists
         run: |
           test -f pagefind/pagefind.js || (echo "Missing pagefind/pagefind.js" && exit 1)
           test -s rag/chunks.jsonl || (echo "Missing rag/chunks.jsonl" && exit 1)
+          test -s llms.txt || (echo "Missing llms.txt" && exit 1)
+          test -s graph.jsonld || (echo "Missing graph.jsonld" && exit 1)
 
       - name: Commit changes to this branch
         env:
@@ -46,10 +53,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pagefind rag
+          git add pagefind rag llms.txt llms-full.txt graph.jsonld ':(glob)**/*.html' ':(glob)**/index.html.md'
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: update search index and page chunks"
+          git commit -m "chore: update metadata, search index and page chunks"
           git push origin "HEAD:${BRANCH}"

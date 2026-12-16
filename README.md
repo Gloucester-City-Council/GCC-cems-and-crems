@@ -27,8 +27,11 @@ Then open http://localhost:8000. Use a local server rather than opening the file
 | `sitemap.xml` | Every page address, for search engines |
 | `pagefind/` | The search index. Built by `npm run build:search`. Do not edit by hand |
 | `rag/` | The same page text cut into chunks (`chunks.jsonl`) and a page list (`pages.json`), for AI retrieval. Built by the same command |
-| `scripts/build-search.mjs`, `rag.config.json`, `package.json` | The search build and its settings |
-| `.github/workflows/search-index.yml` | Rebuilds the search index when pages change |
+| `index.html.md` in every page folder | The page as Markdown, for AI tools. Built by `npm run build:meta`. Do not edit by hand |
+| `llms.txt`, `llms-full.txt`, `graph.jsonld` | A map of the site for AI tools, every page in one Markdown file, and all the structured data in one file. Built by the same command |
+| `metadata.config.json` | Facts for the structured data that a page can't hold as data: positions, opening times as times, contact points |
+| `scripts/build-search.mjs`, `scripts/build-meta.mjs`, `rag.config.json`, `package.json` | The search and metadata builds and their settings |
+| `.github/workflows/search-index.yml` | Rebuilds the metadata and search index when pages change |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |
 
 ## Page addresses
@@ -78,11 +81,12 @@ Write phone numbers as links (`<a class="tel" href="tel:01452396902">01452 396 9
 ## Adding a page
 
 1. Copy the folder of a similar page and rename it. Keep folder names lower case, with hyphens between words.
-2. Edit the copy: `<title>`, `<meta name="description">`, breadcrumbs, `<h1>`, lede and content.
+2. Edit the copy: `<title>`, `<meta name="description">`, breadcrumbs, `<h1>`, lede and content. Give every page its own description. Leave the block between `<!-- metadata` and `<!-- /metadata -->` alone: the build rewrites it.
 3. Check the `../` at the start of every link and stylesheet path. The number of `../` must match how many folders deep the page is.
 4. Link to the new page from its section page. If it belongs in the main menu or footer, see the next section.
 5. Add it to the "All pages" list on `search/index.html`. That list is what people see when search finds nothing, or when JavaScript is off. Search itself finds the page without it, after the next index build.
 6. Add its address to `sitemap.xml`.
+7. Run `npm run build`, or push and let the workflow do it. This adds the page's metadata, its Markdown copy and its entry in `llms.txt`.
 
 ## Changing the menu, header or footer
 
@@ -94,18 +98,52 @@ The header, main menu, footer and display settings panel are copied into every p
 
 The search page asks Pagefind, a search index built from the finished pages. The index reads only the `<main>` part of each page, so the menu and footer never show up in results. Short pages and short sections are indexed in full.
 
-**Rebuilding.** When a page changes and the change is pushed to `main`, the workflow in `.github/workflows/search-index.yml` rebuilds `pagefind/` and `rag/` and commits them. To rebuild by hand:
+**Rebuilding.** When a page changes and the change is pushed to `main`, the workflow in `.github/workflows/search-index.yml` rebuilds the metadata, `pagefind/` and `rag/` and commits them. To rebuild by hand:
 
 ```
 npm install
-npm run build:search
+npm run build
 ```
 
-Commit the changed `pagefind/` and `rag/` files with your page change. The search page does not show new text until the index is rebuilt.
+Commit the changed files with your page change. The search page does not show new text until the index is rebuilt.
 
 **Words people use that the pages don't.** The list near the top of the search script in `assets/site.js` (called `SYN`) points a word at a page. For example "died" points at the page called "When someone dies". Add a word there when a search that should work doesn't. Each entry names a page by the `data-key` of its link in the "All pages" list on `search/index.html`.
 
 **Page text for AI.** `rag/chunks.jsonl` holds the page text in chunks of up to about 450 tokens, split at headings. Each record has the page address, a link to the nearest heading, and the text. Change `baseUrl` in `rag.config.json` when the site moves to its live address, then rebuild.
+
+## Metadata for search engines and AI
+
+`npm run build:meta` (part of `npm run build`) adds a block to the `<head>` of every page and writes the files AI tools look for.
+
+**In each page:**
+
+- a canonical link, the page's one true address
+- Open Graph tags, which set the title, description and photo shown when the page is shared
+- a link to the page as Markdown (`index.html.md` in the same folder)
+- schema.org JSON-LD: one `@graph` that links the page to the site, the organisation, its places, services and events. Nodes share `@id`s across pages, so they join up into one graph.
+
+**What the graph holds:**
+
+| Node | Where it comes from |
+| --- | --- |
+| The page: type, name, description, sections with links to each heading, related pages, main photo, breadcrumb trail | The page itself |
+| Every fee as an `Offer` with price, VAT and the dates it applies | The fee tables and the "These fees apply from ... to ..." sentence on each fee page |
+| Photos in a gallery, with caption and description | The gallery on the page |
+| Gloucester Bereavement Services, with its contact points and office hours, as part of Gloucester City Council | `metadata.config.json` |
+| The crematorium and cemeteries, The Arbor and the Willows Tea Room, with address, position and opening times | `metadata.config.json` |
+| Cremation, burial, memorials and public health funerals as services | `metadata.config.json` |
+| The weekly bereavement coffee morning | `metadata.config.json`, with the description taken from the What's on page |
+
+**Keeping it true.** The build checks every phone number, email address, postcode and opening time in `metadata.config.json` against the text of the page it names. If one has changed on the page and not in the config, the build stops and says which. Fix the config, or the page, and run it again. Positions are postcode centres and must be in Gloucester.
+
+**For AI tools:**
+
+- `llms.txt` lists every page with its description, grouped by section, plus key facts (office phone and hours, address, the dates the fees apply). It follows the format at llmstxt.org.
+- `llms-full.txt` is every page as Markdown in one file.
+- `graph.jsonld` is the structured data from every page merged into one file.
+- `rag/chunks.jsonl` is the page text in chunks, for retrieval (see Search).
+
+**Moving to the live address.** Change `baseUrl` in `rag.config.json`, then run `npm run build`. Canonical links, Open Graph, the graph, `llms.txt` and the chunks all take their addresses from it. On the live domain, `llms.txt` should sit at the root of the site.
 
 ## Without JavaScript
 
@@ -127,8 +165,6 @@ The round button at the bottom left of every page opens the display settings: te
 
 ## Not done yet
 
-- **Photos:** several are much larger than they need to be. Four of them are PNG files totalling 6.8MB.
-- **Maps:** the Google Maps embeds load as soon as a page opens, before any cookie choice.
 - **Accessibility statement:** it doesn't yet have the sections the accessibility regulations require.
 
 ## Security

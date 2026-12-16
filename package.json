@@ -2,12 +2,16 @@
   "name": "gcc-bereavement-services-site",
   "private": true,
   "type": "module",
-  "description": "Build step for the search index. The site itself is plain HTML and needs no build to run.",
+  "description": "Build steps for the search index and the machine-readable metadata. The site itself is plain HTML and needs no build to run.",
   "scripts": {
+    "build": "npm run build:meta && npm run build:search",
+    "build:meta": "node scripts/build-meta.mjs",
     "build:search": "node scripts/build-search.mjs"
   },
   "devDependencies": {
     "jsdom": "^24.1.0",
-    "pagefind": "^1.3.0"
+    "pagefind": "^1.3.0",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2"
   }
 }

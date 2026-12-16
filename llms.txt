@@ -1,0 +1,94 @@
+# Gloucester Bereavement Services
+
+> Gloucester City Council's bereavement services. We run Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. This site explains arranging a funeral, cremation, burial, memorials, fees, forms, visiting the sites and support after a death.
+
+Key facts, taken from the pages linked below:
+
+- Office: 01452 396 902, Monday to Friday, 9am to 4:30pm. Email crematorium@gloucester.gov.uk.
+- Address: Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.
+- Gloucester Crematorium and Coney Hill Cemetery grounds: open every day, 7am to 7pm.
+- Fees: Prices on this site apply from 1 April 2026 to 31 March 2027.
+- Every page is also available as Markdown by adding index.html.md to its address. Structured data (schema.org JSON-LD) is in each page and merged in graph.jsonld.
+
+## Arranging a funeral
+
+- [Arranging a funeral](https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/index.html.md): There is no rush. Most families work through this with a funeral director, who will contact us on your behalf. This page sets out the steps and the choices you will be asked to make.
+- [What to do when someone dies](https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/index.html.md): What happens next depends on where the person died. This page covers registering the death, the coroner, and who to tell.
+- [When a baby dies](https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/index.html.md): We are so sorry for your loss. This page explains what happens when a baby is cremated at Gloucester Crematorium or buried in one of our cemeteries, and the choices you can make.
+- [Deaths abroad and repatriation](https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/index.html.md): Losing someone can feel even harder when it happens outside the UK, or when they need to be taken to another country. This page takes you through the steps in order.
+- [Help with funeral costs](https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/index.html.md): You may be able to get help to pay for a funeral if you are on a low income or the person who died was a child.
+- [Public health funerals](https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/index.html.md): If someone dies in Gloucester and nobody is making suitable arrangements for their funeral, the council must arrange a cremation or burial. This is sometimes called a national assistance funeral or a welfare funeral.
+
+## Cremation
+
+- [Cremation](https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/index.html.md): Gloucester Crematorium is at Coney Hill, set in more than 65 acres planted with cherry and rose trees. The chapel seats 120 people.
+- [Types of cremation service](https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/index.html.md): We offer five types of cremation service, from a direct cremation with no service to a double length service in the chapel.
+- [Webcasts and tributes](https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/index.html.md): Every service in our chapel includes the Obitus music library. You can also add photo tributes, a live webcast for people who cannot be there, and keepsake copies.
+- [Collecting ashes](https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/index.html.md): After a cremation, the ashes are kept safely at the crematorium until you tell us what you would like to do. This page explains how to collect them.
+- [Scattering and burying ashes](https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/index.html.md): You can ask us to scatter or bury ashes in our grounds at Coney Hill, or bury them in a grave or memorial.
+
+## Burials
+
+- [Burials and choosing a grave](https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/index.html.md): Choosing a grave is an important decision. Each type of grave gives you different choices about memorials, upkeep and personal touches.
+- [Woodland burial ground](https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/index.html.md): A lasting legacy in nature. Our woodland burial ground is a permanent protected habitat, created so that wildlife can flourish and families have a peaceful, natural place of remembrance.
+- [Exhumation](https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/index.html.md): An exhumation is the removal of human remains or cremated remains from their place of burial or interment. Exhumations are uncommon and are only permitted in exceptional circumstances.
+
+## Memorials
+
+- [Choosing a memorial](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/index.html.md): We offer a wide range of memorials at Gloucester Crematorium. They last for 20 years, 50 years or a lifetime.
+- [Plaques](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/index.html.md): A plaque in one of our gardens, for 20 years. We write to you when the 20 years end and offer to renew it.
+- [Rose trees and tree plaques](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/index.html.md): A rose tree, shrub or bush in our rose gardens with a plaque beside it, for 20 years. We write to you when the 20 years end and offer to renew it.
+- [Memorial benches](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/index.html.md): A permanent bench where you can sit and remember a loved one.
+- [50 year memorials](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/50-year-memorials/index.html.md): A memorial that lasts for 50 years: two sets of ashes in a niche below ground in Oak Court Gardens, under a granite tablet with your inscription.
+- [Lifelong memorials](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/index.html.md): A memorial that is kept forever at Gloucester Crematorium.
+- [Renewing a 20 year memorial](https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/index.html.md): Many of our memorials last for 20 years. When that time ends, you can renew the memorial for another 20 years.
+
+## Fees and forms
+
+- [Fees and charges](https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/index.html.md): Cremation, burial and memorial fees at Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery, and how to pay.
+- [Burial fees](https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/burial/index.html.md): Fees for burial rights, interments, burying ashes, memorial permits, grave maintenance and family history records, with prices for residents and non-residents.
+- [Cremation fees](https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/index.html.md): Fees for cremation services, ashes and caskets, and music, photo tributes and webcasts at Gloucester Crematorium, and how to pay.
+- [Memorial fees](https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/memorials/index.html.md): Fees for plaques, benches, trees and roses, renewing a 20 year memorial, lifelong memorials, keepsakes and urns.
+- [Forms and documents](https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/index.html.md): Forms to download and complete for cremations, burials and memorials. Your funeral director will usually complete the cremation and burial forms for you.
+
+## Visiting us
+
+- [Visiting us](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/index.html.md): Opening times, how to find us, looking after a grave and searching our records.
+- [The Arbor](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/index.html.md): The Arbor is made up of two hospitality suites, the Mulberry Room and the Willows Tea Room. Both are a short walk from the chapel, in the grounds at Coney Hill.
+- [What's on](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/index.html.md): Everything on this page is free and open to all. You do not need to book, and you do not need to tell us you are coming.
+- [Caring for a grave](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/index.html.md): We maintain the grounds of both Coney Hill Cemetery and Gloucester Old Cemetery so they stay peaceful places of remembrance. The care of an individual grave is the responsibility of the grave owner.
+- [Cemetery rules](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/index.html.md): These rules apply at Coney Hill Cemetery and Gloucester Old Cemetery on Tredworth Road. They keep graves safe and the grounds easy to maintain.
+- [Regulations and your rights](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/index.html.md): Balancing personal choice with safe and respectful spaces. Regulations help us keep our cemeteries and crematorium grounds safe, attractive and accessible for everyone who visits.
+- [Family history](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/family-history/index.html.md): Researching your family history can be a valuable connection to past generations. We hold burial and cremation records for Gloucester, and you are welcome to search them.
+- [War graves](https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/index.html.md): Gloucester Old Cemetery holds 254 Commonwealth war graves, and there are 8 at Coney Hill Cemetery. You are welcome to visit them.
+
+## Support after a death
+
+- [Support after a death](https://gloucester-city-council.github.io/GCC-cems-and-crems/support/index.html.md): Grief does not follow a timetable. These are the things we offer, all free, and all open to anyone.
+- [Bereavement support organisations](https://gloucester-city-council.github.io/GCC-cems-and-crems/support/support-organisations/index.html.md): Grief is a natural response to loss, and everyone experiences it differently. There is no right or wrong way to grieve, and support is there whenever you feel ready.
+- [Letters to a Loved One](https://gloucester-city-council.github.io/GCC-cems-and-crems/support/letters-to-a-loved-one/index.html.md): Many people find comfort in keeping a connection with someone after they have died. Post boxes in our grounds are a place to leave letters, cards, messages, poems or drawings for someone you miss.
+
+## For funeral directors
+
+- [Information for funeral directors](https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/index.html.md): How to book cremations and burials with us, which forms to use, and the rules grave owners need to sign.
+- [Infant cremation policy](https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/index.html.md): This policy is for funeral directors, hospital staff and other professionals. Parents can find a plain English guide on our page about when a baby dies.
+
+## About this site
+
+- [Home](https://gloucester-city-council.github.io/GCC-cems-and-crems/index.html.md): Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. Arranging a funeral, visiting a grave, fees, forms and support after a death.
+- [Contact us](https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/index.html.md): Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.
+- [Accessibility statement](https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/index.html.md): We want everyone to be able to use this site, whatever their circumstances. This statement explains what we have done and how to tell us when something is not working.
+- [Gallery](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/index.html.md): Photographs of the chapel, the Arbor, our gardens, memorials and cemeteries.
+- [The chapel](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/index.html.md): Photos of the chapel at Gloucester Crematorium, Coney Hill, inside and out. The chapel seats 120 people.
+- [Photos of The Arbor](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/index.html.md): The Arbor building holds the Mulberry Room and the Willows Tea Room.
+- [Gardens of remembrance](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/index.html.md): Our gardens at Coney Hill are set in more than 65 acres.
+- [Rose gardens](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/index.html.md): A standard rose tree can be chosen as a 20 year memorial, with a plaque beside it.
+- [Memorials](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/index.html.md): Examples of the memorials you can choose. Letters in our brochure and fees list match each type.
+- [Cemeteries and woodland burial](https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/index.html.md): Coney Hill Cemetery and the woodland burial ground.
+
+## Optional
+
+- [Every page in one file](https://gloucester-city-council.github.io/GCC-cems-and-crems/llms-full.txt): all pages as Markdown
+- [Structured data](https://gloucester-city-council.github.io/GCC-cems-and-crems/graph.jsonld): the organisation, places, services, events and fees as schema.org JSON-LD
+- [Page text in chunks](https://gloucester-city-council.github.io/GCC-cems-and-crems/rag/chunks.jsonl): for retrieval, one JSON record per section
+- [Sitemap](https://gloucester-city-council.github.io/GCC-cems-and-crems/sitemap.xml)
