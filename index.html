@@ -426,7 +426,7 @@
     </button>
     <nav id="site-nav" aria-label="Services" data-open="{{ mobileNavExpanded }}" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 2px;">
       <sc-for list="{{ navGroups }}" as="g" hint-placeholder-count="6">
-        <div data-r="navitem" data-wide="{{ g.wide }}" style="position: relative;" sc-camel-on-mouse-enter="{{ g.onEnter }}" sc-camel-on-mouse-leave="{{ g.onLeave }}" sc-camel-on-blur="{{ g.onBlur }}">
+        <div data-r="navitem" data-wide="{{ g.wide }}" style="position: relative;">
           <button type="button" data-nav="{{ g.slug }}" data-surface="navlink" sc-camel-on-click="{{ g.onToggle }}" aria-expanded="{{ g.expanded }}" aria-controls="{{ g.panelId }}" style="display: flex; align-items: center; min-height: 44px; padding: 8px 10px; background: transparent; border: 0; border-bottom: 2px solid transparent; font-family: inherit; font-size: 14px; font-weight: 500; letter-spacing: 0.01em; color: #ffffff; cursor: pointer;">{{ g.label }}</button>
           <sc-if value="{{ g.open }}" hint-placeholder-val="{{ false }}">
             <div id="{{ g.panelId }}" data-r="dd" style="position: absolute; top: calc(100% + 2px); z-index: 60; width: {{ g.panelWidth }}; padding: 8px 0; background: #ffffff; border: 1px solid #ddd5c7; box-shadow: 0 22px 44px rgba(28, 43, 35, 0.16); display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); align-items: start; text-align: left; {{ g.panelPos }}">
@@ -3826,17 +3826,7 @@ class Component extends DCLogic {
           panelPos: wide ? 'left: 50%; transform: translateX(-50%); ' : (gi >= NAV.length - 2 ? 'right: 0; left: auto; ' : 'left: 50%; transform: translateX(-50%); '),
           open: this.state.menu === g.slug,
           expanded: this.state.menu === g.slug ? 'true' : 'false',
-          onEnter: () => { if (this.state.mob) return; this.hoverOpened = g.slug; if (this.state.menu !== g.slug) this.setState({ menu: g.slug }); },
-          onLeave: () => { if (this.state.mob) return; this.hoverOpened = null; this.setState((prev) => (prev.menu === g.slug ? { menu: null } : null)); },
-          onBlur: (e) => {
-            const box = e.currentTarget;
-            window.setTimeout(() => {
-              if (box && !box.contains(document.activeElement) && !this.state.mob) this.setState((prev) => (prev.menu === g.slug ? { menu: null } : null));
-            }, 0);
-          },
           onToggle: () => {
-            if (this.hoverOpened === g.slug && this.state.menu === g.slug) { this.hoverOpened = null; return; }
-            this.hoverOpened = null;
             this.setState((prev) => ({ menu: prev.menu === g.slug ? null : g.slug }));
           },
           groups: g.groups.map((gr) => ({
