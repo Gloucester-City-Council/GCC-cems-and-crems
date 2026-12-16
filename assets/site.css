@@ -366,6 +366,14 @@ select:focus-visible {
 }
 .util-inner a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); }
 .util-spacer { flex: 1; }
+/* The skip link is off screen until someone tabs to it, then it appears at the top left. */
+.util-inner .skip-link {
+  position: fixed; top: 12px; left: -9999px; z-index: 3000;
+  padding: 0 20px; min-height: 48px;
+  background: var(--focus); color: #000; font-weight: 600;
+  text-decoration: underline; outline: 3px solid #000; outline-offset: 0;
+}
+.util-inner .skip-link:focus { left: 12px; }
 .util-hours { color: var(--muted); }
 .util-inner .util-phone { color: var(--ink); font-weight: 500; text-decoration: none; }
 
@@ -1244,8 +1252,6 @@ html.hc .nav-item.is-current > .nav-link { border-bottom-color: #ffff00 !importa
   .util { border-bottom: 0; }
   .util-inner { min-height: 0; gap: 0 18px; }
   .util-inner > :not(.skip-link) { display: none; }
-  .skip-link { position: absolute; left: -9999px; }
-  .skip-link:focus { position: static; }
 
   .masthead-inner { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; gap: 12px; }
   .brand { align-items: flex-start; flex: 1 1 200px; }
