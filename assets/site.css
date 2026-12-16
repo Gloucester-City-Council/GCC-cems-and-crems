@@ -1049,6 +1049,8 @@ html.hc .result mark { background: #ffdd00; color: #000; }
 }
 .footer-bottom p { margin: 0; }
 .footer-bottom a { color: var(--on-dark); }
+.footer-bottom a:hover { color: var(--ink); }
+.venues-intro a:hover, .venue p a:hover { color: var(--ink); }
 .footer-logo { display: inline-flex; align-items: center; min-height: 44px; }
 .footer-logo:hover { background: transparent; box-shadow: none; }
 .footer-logo img { display: block; width: 152px; height: auto; }
