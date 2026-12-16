@@ -192,6 +192,19 @@
 
   var resultsList = document.getElementById('search-results');
   var scriptEl = document.currentScript || document.querySelector('script[src*="assets/site.js"]');
+
+  /* Start fetching the search files as soon as someone clicks into a search box on any page,
+     so they are already in the browser's cache when the results page opens. */
+  var warmed = false;
+  function warmSearch() {
+    if (warmed || !scriptEl) return;
+    warmed = true;
+    import(new URL('../pagefind/pagefind.js', scriptEl.src).href).then(function (pf) { return pf.init(); }).catch(function () {});
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.search-form input'), function (box) {
+    box.addEventListener('focus', warmSearch, { once: true });
+  });
+
   if (resultsList) runSearch();
 
   /* The search page asks Pagefind, which reads an index built from the pages
@@ -214,6 +227,13 @@
 
     var words = q.toLowerCase().replace(/[^a-z0-9\s']/g, ' ').split(/\s+/).filter(function (w) { return w && STOP.indexOf(w) < 0; });
     if (empty) empty.hidden = true;
+    // Keep the page list out of the way while searching, so the page does not jump when results arrive.
+    if (allPages) allPages.hidden = true;
+    var loading = document.createElement('p');
+    loading.className = 'search-message';
+    loading.textContent = 'Searching\u2026';
+    resultsList.parentNode.insertBefore(loading, resultsList);
+    if (status) status.textContent = 'Searching';
     title.textContent = 'Searching for \u201c' + q + '\u201d';
     if (!words.length) { finish([]); return; }
 
@@ -225,16 +245,17 @@
     function pathOf(href) { return new URL(href, window.location.href).pathname; }
 
     import(new URL('../pagefind/pagefind.js', scriptEl.src).href).then(function (pf) {
-      function run(term) {
+      // Each result needs one small request for its title and excerpt, so ask for no more than needed.
+      function run(term, limit) {
         return pf.search(term).then(function (res) {
-          return Promise.all(res.results.slice(0, 12).map(function (r) { return r.data(); }));
+          return Promise.all(res.results.slice(0, limit || 10).map(function (r) { return r.data(); }));
         });
       }
 
       // All the words together first. If nothing has every word, fall back to any word.
       var main = run(words.join(' ')).then(function (rows) {
         if (rows.length || words.length < 2) return rows;
-        return Promise.all(words.map(run)).then(function (lists) {
+        return Promise.all(words.map(function (w) { return run(w, 6); })).then(function (lists) {
           var seen = {}, tally = [];
           lists.forEach(function (rows) {
             rows.forEach(function (d) {
@@ -253,7 +274,7 @@
       });
       var pointed = Promise.all(keys.map(function (k) {
         var a = byKey[k];
-        return run(a.textContent.trim()).then(function (rows) {
+        return run(a.textContent.trim(), 3).then(function (rows) {
           var hit = rows.filter(function (d) { return pathOf(d.url) === pathOf(a.href); })[0];
           return hit || { url: a.getAttribute('href'), meta: { title: a.textContent.trim() }, excerpt: '' };
         });
@@ -277,9 +298,10 @@
             excerpt: d.excerpt || ''
           });
         });
-        finish(found.slice(0, 12));
+        finish(found.slice(0, 10));
       });
     }).catch(function () {
+      loading.remove();
       if (status) status.textContent = 'Search is not available';
       title.textContent = 'Search is not available just now';
       var p = document.createElement('p');
@@ -289,7 +311,19 @@
       if (allPages) allPages.hidden = false;
     });
 
+    // Pagefind's excerpt often opens with the page title, which the result already shows,
+    // or starts part way through a sentence. Remove the repeated title and mark the cut.
+    function tidy(html, heading) {
+      var esc = function (c) { return c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
+      var pattern = heading.split('').map(esc).join('(?:</?mark>)*');
+      var out = html.replace(new RegExp('^\\s*(?:<mark>)*' + pattern + '(?:</mark>)*[.:]?\\s*', 'i'), '');
+      if (/^(?:<mark>)?[a-z]/.test(out)) out = '\u2026 ' + out;
+      if (out && !/[.!?]\s*$/.test(out.replace(/<\/?mark>/g, ''))) out += ' \u2026';
+      return out;
+    }
+
     function finish(found) {
+      loading.remove();
       title.textContent = found.length + ' result' + (found.length === 1 ? '' : 's') + ' for \u201c' + q + '\u201d';
       document.title = title.textContent + ' - Gloucester Bereavement Services';
       resultsList.innerHTML = '';
@@ -303,7 +337,7 @@
         t.textContent = r.title;
         var m = document.createElement('span');
         m.className = 'result-meta';
-        m.innerHTML = r.excerpt;
+        m.innerHTML = tidy(r.excerpt, r.title);
         a.appendChild(t);
         a.appendChild(m);
         li.appendChild(a);
