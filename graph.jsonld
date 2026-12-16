@@ -1966,6 +1966,7 @@
         {
           "@type": "OfferCatalog",
           "name": "Interment fees: Interment",
+          "description": "You do not pay for the burial or cremation of a child under 17. Where a grave is bought and dug for three and the first burial is a child, the fee is £1,254.50 less the child fee.",
           "itemListElement": [
             {
               "@type": "Offer",
@@ -2134,6 +2135,7 @@
         {
           "@type": "OfferCatalog",
           "name": "Other cemetery fees: Chapel and grave ownership",
+          "description": "If you hold the burial service in the chapel, you can have the organ played. Use of the organ costs £28.00. It cannot be played at the graveside.",
           "itemListElement": [
             {
               "@type": "Offer",
@@ -2349,6 +2351,7 @@
         {
           "@type": "OfferCatalog",
           "name": "Cremation: Cremation services",
+          "description": "You do not pay the fees for a child under 17, or the medical referee fees for them.",
           "itemListElement": [
             {
               "@type": "Offer",

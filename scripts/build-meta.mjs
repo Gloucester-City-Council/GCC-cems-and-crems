@@ -256,7 +256,13 @@ function feeCatalog(doc, url, name) {
         ...(validThrough ? { validThrough } : {}),
       });
     }
-    if (offers.length) groups.push({ '@type': 'OfferCatalog', name: h2 && h2 !== caption ? `${h2}: ${caption}` : caption, itemListElement: offers });
+    // A note straight after a table explains it (for example who pays the child fees).
+    // Keep its sentences with the fees, leaving out paragraphs that are only a link.
+    const next = (table.closest('.table-wrap') || table).nextElementSibling;
+    const note = next?.classList.contains('note')
+      ? [...next.querySelectorAll('p')].filter((p) => !(p.children.length === 1 && p.children[0].tagName === 'A' && clean(p.textContent) === clean(p.children[0].textContent))).map((p) => clean(p.textContent)).join(' ')
+      : '';
+    if (offers.length) groups.push({ '@type': 'OfferCatalog', name: h2 && h2 !== caption ? `${h2}: ${caption}` : caption, ...(note ? { description: note } : {}), itemListElement: offers });
   }
   if (!groups.length) return null;
   return { '@type': 'OfferCatalog', '@id': url + '#fees', name, url, itemListElement: groups };
