@@ -2,6 +2,8 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; frame-src https://maps.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact us - Gloucester Bereavement Services</title>
 <meta name="description" content="Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.">
@@ -180,7 +182,7 @@
 </div>
 
 <div class="wrap page-hero">
-  <img src="../img/chapel-exterior-straight-2.jpg" width="1200" height="899" alt="The crematorium chapel at Coney Hill, a stone building with a tall bell tower, seen across the rose garden" style="object-position: 50% 65%">
+  <img src="../img/chapel-exterior-straight-2.jpg" width="1200" height="899" alt="The crematorium chapel at Coney Hill, a stone building with a tall bell tower, seen across the rose garden" class="pos-65">
 </div>
 <div class="wrap layout">
   <article class="content">
@@ -261,12 +263,12 @@
       </ul>
       <h3>Gloucester Crematorium and Coney Hill Cemetery</h3>
       <div class="map">
-        <iframe src="https://maps.google.com/maps?q=Gloucester%20Crematorium%2C%20Coney%20Hill%20Road%2C%20Gloucester%20GL4%204PA&amp;z=15&amp;output=embed" title="Map showing Gloucester Crematorium and Coney Hill Cemetery" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://maps.google.com/maps?q=Gloucester%20Crematorium%2C%20Coney%20Hill%20Road%2C%20Gloucester%20GL4%204PA&amp;z=15&amp;output=embed" title="Map showing Gloucester Crematorium and Coney Hill Cemetery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         <a class="action-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gloucester%20Crematorium%2C%20Coney%20Hill%20Road%2C%20Gloucester%20GL4%204PA" target="_blank" rel="noopener">Get directions to the crematorium (opens in a new tab)</a>
       </div>
       <h3>Gloucester Old Cemetery</h3>
       <div class="map">
-        <iframe src="https://maps.google.com/maps?q=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ&amp;z=15&amp;output=embed" title="Map showing Gloucester Old Cemetery" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://maps.google.com/maps?q=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ&amp;z=15&amp;output=embed" title="Map showing Gloucester Old Cemetery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         <a class="action-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ" target="_blank" rel="noopener">Get directions to the Old Cemetery (opens in a new tab)</a>
       </div>
     </div>

@@ -30,7 +30,7 @@ jobs:
           node-version: "20"
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Build search index and page chunks
         run: npm run build:search
@@ -41,6 +41,8 @@ jobs:
           test -s rag/chunks.jsonl || (echo "Missing rag/chunks.jsonl" && exit 1)
 
       - name: Commit changes to this branch
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -50,4 +52,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update search index and page chunks"
-          git push origin HEAD:${{ github.ref_name }}
+          git push origin "HEAD:${BRANCH}"

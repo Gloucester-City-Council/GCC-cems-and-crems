@@ -1354,3 +1354,9 @@ html.hc .nav-item.is-current > .nav-link { border-bottom-color: #ffff00 !importa
   .layout { display: block; }
   a { color: #000000; }
 }
+
+/* Image focal points (replaces inline styles, so the page policy needs no 'unsafe-inline') */
+.pos-52 { object-position: 50% 52%; }
+.pos-59 { object-position: 50% 59%; }
+.pos-65 { object-position: 50% 65%; }
+.pos-68 { object-position: 50% 68%; }

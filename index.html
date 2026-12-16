@@ -2,20 +2,15 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; frame-src https://maps.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home - Gloucester Bereavement Services</title>
 <meta name="description" content="Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. Arranging a funeral, visiting a grave, fees, forms and support after a death.">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/settings.js"></script>
 <script src="assets/site.js" defer></script>
-<script>
-  // Old links used addresses like #/fees. Send them to the new page.
-  (function () {
-    var m = location.hash.match(/^#\/([a-z0-9-]+)/);
-    var map = {"repatriation":"arranging-a-funeral/deaths-abroad/","search":"search/","arranging-a-funeral":"arranging-a-funeral/","when-someone-dies":"arranging-a-funeral/when-someone-dies/","when-a-baby-dies":"arranging-a-funeral/when-a-baby-dies/","died-abroad":"arranging-a-funeral/deaths-abroad/","help-with-costs":"arranging-a-funeral/help-with-costs/","public-health-funerals":"arranging-a-funeral/public-health-funerals/","cremation":"cremation/","cremation-services":"cremation/types-of-service/","webcasts":"cremation/webcasts-and-tributes/","collecting-ashes":"cremation/collecting-ashes/","scattering-ashes":"cremation/scattering-and-burying-ashes/","burials":"burials/","natural-burial":"burials/woodland-burial-ground/","exhumation":"burials/exhumation/","memorials":"memorials/","memorial-plaques":"memorials/plaques/","memorial-rose-trees":"memorials/rose-trees-and-tree-plaques/","memorial-benches":"memorials/benches/","memorial-50-year":"memorials/50-year-memorials/","memorial-lifelong":"memorials/lifelong-memorials/","memorial-renewal":"memorials/renewing-a-memorial/","visiting-us":"visiting-us/","the-arbor":"visiting-us/the-arbor/","whats-on":"visiting-us/whats-on/","caring-for-graves":"visiting-us/caring-for-a-grave/","cemetery-rules":"visiting-us/cemetery-rules/","regulations":"visiting-us/regulations-and-your-rights/","family-history":"visiting-us/family-history/","war-graves":"visiting-us/war-graves/","contact":"contact/","support":"support/","support-organisations":"support/support-organisations/","letters":"support/letters-to-a-loved-one/","accessibility":"accessibility/","fees":"fees/","fees-burial":"fees/burial/","fees-cremation":"fees/cremation/","fees-memorials":"fees/memorials/","forms":"forms/","funeral-directors":"funeral-directors/","infant-cremation":"funeral-directors/infant-cremation-policy/","gallery":"gallery/","gallery-chapel":"gallery/chapel/","gallery-arbor":"gallery/the-arbor/","gallery-gardens":"gallery/gardens-of-remembrance/","gallery-roses":"gallery/rose-gardens/","gallery-memorials":"gallery/memorials/","gallery-cemeteries":"gallery/cemeteries-and-woodland-burial/"};
-    if (m && map[m[1]]) location.replace(map[m[1]]);
-  })();
-</script>
+<script src="assets/legacy-redirect.js"></script>
 </head>
 <body class="home">
 <header class="site-header">
@@ -216,7 +211,7 @@
   <div class="sites-grid">
     <div class="site-card">
       <h3>Gloucester Crematorium and Coney Hill Cemetery</h3>
-      <iframe class="map-frame" src="https://maps.google.com/maps?q=Gloucester+Crematorium,+Coney+Hill+Road,+Gloucester+GL4+4PA&amp;z=15&amp;output=embed" title="Map showing Gloucester Crematorium and Coney Hill Cemetery" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe class="map-frame" src="https://maps.google.com/maps?q=Gloucester+Crematorium,+Coney+Hill+Road,+Gloucester+GL4+4PA&amp;z=15&amp;output=embed" title="Map showing Gloucester Crematorium and Coney Hill Cemetery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       <p>Coney Hill Road, Gloucester GL4 4PA. Our chapel, gardens of remembrance, woodland burial ground and The Arbor are all on one site of more than 65 acres.</p>
       <div class="links">
         <a class="action-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gloucester+Crematorium+Coney+Hill+Road+GL4+4PA" target="_blank" rel="noopener">Get directions to the crematorium (opens in a new tab)</a>
@@ -225,7 +220,7 @@
     </div>
     <div class="site-card">
       <h3>Gloucester Old Cemetery</h3>
-      <iframe class="map-frame" src="https://maps.google.com/maps?q=Gloucester+Old+Cemetery,+Tredworth+Road,+Gloucester+GL1+4QZ&amp;z=15&amp;output=embed" title="Map showing Gloucester Old Cemetery" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe class="map-frame" src="https://maps.google.com/maps?q=Gloucester+Old+Cemetery,+Tredworth+Road,+Gloucester+GL1+4QZ&amp;z=15&amp;output=embed" title="Map showing Gloucester Old Cemetery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       <p>Cemetery Road and Tredworth Road, GL1 4QZ. Home to 254 Commonwealth war graves and a focus for family history research.</p>
       <div class="links">
         <a class="action-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gloucester+Old+Cemetery+Tredworth+Road+GL1+4QZ" target="_blank" rel="noopener">Get directions to the Old Cemetery (opens in a new tab)</a>

@@ -130,3 +130,14 @@ The round button at the bottom left of every page opens the display settings: te
 - **Photos:** several are much larger than they need to be. Four of them are PNG files totalling 6.8MB.
 - **Maps:** the Google Maps embeds load as soon as a page opens, before any cookie choice.
 - **Accessibility statement:** it doesn't yet have the sections the accessibility regulations require.
+
+## Security
+
+GitHub Pages cannot set HTTP headers, so each page carries its protections in `<meta>` tags in the head.
+
+- **Content-Security-Policy:** scripts, styles, images, fonts and search files may only come from this site. The only outside source allowed is the Google Maps frame (`frame-src https://maps.google.com`). Inline scripts and inline `style` attributes are blocked, so put JavaScript in `assets/` and styles in `assets/site.css`. `'wasm-unsafe-eval'` is there because Pagefind search runs WebAssembly.
+- **Referrer:** only the site address is sent to other websites, never the full page address.
+- **Not possible here:** `frame-ancestors` (stops other sites framing this one) and `X-Frame-Options` only work as headers. They need a host that can set headers.
+- **Adding a new page:** copy the head from an existing page so it gets the same policy.
+- **Search results** are built from text nodes, and only `<mark>` is kept, so nothing in the index can add markup to the page.
+- **Workflow:** `npm ci --ignore-scripts`, write access limited to contents, and the branch name is passed as an environment variable.

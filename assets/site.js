@@ -322,6 +322,17 @@
       return out;
     }
 
+    // Build the excerpt from text nodes, keeping only <mark>, so nothing in the index can add markup.
+    function setExcerpt(el, html) {
+      html.split(/(<\/?mark>)/).forEach(function (part) {
+        if (part === '<mark>') { el.appendChild(document.createElement('mark')); return; }
+        if (part === '</mark>') { return; }
+        var text = part.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&amp;/g, '&');
+        var last = el.lastChild;
+        (last && last.nodeName === 'MARK' && !last.textContent ? last : el).appendChild(document.createTextNode(text));
+      });
+    }
+
     function finish(found) {
       loading.remove();
       title.textContent = found.length + ' result' + (found.length === 1 ? '' : 's') + ' for \u201c' + q + '\u201d';
@@ -337,7 +348,7 @@
         t.textContent = r.title;
         var m = document.createElement('span');
         m.className = 'result-meta';
-        m.innerHTML = tidy(r.excerpt, r.title);
+        setExcerpt(m, tidy(r.excerpt, r.title));
         a.appendChild(t);
         a.appendChild(m);
         li.appendChild(a);
