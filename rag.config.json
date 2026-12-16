@@ -1,0 +1,6 @@
+{
+  "baseUrl": "https://gloucester-city-council.github.io/GCC-cems-and-crems/",
+  "skipFiles": ["404.html"],
+  "skipDirs": ["search", "node_modules", ".git", ".github", "rag", "pagefind", "scripts", "assets", "img", "fonts", ".search-stage"],
+  "chunk": { "maxTokens": 450, "minTokens": 120 }
+}

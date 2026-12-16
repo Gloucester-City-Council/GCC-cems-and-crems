@@ -1,0 +1,53 @@
+name: Build search index
+
+# Rebuilds pagefind/ (the search index) and rag/ (page text in chunks) from the pages,
+# and commits them back to the same branch if they changed.
+# It only runs on the branches listed here. It never pushes to a different branch.
+
+on:
+  push:
+    branches: ["main", "rebuild-as-pages"]
+    paths-ignore:
+      - "pagefind/**"
+      - "rag/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build-search:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build search index and page chunks
+        run: npm run build:search
+
+      - name: Check the output exists
+        run: |
+          test -f pagefind/pagefind.js || (echo "Missing pagefind/pagefind.js" && exit 1)
+          test -s rag/chunks.jsonl || (echo "Missing rag/chunks.jsonl" && exit 1)
+
+      - name: Commit changes to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pagefind rag
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update search index and page chunks"
+          git push origin HEAD:${{ github.ref_name }}

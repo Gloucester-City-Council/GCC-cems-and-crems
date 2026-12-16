@@ -2,7 +2,7 @@
 
 Gloucester Bereavement Services website: Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery.
 
-The site is plain HTML. Every page is its own `index.html` file in its own folder, and all pages share one stylesheet and one script. There is no build step, framework or database. Edit a page by editing its HTML file.
+The site is plain HTML. Every page is its own `index.html` file in its own folder, and all pages share one stylesheet and one script. There is no framework or database, and the pages need no build to run. Edit a page by editing its HTML file. The only build step makes the search index (see Search below), and a workflow runs it for you.
 
 ## Running it locally
 
@@ -25,6 +25,10 @@ Then open http://localhost:8000. Use a local server rather than opening the file
 | `img/` | Photos and logo |
 | `fonts/` | Newsreader and Work Sans |
 | `sitemap.xml` | Every page address, for search engines |
+| `pagefind/` | The search index. Built by `npm run build:search`. Do not edit by hand |
+| `rag/` | The same page text cut into chunks (`chunks.jsonl`) and a page list (`pages.json`), for AI retrieval. Built by the same command |
+| `scripts/build-search.mjs`, `rag.config.json`, `package.json` | The search build and its settings |
+| `.github/workflows/search-index.yml` | Rebuilds the search index when pages change |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |
 
 ## Page addresses
@@ -77,7 +81,7 @@ Write phone numbers as links (`<a class="tel" href="tel:01452396902">01452 396 9
 2. Edit the copy: `<title>`, `<meta name="description">`, breadcrumbs, `<h1>`, lede and content.
 3. Check the `../` at the start of every link and stylesheet path. The number of `../` must match how many folders deep the page is.
 4. Link to the new page from its section page. If it belongs in the main menu or footer, see the next section.
-5. Add it to the "All pages" list on `search/index.html`, or the site search won't find it. Search reads the pages in that list.
+5. Add it to the "All pages" list on `search/index.html`. That list is what people see when search finds nothing, or when JavaScript is off. Search itself finds the page without it, after the next index build.
 6. Add its address to `sitemap.xml`.
 
 ## Changing the menu, header or footer
@@ -85,6 +89,23 @@ Write phone numbers as links (`<a class="tel" href="tel:01452396902">01452 396 9
 The header, main menu, footer and display settings panel are copied into every page. To change them, make the same change in every `index.html` and in `404.html`. Use find and replace across the folder, then check a few pages at different depths.
 
 `404.html` uses addresses that start with `/GCC-cems-and-crems/`, because GitHub Pages can show it at any address. If the site moves to another web address, change those paths.
+
+## Search
+
+The search page asks Pagefind, a search index built from the finished pages. The index reads only the `<main>` part of each page, so the menu and footer never show up in results. Short pages and short sections are indexed in full.
+
+**Rebuilding.** When a page changes and the change is pushed to `main`, the workflow in `.github/workflows/search-index.yml` rebuilds `pagefind/` and `rag/` and commits them. To rebuild by hand:
+
+```
+npm install
+npm run build:search
+```
+
+Commit the changed `pagefind/` and `rag/` files with your page change. The search page does not show new text until the index is rebuilt.
+
+**Words people use that the pages don't.** The list near the top of the search script in `assets/site.js` (called `SYN`) points a word at a page. For example "died" points at the page called "When someone dies". Add a word there when a search that should work doesn't. Each entry names a page by the `data-key` of its link in the "All pages" list on `search/index.html`.
+
+**Page text for AI.** `rag/chunks.jsonl` holds the page text in chunks of up to about 450 tokens, split at headings. Each record has the page address, a link to the nearest heading, and the text. Change `baseUrl` in `rag.config.json` when the site moves to its live address, then rebuild.
 
 ## Without JavaScript
 

@@ -1018,6 +1018,8 @@ select:focus-visible {
 .results:empty { display: none; }
 .result { display: block; padding: 24px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
 .result-title { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--forest); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.result mark { background: #ffe9a8; color: var(--ink); font-weight: 600; }
+html.hc .result mark { background: #ffdd00; color: #000; }
 .result-meta { display: block; margin-top: 6px; font-size: 1rem; line-height: 1.6; color: var(--muted); }
 .all-pages { margin-top: 56px; max-width: 820px; }
 .all-pages h2 { margin: 0 0 16px; font-family: var(--serif); font-size: 1.875rem; font-weight: 400; color: var(--ink); }

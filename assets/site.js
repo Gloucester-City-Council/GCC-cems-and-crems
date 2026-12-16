@@ -191,8 +191,12 @@
   /* ---------- Search ---------- */
 
   var resultsList = document.getElementById('search-results');
+  var scriptEl = document.currentScript || document.querySelector('script[src*="assets/site.js"]');
   if (resultsList) runSearch();
 
+  /* The search page asks Pagefind, which reads an index built from the pages
+     (see README, "Search"). The word list below adds the words people use that
+     the pages do not: it points a word such as "died" at the page that answers it. */
   function runSearch() {
     var params = new URLSearchParams(window.location.search);
     var q = (params.get('q') || '').trim();
@@ -210,50 +214,83 @@
 
     var words = q.toLowerCase().replace(/[^a-z0-9\s']/g, ' ').split(/\s+/).filter(function (w) { return w && STOP.indexOf(w) < 0; });
     if (empty) empty.hidden = true;
-    title.textContent = 'Searching for “' + q + '”';
+    title.textContent = 'Searching for \u201c' + q + '\u201d';
     if (!words.length) { finish([]); return; }
 
     var links = Array.prototype.slice.call(document.querySelectorAll('#all-pages a[data-key]'));
+    var byKey = {};
+    links.forEach(function (a) { byKey[a.getAttribute('data-key')] = a; });
     var showGallery = words.some(function (w) { return /^(gallery|photo|photos|picture|pictures)$/.test(w); });
-    var pages = links.filter(function (a) { return showGallery || !/^gallery/.test(a.getAttribute('data-key')); });
 
-    function hit(s, w) {
-      return new RegExp('\\b' + w.replace(/'/g, "['’]?") + '(s|es)?\\b').test(s);
-    }
+    function pathOf(href) { return new URL(href, window.location.href).pathname; }
 
-    Promise.all(pages.map(function (a) {
-      return fetch(a.href).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }).then(function (html) {
-        var doc = new DOMParser().parseFromString(html, 'text/html');
-        var main = doc.querySelector('main');
-        var titleText = ((doc.querySelector('h1') || {}).textContent || a.textContent).trim();
-        var lede = ((doc.querySelector('.lede') || {}).textContent || '').trim();
-        var heads = Array.prototype.map.call(doc.querySelectorAll('main h2, main h3'), function (h) { return h.textContent; }).join(' ').toLowerCase();
-        var body = main ? main.textContent.toLowerCase() : '';
-        var key = a.getAttribute('data-key');
-        var t = titleText.toLowerCase(), l = lede.toLowerCase();
-        var score = 0, matched = 0;
-        words.forEach(function (w) {
-          var sc = 0;
-          if ((SYN[w] || []).indexOf(key) > -1) sc += 20;
-          if (hit(t, w)) sc += 12;
-          if (hit(heads, w)) sc += 5;
-          if (hit(l, w)) sc += 4;
-          if (hit(body, w)) sc += 1;
-          if (sc) matched++;
-          score += sc;
+    import(new URL('../pagefind/pagefind.js', scriptEl.src).href).then(function (pf) {
+      function run(term) {
+        return pf.search(term).then(function (res) {
+          return Promise.all(res.results.slice(0, 12).map(function (r) { return r.data(); }));
         });
-        if (t.indexOf(q.toLowerCase()) > -1) score += 15;
-        return { href: a.getAttribute('href'), title: titleText, lede: lede, score: score, all: matched === words.length };
+      }
+
+      // All the words together first. If nothing has every word, fall back to any word.
+      var main = run(words.join(' ')).then(function (rows) {
+        if (rows.length || words.length < 2) return rows;
+        return Promise.all(words.map(run)).then(function (lists) {
+          var seen = {}, tally = [];
+          lists.forEach(function (rows) {
+            rows.forEach(function (d) {
+              if (!seen[d.url]) { seen[d.url] = { d: d, n: 0 }; tally.push(seen[d.url]); }
+              seen[d.url].n++;
+            });
+          });
+          return tally.sort(function (a, b) { return b.n - a.n; }).map(function (t) { return t.d; });
+        });
       });
-    })).then(function (rows) {
-      var found = rows.filter(function (r) { return r.score > 0; })
-        .sort(function (x, y) { return (y.all - x.all) || (y.score - x.score); })
-        .slice(0, 12);
-      finish(found);
+
+      // Pages that the word list points to.
+      var keys = [];
+      words.forEach(function (w) {
+        (SYN[w] || []).forEach(function (k) { if (byKey[k] && keys.indexOf(k) < 0) keys.push(k); });
+      });
+      var pointed = Promise.all(keys.map(function (k) {
+        var a = byKey[k];
+        return run(a.textContent.trim()).then(function (rows) {
+          var hit = rows.filter(function (d) { return pathOf(d.url) === pathOf(a.href); })[0];
+          return hit || { url: a.getAttribute('href'), meta: { title: a.textContent.trim() }, excerpt: '' };
+        });
+      }));
+
+      return Promise.all([pointed, main]).then(function (both) {
+        var seen = {}, found = [], fromQuery = {};
+        both[1].forEach(function (d) { fromQuery[pathOf(d.url)] = d; });
+        both[0].concat(both[1]).forEach(function (d) {
+          var p = pathOf(d.url);
+          if (seen[p]) return;
+          // A page found through the word list was looked up by its title, so its
+          // highlights would be title words. Use the excerpt for what was typed, or none.
+          if (fromQuery[p]) d = fromQuery[p];
+          else d = { url: d.url, meta: d.meta, excerpt: (d.excerpt || '').replace(/<\/?mark>/g, '') };
+          if (!showGallery && /\/gallery\//.test(p)) return;
+          seen[p] = true;
+          found.push({
+            href: d.url.charAt(0) === '/' ? d.url : new URL(d.url, window.location.href).pathname,
+            title: (d.meta && d.meta.title) || d.url,
+            excerpt: d.excerpt || ''
+          });
+        });
+        finish(found.slice(0, 12));
+      });
+    }).catch(function () {
+      if (status) status.textContent = 'Search is not available';
+      title.textContent = 'Search is not available just now';
+      var p = document.createElement('p');
+      p.className = 'search-message';
+      p.innerHTML = 'Use the list of all pages below, or call us on <a class="tel" href="tel:01452396902">01452 396 902</a>.';
+      resultsList.parentNode.insertBefore(p, resultsList);
+      if (allPages) allPages.hidden = false;
     });
 
     function finish(found) {
-      title.textContent = found.length + ' result' + (found.length === 1 ? '' : 's') + ' for “' + q + '”';
+      title.textContent = found.length + ' result' + (found.length === 1 ? '' : 's') + ' for \u201c' + q + '\u201d';
       document.title = title.textContent + ' - Gloucester Bereavement Services';
       resultsList.innerHTML = '';
       found.forEach(function (r) {
@@ -266,7 +303,7 @@
         t.textContent = r.title;
         var m = document.createElement('span');
         m.className = 'result-meta';
-        m.textContent = r.lede.length > 130 ? r.lede.slice(0, 130).replace(/\s+\S*$/, '') + '…' : r.lede;
+        m.innerHTML = r.excerpt;
         a.appendChild(t);
         a.appendChild(m);
         li.appendChild(a);
