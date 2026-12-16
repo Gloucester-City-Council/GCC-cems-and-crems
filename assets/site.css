@@ -525,7 +525,10 @@ select:focus-visible {
 /* ---------- Search forms ---------- */
 
 .search-bar { background: var(--cream); border-bottom: 1px solid var(--line-2); }
-.search-bar-inner { padding-top: 14px; padding-bottom: 14px; display: flex; justify-content: flex-end; }
+/* Breadcrumbs on the left, search on the right, on one row. On narrow screens the search drops underneath. */
+.search-bar-inner { padding-top: 14px; padding-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; }
+.search-bar-inner .breadcrumbs { flex: 1 1 auto; min-width: 0; }
+.search-bar-inner .search-form--bar { flex: 1 1 320px; max-width: 440px; margin-left: auto; }
 
 .search-form {
   display: flex;
@@ -1342,7 +1345,7 @@ html.hc .nav-item.is-current > .nav-link { border-bottom-color: #ffff00 !importa
 }
 
 @media print {
-  .site-header .util, .site-nav, .menu-button, .search-bar, .a11y-tools, .back-to-top-wrap, .sidebar, .site-footer .footer-cols { display: none !important; }
+  .site-header .util, .site-nav, .menu-button, .search-form--bar, .a11y-tools, .back-to-top-wrap, .sidebar, .site-footer .footer-cols { display: none !important; }
   .layout { display: block; }
   a { color: #000000; }
 }
