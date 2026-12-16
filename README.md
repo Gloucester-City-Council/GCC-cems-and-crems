@@ -136,6 +136,7 @@ The round button at the bottom left of every page opens the display settings: te
 GitHub Pages cannot set HTTP headers, so each page carries its protections in `<meta>` tags in the head.
 
 - **Content-Security-Policy:** scripts, styles, images, fonts and search files may only come from this site. The only outside source allowed is the Google Maps frame (`frame-src https://maps.google.com`). Inline scripts and inline `style` attributes are blocked, so put JavaScript in `assets/` and styles in `assets/site.css`. `'wasm-unsafe-eval'` is there because Pagefind search runs WebAssembly.
+- **Maps:** Google Maps is not loaded until someone presses "Show map of ...". Until then no request goes to Google and no cookies are set. To add a map, put `<div class="map-slot" data-src="EMBED-URL" data-title="Map showing PLACE" data-place="PLACE"></div>` where it should appear. `assets/site.js` fills it in. Keep a "Get directions" link beside it for people without JavaScript.
 - **Referrer:** only the site address is sent to other websites, never the full page address.
 - **Not possible here:** `frame-ancestors` (stops other sites framing this one) and `X-Frame-Options` only work as headers. They need a host that can set headers.
 - **Adding a new page:** copy the head from an existing page so it gets the same policy.
