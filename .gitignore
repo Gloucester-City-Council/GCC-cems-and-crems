@@ -1,2 +1,6 @@
 node_modules/
 .search-stage/
+
+# OpenStreetMap tiles for scripts/build-maps.mjs. Keep them local: the site publishes
+# everything on the branch, and the tile usage policy does not allow redistributing tiles.
+osm-tiles/

@@ -23,7 +23,6 @@ Then open http://localhost:8000. Use a local server rather than opening the file
 | `assets/site.js` | Menus, display settings, photo viewer and search |
 | `assets/settings.js` | Applies saved display settings before a page is drawn |
 | `img/` | Photos, logo and the two map images |
-| `osm-tiles/` | OpenStreetMap tiles the map images are made from (`scripts/build-maps.mjs`) |
 | `fonts/` | Newsreader and Work Sans |
 | `sitemap.xml` | Every page address, for search engines |
 | `pagefind/` | The search index. Built by `npm run build:search`. Do not edit by hand |
@@ -247,7 +246,7 @@ The round button at the bottom left of every page opens the display settings: te
 GitHub Pages cannot set HTTP headers, so each page carries its protections in `<meta>` tags in the head.
 
 - **Content-Security-Policy:** scripts, styles, images, fonts and search files may only come from this site. No outside source is allowed, and no page may contain a frame (`frame-src 'none'`). Inline scripts and inline `style` attributes are blocked, so put JavaScript in `assets/` and styles in `assets/site.css`. `'wasm-unsafe-eval'` is there because Pagefind search runs WebAssembly.
-- **Maps:** the maps are plain images on this site, made from OpenStreetMap tiles, so nothing loads from Google or anywhere else and no cookies are set. The tiles are in `osm-tiles/` (zoom 16, named `<prefix>_<x>_<y>.png`), and `scripts/build-maps.mjs` stitches them into `img/map-coney-hill.webp` and `img/map-old-cemetery.webp`, with a marker at each site's position from `metadata.config.json` and the OpenStreetMap credit. To rebuild them: `npm install --no-save sharp && node scripts/build-maps.mjs`. OpenStreetMap's licence requires the credit, so keep the caption "Map data © OpenStreetMap contributors" with its link under every map. Keep a "Get directions" link beside each map: it opens Google Maps only when someone chooses it.
+- **Maps:** the maps are plain images on this site, made from OpenStreetMap tiles, so nothing loads from Google or anywhere else and no cookies are set. `scripts/build-maps.mjs` stitches the tiles into `img/map-coney-hill.webp` and `img/map-old-cemetery.webp`, each with a smaller version for phones, with a marker at each site's position from `metadata.config.json` and the OpenStreetMap credit. The tiles are not kept in the repository, because everything on the branch is published and OpenStreetMap's tile usage policy does not allow redistributing tiles; `osm-tiles/` is in `.gitignore`. To rebuild a map, save the tiles while viewing the map at zoom 16 in `osm-tiles/crem/` or `osm-tiles/old/`, named `<prefix>_<x>_<y>.png`, then run `npm install --no-save sharp && node scripts/build-maps.mjs`. OpenStreetMap's licence requires the credit, so keep the caption "Map data © OpenStreetMap contributors" with its link under every map. Keep a "Get directions" link beside each map: it opens Google Maps only when someone chooses it.
 - **Referrer:** only the site address is sent to other websites, never the full page address.
 - **Not possible here:** `frame-ancestors` (stops other sites framing this one) and `X-Frame-Options` only work as headers. They need a host that can set headers.
 - **Adding a new page:** copy the head from an existing page so it gets the same policy.

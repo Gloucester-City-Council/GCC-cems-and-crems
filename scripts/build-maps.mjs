@@ -4,7 +4,9 @@
 //   npm install --no-save sharp && node scripts/build-maps.mjs
 // (sharp is left out of package.json so the GitHub workflow does not have to install it.)
 //
-// - Tiles are OpenStreetMap's standard tiles at zoom 16, named <prefix>_<x>_<y>.png.
+// - Tiles are OpenStreetMap's standard tiles at zoom 16, named <prefix>_<x>_<y>.png, in osm-tiles/crem/
+//   and osm-tiles/old/. Keep them local: osm-tiles/ is in .gitignore, because the site publishes
+//   everything on the branch and the tile usage policy does not allow redistributing tiles.
 // - Each site's position comes from metadata.config.json, the same position as in the
 //   structured data, so the marker and the metadata always agree.
 // - Each image carries the credit OpenStreetMap's licence requires, and the page shows it
