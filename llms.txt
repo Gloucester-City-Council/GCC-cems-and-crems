@@ -10,7 +10,7 @@ Key facts, taken from the pages linked below:
 - Fees: Prices on this site apply from 1 April 2026 to 31 March 2027.
 - A listed fee is not always what a person pays. You do not pay for the burial or cremation of a child under 17. Read the charging rules in graph.jsonld, or the notes under each fee table, before quoting a fee.
 - Every page is also available as Markdown by adding index.html.md to its address. Structured data (schema.org JSON-LD) is in each page and merged in graph.jsonld.
-- Content release 2026-12-16.b31223ff0d. Pages last changed on 2026-12-16. Each page gives its own date.
+- Content release 2026-12-17.94add3ada1. Pages last changed on 2026-12-17. Each page gives its own date.
 
 ## Arranging a funeral
 

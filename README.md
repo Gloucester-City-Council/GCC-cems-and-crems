@@ -22,7 +22,8 @@ Then open http://localhost:8000. Use a local server rather than opening the file
 | `assets/site.css` | All styles |
 | `assets/site.js` | Menus, display settings, photo viewer and search |
 | `assets/settings.js` | Applies saved display settings before a page is drawn |
-| `img/` | Photos and logo |
+| `img/` | Photos, logo and the two map images |
+| `osm-tiles/` | OpenStreetMap tiles the map images are made from (`scripts/build-maps.mjs`) |
 | `fonts/` | Newsreader and Work Sans |
 | `sitemap.xml` | Every page address, for search engines |
 | `pagefind/` | The search index. Built by `npm run build:search`. Do not edit by hand |
@@ -32,7 +33,7 @@ Then open http://localhost:8000. Use a local server rather than opening the file
 | `provenance.json` | When each page's content last changed. Built by the same command. Commit it |
 | `metadata.config.json` | Facts for the structured data that a page can't hold as data: positions, opening times, contact points, form deadlines, review dates, crawler policy |
 | `charging-rules.json` | Who pays which fee and when: exemptions, funding, included and extra charges, residency, terms. Every rule quotes the page that states it |
-| `scripts/` | `build-meta.mjs` (metadata) and its `lib/` modules, `build-search.mjs` (search index), `check-fees.mjs` (independent fee check) |
+| `scripts/` | `build-meta.mjs` (metadata) and its `lib/` modules, `build-search.mjs` (search index), `check-fees.mjs` (independent fee check), `build-maps.mjs` (map images, run by hand) |
 | `rag.config.json`, `package.json` | Build settings |
 | `.github/workflows/search-index.yml` | Rebuilds the metadata and search index when pages change, then checks every fee |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |
@@ -245,8 +246,8 @@ The round button at the bottom left of every page opens the display settings: te
 
 GitHub Pages cannot set HTTP headers, so each page carries its protections in `<meta>` tags in the head.
 
-- **Content-Security-Policy:** scripts, styles, images, fonts and search files may only come from this site. The only outside source allowed is the Google Maps frame (`frame-src https://maps.google.com`). Inline scripts and inline `style` attributes are blocked, so put JavaScript in `assets/` and styles in `assets/site.css`. `'wasm-unsafe-eval'` is there because Pagefind search runs WebAssembly.
-- **Maps:** Google Maps is not loaded until someone presses "Show map of ...". Until then no request goes to Google and no cookies are set. To add a map, put `<div class="map-slot" data-src="EMBED-URL" data-title="Map showing PLACE" data-place="PLACE"></div>` where it should appear. `assets/site.js` fills it in. Keep a "Get directions" link beside it for people without JavaScript.
+- **Content-Security-Policy:** scripts, styles, images, fonts and search files may only come from this site. No outside source is allowed, and no page may contain a frame (`frame-src 'none'`). Inline scripts and inline `style` attributes are blocked, so put JavaScript in `assets/` and styles in `assets/site.css`. `'wasm-unsafe-eval'` is there because Pagefind search runs WebAssembly.
+- **Maps:** the maps are plain images on this site, made from OpenStreetMap tiles, so nothing loads from Google or anywhere else and no cookies are set. The tiles are in `osm-tiles/` (zoom 16, named `<prefix>_<x>_<y>.png`), and `scripts/build-maps.mjs` stitches them into `img/map-coney-hill.webp` and `img/map-old-cemetery.webp`, with a marker at each site's position from `metadata.config.json` and the OpenStreetMap credit. To rebuild them: `npm install --no-save sharp && node scripts/build-maps.mjs`. OpenStreetMap's licence requires the credit, so keep the caption "Map data © OpenStreetMap contributors" with its link under every map. Keep a "Get directions" link beside each map: it opens Google Maps only when someone chooses it.
 - **Referrer:** only the site address is sent to other websites, never the full page address.
 - **Not possible here:** `frame-ancestors` (stops other sites framing this one) and `X-Frame-Options` only work as headers. They need a host that can set headers.
 - **Adding a new page:** copy the head from an existing page so it gets the same policy.

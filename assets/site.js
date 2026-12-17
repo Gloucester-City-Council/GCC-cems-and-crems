@@ -364,25 +364,4 @@
       if (status) status.textContent = found.length + ' result' + (found.length === 1 ? '' : 's') + ' found';
     }
   }
-  /* ---------- Maps: load Google Maps only when asked ---------- */
-  Array.prototype.forEach.call(document.querySelectorAll('.map-slot'), function (slot) {
-    var note = document.createElement('p');
-    note.textContent = 'This map is provided by Google. It loads only if you choose to show it, and Google may set cookies when it does.';
-    var btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'button';
-    btn.textContent = 'Show map of ' + slot.getAttribute('data-place');
-    btn.addEventListener('click', function () {
-      var frame = document.createElement('iframe');
-      frame.src = slot.getAttribute('data-src');
-      frame.title = slot.getAttribute('data-title');
-      frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-      slot.textContent = '';
-      slot.classList.add('map-loaded');
-      slot.appendChild(frame);
-      frame.focus();
-    });
-    slot.appendChild(note);
-    slot.appendChild(btn);
-  });
 })();

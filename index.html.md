@@ -1,6 +1,6 @@
 # A place to say goodbye
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/ | Last changed: 2026-12-16
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/ | Last changed: 2026-12-17
 
 Whatever stage you are at, start by telling us what you are looking for.
 
@@ -21,11 +21,19 @@ Whatever stage you are at, start by telling us what you are looking for.
 
 ### Gloucester Crematorium and Coney Hill Cemetery
 
+ ![Street map of Coney Hill, Gloucester. A marker shows Gloucester Crematorium in Coney Hill Cemetery, between Metz Way and Coney Hill Road, east of the A38 Eastern Avenue.](https://gloucester-city-council.github.io/GCC-cems-and-crems/img/map-coney-hill.webp)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
 Coney Hill Road, Gloucester GL4 4PA. Our chapel, gardens of remembrance, woodland burial ground and The Arbor are all on one site of more than 65 acres.
 
 [Get directions to the crematorium (opens in a new tab)](https://www.google.com/maps/search/?api=1&query=Gloucester+Crematorium+Coney+Hill+Road+GL4+4PA) [Contact us](https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/)
 
 ### Gloucester Old Cemetery
+
+ ![Street map of Tredworth, Gloucester. A marker shows Gloucester Old Cemetery, which Tredworth Road runs through, between the railway and Cemetery Road by the A38 Eastern Avenue.](https://gloucester-city-council.github.io/GCC-cems-and-crems/img/map-old-cemetery.webp)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
 Cemetery Road and Tredworth Road, GL1 4QZ. Home to 254 Commonwealth war graves and a focus for family history research.
 

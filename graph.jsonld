@@ -163,8 +163,8 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 51.850448,
-        "longitude": -2.234818
+        "latitude": 51.849446,
+        "longitude": -2.230182
       },
       "hasMap": "https://www.google.com/maps/search/?api=1&query=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ",
       "publicAccess": true
@@ -240,8 +240,8 @@
           "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#event-coffee-morning"
         }
       ],
-      "dateModified": "2026-12-16",
-      "gbs:contentFingerprint": "sha256:8ebc6a406c0b934476aa6811a4183de0ac5954c990ffe4de2795da7f4982667a",
+      "dateModified": "2026-12-17",
+      "gbs:contentFingerprint": "sha256:7287f1dcd89898e99a6df91c045bdf882db7356d4665003c0b78c23691fe9801",
       "maintainer": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
       },
@@ -301,7 +301,7 @@
         "@type": "MediaObject",
         "contentUrl": "https://gloucester-city-council.github.io/GCC-cems-and-crems/index.html.md",
         "encodingFormat": "text/markdown",
-        "sha256": "4ddef8e1fa5c01ad45628852245368786ba36b2024be4f2078f4990241b458f2"
+        "sha256": "482826bfee8260c2010e3c3bbe86831d1e6f7bf37905fec9c6ba5f6b44c69609"
       }
     },
     {
@@ -314,8 +314,8 @@
       "publisher": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
       },
-      "version": "2026-12-16.b31223ff0d",
-      "dateModified": "2026-12-16",
+      "version": "2026-12-17.94add3ada1",
+      "dateModified": "2026-12-17",
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
@@ -1420,7 +1420,7 @@
       "publisher": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
       },
-      "version": "2026-12-16.b31223ff0d",
+      "version": "2026-12-17.94add3ada1",
       "dataset": [
         {
           "@type": "Dataset",
@@ -1504,8 +1504,8 @@
           "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#place-old-cemetery"
         }
       ],
-      "dateModified": "2026-12-16",
-      "gbs:contentFingerprint": "sha256:c5523db1e7c7c86ca89e70f35242387ad7b71fb885d8a0274e519af16175599e",
+      "dateModified": "2026-12-17",
+      "gbs:contentFingerprint": "sha256:81bb1206f21c3c17cc859ac170fbb28b6421bebca4af586f81287f4848f15030",
       "maintainer": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
       },
@@ -1566,7 +1566,7 @@
         "@type": "MediaObject",
         "contentUrl": "https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/index.html.md",
         "encodingFormat": "text/markdown",
-        "sha256": "9b6d5badc60a0b7c034d449801bf5390ad182b07c1c4cfa87604149c73169cf7"
+        "sha256": "fbc63763f10d18ec239f017a62f31d51f6c119ef5fafbb0820ad4c9388ede0d3"
       }
     },
     {
@@ -11364,13 +11364,18 @@
           "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#place-old-cemetery"
         }
       ],
-      "dateModified": "2026-12-16",
-      "gbs:contentFingerprint": "sha256:326f4b8218a136fca76f9662634ea25d9e24cb1cafc7e52f9b5846ddddf60b9c",
+      "dateModified": "2026-12-17",
+      "gbs:contentFingerprint": "sha256:e62acccf97fdd3a2f3a9c1430fa9892f0fe8e92493a57af7c4cbcaf0b5ecaa9a",
       "maintainer": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
       },
       "breadcrumb": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://gloucester-city-council.github.io/GCC-cems-and-crems/img/map-old-cemetery.webp",
+        "description": "Street map of Tredworth, Gloucester. A marker shows Gloucester Old Cemetery, which Tredworth Road runs through, between the railway and Cemetery Road by the A38 Eastern Avenue."
       },
       "hasPart": [
         {
@@ -11404,7 +11409,7 @@
         "@type": "MediaObject",
         "contentUrl": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/index.html.md",
         "encodingFormat": "text/markdown",
-        "sha256": "796902342ec4c0173d47c99637805305eb7e475651660af6261cad5421016f36"
+        "sha256": "e004e16be6ce148e72153f33abd7b7404b630129a6e0ee996b7f67779b0c2cea"
       }
     },
     {

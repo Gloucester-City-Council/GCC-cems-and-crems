@@ -1,13 +1,13 @@
 {
-  "release": "2026-12-16.b31223ff0d",
+  "release": "2026-12-17.94add3ada1",
   "pages": [
     {
       "url": "https://gloucester-city-council.github.io/GCC-cems-and-crems/",
       "title": "Gloucester Bereavement Services",
       "source_path": "index.html",
       "description": "Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. Arranging a funeral, visiting a grave, fees, forms and support after a death.",
-      "date_modified": "2026-12-16",
-      "content_fingerprint": "sha256:8ebc6a406c0b934476aa6811a4183de0ac5954c990ffe4de2795da7f4982667a",
+      "date_modified": "2026-12-17",
+      "content_fingerprint": "sha256:7287f1dcd89898e99a6df91c045bdf882db7356d4665003c0b78c23691fe9801",
       "markdown_url": "https://gloucester-city-council.github.io/GCC-cems-and-crems/index.html.md",
       "chunk_count": 9
     },
@@ -296,8 +296,8 @@
       "title": "War graves",
       "source_path": "visiting-us/war-graves/index.html",
       "description": "Gloucester Old Cemetery holds 254 Commonwealth war graves, and there are 8 at Coney Hill Cemetery. You are welcome to visit them.",
-      "date_modified": "2026-12-16",
-      "content_fingerprint": "sha256:326f4b8218a136fca76f9662634ea25d9e24cb1cafc7e52f9b5846ddddf60b9c",
+      "date_modified": "2026-12-17",
+      "content_fingerprint": "sha256:e62acccf97fdd3a2f3a9c1430fa9892f0fe8e92493a57af7c4cbcaf0b5ecaa9a",
       "markdown_url": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/index.html.md",
       "chunk_count": 4
     },
@@ -306,8 +306,8 @@
       "title": "Contact us",
       "source_path": "contact/index.html",
       "description": "Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.",
-      "date_modified": "2026-12-16",
-      "content_fingerprint": "sha256:c5523db1e7c7c86ca89e70f35242387ad7b71fb885d8a0274e519af16175599e",
+      "date_modified": "2026-12-17",
+      "content_fingerprint": "sha256:81bb1206f21c3c17cc859ac170fbb28b6421bebca4af586f81287f4848f15030",
       "markdown_url": "https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/index.html.md",
       "chunk_count": 9
     },

@@ -1,5 +1,5 @@
 {
-  "_readme": "Facts used to build the machine-readable metadata (JSON-LD, llms.txt). The build checks every phone number, email address and opening time here against the text of the page named in 'checkOn', and stops if it is not there. Change the page and this file together. Positions are postcode centres from postcodes.io.",
+  "_readme": "Facts used to build the machine-readable metadata (JSON-LD, llms.txt). The build checks every phone number, email address and opening time here against the text of the page named in 'checkOn', and stops if it is not there. Change the page and this file together. Positions are postcode centres from postcodes.io, except Gloucester Old Cemetery: its postcode centre falls on houses west of the railway, so its position is the middle of the cemetery, read from OpenStreetMap. The map images (scripts/build-maps.mjs) use these positions for their markers.",
   "siteName": "Gloucester Bereavement Services",
   "summary": "Gloucester City Council's bereavement services. We run Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. This site explains arranging a funeral, cremation, burial, memorials, fees, forms, visiting the sites and support after a death.",
   "defaultImage": "img/chapel-entrance.jpg",
@@ -125,8 +125,8 @@
         "postalCode": "GL1 4QZ"
       },
       "geo": {
-        "latitude": 51.850448,
-        "longitude": -2.234818
+        "latitude": 51.849446,
+        "longitude": -2.230182
       },
       "map": "https://www.google.com/maps/search/?api=1&query=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ",
       "pages": [

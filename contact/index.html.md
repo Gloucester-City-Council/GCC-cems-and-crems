@@ -1,6 +1,6 @@
 # Contact us
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/ | Last changed: 2026-12-16
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/ | Last changed: 2026-12-17
 
 Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.
 
@@ -54,9 +54,17 @@ You can find us at:
 
 ### Gloucester Crematorium and Coney Hill Cemetery
 
+ ![Street map of Coney Hill, Gloucester. A marker shows Gloucester Crematorium in Coney Hill Cemetery, between Metz Way and Coney Hill Road, east of the A38 Eastern Avenue.](https://gloucester-city-council.github.io/GCC-cems-and-crems/img/map-coney-hill.webp)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
 [Get directions to the crematorium (opens in a new tab)](https://www.google.com/maps/search/?api=1&query=Gloucester%20Crematorium%2C%20Coney%20Hill%20Road%2C%20Gloucester%20GL4%204PA)
 
 ### Gloucester Old Cemetery
+
+ ![Street map of Tredworth, Gloucester. A marker shows Gloucester Old Cemetery, which Tredworth Road runs through, between the railway and Cemetery Road by the A38 Eastern Avenue.](https://gloucester-city-council.github.io/GCC-cems-and-crems/img/map-old-cemetery.webp)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
 [Get directions to the Old Cemetery (opens in a new tab)](https://www.google.com/maps/search/?api=1&query=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ)
 

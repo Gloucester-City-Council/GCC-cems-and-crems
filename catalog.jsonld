@@ -25,8 +25,8 @@
   "foaf:homepage": {
     "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/"
   },
-  "dcat:version": "2026-12-16.b31223ff0d",
-  "dct:modified": "2026-12-16",
+  "dcat:version": "2026-12-17.94add3ada1",
+  "dct:modified": "2026-12-17",
   "dcat:dataset": [
     {
       "@type": "dcat:Dataset",
@@ -58,15 +58,15 @@
               "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld"
             }
           ],
-          "dcat:byteSize": 569567,
+          "dcat:byteSize": 569952,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "71dcfb4f1384e9245edf690a6997c02af942fd25e34b3ae380b2d2e4e8214462"
+            "spdx:checksumValue": "3b0e7272a3a11f4d7e1a18bfa5d5018a9b8dcc4bfa220e80c63a92f802d491c8"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         },
         {
           "@type": "dcat:Distribution",
@@ -93,8 +93,8 @@
           }
         }
       ],
-      "dcat:version": "2026-12-16.b31223ff0d",
-      "dct:modified": "2026-12-16"
+      "dcat:version": "2026-12-17.94add3ada1",
+      "dct:modified": "2026-12-17"
     },
     {
       "@type": "dcat:Dataset",
@@ -129,9 +129,9 @@
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "a92dcccc7a65602b2baf5a661bbe572ffc601a0d2b071a26bedc919ac5c2da28"
+            "spdx:checksumValue": "1d0ddb4a95f166190d2278b264493c096255dbf28a3a677172b511f25e632ba2"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         },
         {
           "@type": "dcat:Distribution",
@@ -148,19 +148,19 @@
               "@id": "https://llmstxt.org/"
             }
           ],
-          "dcat:byteSize": 165466,
+          "dcat:byteSize": 167213,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "0a919c6fd565cc5c4bb1c0032bd6dda0fc1392451d1f54138a98dd289d6d6969"
+            "spdx:checksumValue": "45080b299c67c91d94bb1679de7702cbf25e0c51af835e4118272693dfa95127"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         }
       ],
-      "dcat:version": "2026-12-16.b31223ff0d",
-      "dct:modified": "2026-12-16"
+      "dcat:version": "2026-12-17.94add3ada1",
+      "dct:modified": "2026-12-17"
     },
     {
       "@type": "dcat:Dataset",
@@ -189,15 +189,15 @@
               "@id": "https://jsonlines.org/"
             }
           ],
-          "dcat:byteSize": 365690,
+          "dcat:byteSize": 366115,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "fbfeb0a9654e48d50dbe324e0ecf899b79e3f5eae6f209ceaa72c1d743eca67e"
+            "spdx:checksumValue": "c406b5b17ae0010767b672103b7d7853a06d75ad91f5b026b12d5a6d257eac17"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         },
         {
           "@type": "dcat:Distribution",
@@ -215,13 +215,13 @@
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "fdc188246d1ff745bcc821fee35026207348599b765aea98640addf2a900159f"
+            "spdx:checksumValue": "5ff03b74b5590b7bd6585f75ca2468f62479c4088e0d331ec27fc26262fd9c73"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         }
       ],
-      "dcat:version": "2026-12-16.b31223ff0d",
-      "dct:modified": "2026-12-16"
+      "dcat:version": "2026-12-17.94add3ada1",
+      "dct:modified": "2026-12-17"
     },
     {
       "@type": "dcat:Dataset",
@@ -558,9 +558,9 @@
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "e2a120ee9589a383adaaeb5ee559a3d74caf5b37123e31b1d589d7e56e2c79fb"
+            "spdx:checksumValue": "a0a59e895f04591b939e1a5676e4636617e7f1c34b80e5c38b6e756a47533256"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         }
       ]
     },
@@ -586,15 +586,15 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 39212,
+          "dcat:byteSize": 39848,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "47dd278c2c16032a0f08dcbdc7211297c87494636b2e2a166822079c8d0953da"
+            "spdx:checksumValue": "d82d5f1235df73825e73228611986ffb22f27acb4a5ddab39204952b57142bcb"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         },
         {
           "@type": "dcat:Distribution",
@@ -606,22 +606,22 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/markdown"
           },
-          "dcat:byteSize": 4113,
+          "dcat:byteSize": 4810,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "4ddef8e1fa5c01ad45628852245368786ba36b2024be4f2078f4990241b458f2"
+            "spdx:checksumValue": "482826bfee8260c2010e3c3bbe86831d1e6f7bf37905fec9c6ba5f6b44c69609"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         }
       ],
       "dcat:landingPage": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/"
       },
-      "dct:modified": "2026-12-16",
-      "gbs:contentFingerprint": "sha256:8ebc6a406c0b934476aa6811a4183de0ac5954c990ffe4de2795da7f4982667a"
+      "dct:modified": "2026-12-17",
+      "gbs:contentFingerprint": "sha256:7287f1dcd89898e99a6df91c045bdf882db7356d4665003c0b78c23691fe9801"
     },
     {
       "@type": "dcat:Dataset",
@@ -645,13 +645,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 39519,
+          "dcat:byteSize": 39502,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "9311e9472dbd20fb01b347cacf6285083b23fbdf75c25d13649c94228d6c27f3"
+            "spdx:checksumValue": "19526a8e5bd60f17748191b2f8976722b5362d88f41a27279b8ca15c00ec0839"
           },
           "dct:modified": "2026-12-16"
         },
@@ -704,13 +704,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 38173,
+          "dcat:byteSize": 38156,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "82eb3cdd42a4c75c581aabf699161831fe084a053c60c8452f2d5638e4d544e9"
+            "spdx:checksumValue": "82795d79388362bfc306bbbf3f92cccea560b3731c42236f3b09c54e0befb5f5"
           },
           "dct:modified": "2026-12-16"
         },
@@ -763,13 +763,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 37001,
+          "dcat:byteSize": 36984,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "c006add311929bff35871e055198c417af04019d0fb8ab52bd6b114a07174624"
+            "spdx:checksumValue": "f7ced6cb05ed84ba2cdf5ca7e2175fcde6cd6dc2e4b77fed6b3a174e2f0c1933"
           },
           "dct:modified": "2026-12-16"
         },
@@ -822,13 +822,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 37145,
+          "dcat:byteSize": 37128,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "b3a19f9bbafe382d2182817e0926598d7f69864d44fbd46a5947d4dae2340872"
+            "spdx:checksumValue": "dd5a0b3644b2f54a8263ecb4dce228285f0acc81e3c5cc334baf54be0e13dcb1"
           },
           "dct:modified": "2026-12-16"
         },
@@ -881,13 +881,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34265,
+          "dcat:byteSize": 34248,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "3f0ac925e65ca11858bf575857b9e7112d075a35b53a0084237103d99a3094a1"
+            "spdx:checksumValue": "cc09e5f632535001d003b04cf6326b1266b3f8839381e214b49b74ee3aabc570"
           },
           "dct:modified": "2026-12-16"
         },
@@ -940,13 +940,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 39380,
+          "dcat:byteSize": 39363,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "30356fa168e1bd542f9e21426323eaa0a23bf5e07e790acc8196f3f1e42e7a01"
+            "spdx:checksumValue": "c45ab714178935058a6a74327afacd699b7b0d806e94b6830f08281f562d1ec4"
           },
           "dct:modified": "2026-12-16"
         },
@@ -999,13 +999,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 36796,
+          "dcat:byteSize": 36779,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "afe8af64c1283e2eb76e4740327d6f24307e7022d1f158c5497c6677cc0b787d"
+            "spdx:checksumValue": "7cf835b6734e12953910bccbfbaf6b5d105f7574a7179ef8a1bfa774df7c132f"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1058,13 +1058,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 33038,
+          "dcat:byteSize": 33021,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "a3f3a400f3e975fbfd29c6a36c9eb748c9cf338f8ccf3530d6ff50d4a7ffca58"
+            "spdx:checksumValue": "57005c09d8cd9038a4bd6aec4adec74437c22236dec41cc36daf87671a6052eb"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1117,13 +1117,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 32511,
+          "dcat:byteSize": 32494,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "e0ef659ceb60459d83309d74b00c438592610675d104f3c85d5f259f9ceb9e6b"
+            "spdx:checksumValue": "7351714bb64b67760f3c6d72188bdf7d36c84430894805ea4fcc75c057a9c58a"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1176,13 +1176,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34903,
+          "dcat:byteSize": 34886,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "97337f00984502f612a7a191ac4b3f44882127ad73c869f334983201cad5acf1"
+            "spdx:checksumValue": "1f29b22fd6989a7806aa50e62e80898d527bf238b9c3441a0598cfa19b52a0b2"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1235,13 +1235,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34983,
+          "dcat:byteSize": 34966,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "61450114a681fc5d22bfef6debd54bd87b5f32c7c98624db34f2011cee4c169b"
+            "spdx:checksumValue": "ec0258f4bdd2899d364a31916cef3f992e802022d305633393e0e24af259fc11"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1294,13 +1294,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 39698,
+          "dcat:byteSize": 39681,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "2775d3c0121084724f1bb0e7133e18f617ce3b20e109739a1e47b09500943f5b"
+            "spdx:checksumValue": "23c8b1dade99b27b1a5df5a2625270587b05805cd6e781a2884a058c1777fa4e"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1353,13 +1353,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 35023,
+          "dcat:byteSize": 35006,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "3d1a8ec69e1e3c5aac091ff9ccbd5186fb7aa70af83da2757daf69f2989ac0fa"
+            "spdx:checksumValue": "ce9455cb9d9f30ab28f5d9ad5cc077f908c43b38bc36ccb78cf291387446dbed"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1412,13 +1412,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34679,
+          "dcat:byteSize": 34662,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "ab86043b0dcfba7ab156541cc8a8acf8e85b187ebfd8efd3a99e1762314d1987"
+            "spdx:checksumValue": "b7fe2d2c08887bc7bed3280a5979a642af4ee8647bcdf28734696720a8edf3b6"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1471,13 +1471,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34118,
+          "dcat:byteSize": 34101,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "f8d23274f65cecda9877e40f0351b714ce5e6bfd59bbc494e92c111540138746"
+            "spdx:checksumValue": "307264a35ad6e6f6c1a321db3491beea19ac877bcaad8e9e25684c93fe0748a0"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1530,13 +1530,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 35202,
+          "dcat:byteSize": 35185,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "610e84037cb88b0409d618da2c924a0be5cbfb2d22e0611c69056b1cc7ea7199"
+            "spdx:checksumValue": "1083ab309a1488034daafd1643d9310ba8ced7c6e3edd84952c16f63644cec13"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1589,13 +1589,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34386,
+          "dcat:byteSize": 34369,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "fffa8093c5ae47d0b3e3788f58def745c885ddc6864f167f64caf2e8dced7c04"
+            "spdx:checksumValue": "77587084ee18b16b78389537d306ffbb926fe3f4efba886258d2095db35fea4b"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1648,13 +1648,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 33924,
+          "dcat:byteSize": 33907,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "bff5805a528b09a1412d20673ea5fd9f20f38eb13c892e9c0aeb27adffa65f96"
+            "spdx:checksumValue": "8ab0969afaa27bec260e7be491559c336479bdb7885933b5913322a914d36d5f"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1707,13 +1707,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 32022,
+          "dcat:byteSize": 32005,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "b644b75c4db49f9bf720c2fd00951391fa319f62a01a64f38749d31b4b5e655e"
+            "spdx:checksumValue": "247b77c5ef3e9ad4a2e98fe274464d9ed9310dea89699d95c0ec054a45a27a40"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1766,13 +1766,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 32073,
+          "dcat:byteSize": 32056,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "d676baf49c705e993494098bcb32e8cd26292d8f5980e0ab6682a0a24919ac4d"
+            "spdx:checksumValue": "f12be6209d2ad20b9e3ca3211f7e3b9462f2a3d19b4d07478c58274feb4dae8a"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1825,13 +1825,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 31732,
+          "dcat:byteSize": 31715,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "93d3f6722de795869bc578c324b7d4df7089363b496b368dee0f756f3b5d4ddf"
+            "spdx:checksumValue": "6f95418d55c2fe4a7331d7f0f8580a3d253dfdcb3971b1da36a3c719c7735b4e"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1884,13 +1884,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 33143,
+          "dcat:byteSize": 33126,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "54e8fc2271dfa43e647643f88a6dc2bcdcc1834f3b7296a9ce4a706c54cdbc06"
+            "spdx:checksumValue": "12d725fa0c16db5006ac8a26a3448bb3cc300f484ee275d30792a64abb3233af"
           },
           "dct:modified": "2026-12-16"
         },
@@ -1943,13 +1943,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 36512,
+          "dcat:byteSize": 36495,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "e4bd516ba8ca8b4447042e3557a1f966bf8ee3dde3a5d4a17c060137623cb592"
+            "spdx:checksumValue": "3fa81ae00a7ad0555bf8aab8a2aa4d98081ab60893cf4c95810e6241b540ae78"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2002,13 +2002,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 32996,
+          "dcat:byteSize": 32979,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "473b8ace372363872a4f1e7f399f119fc3eaed225149aebcc79a3e4de655ce2e"
+            "spdx:checksumValue": "6a8996903eeba7966e9d754479481fe41c94cb2ff670ecfd2bc3f241288add88"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2061,13 +2061,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 31490,
+          "dcat:byteSize": 31473,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "b5fb0d77bf7d5c541619aceb01bf917e42b10ed988706299f6c4ff11e83eeaa9"
+            "spdx:checksumValue": "9c3988b76f9517302aea329e5279df9c901a65a278955e2ba30bdf71864aa018"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2120,13 +2120,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 36612,
+          "dcat:byteSize": 36595,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "00bc00dd22567aafb0db5412bb043de373febc7b68daa5cb8408bfbeb40dfb40"
+            "spdx:checksumValue": "6df7ef336662c44ad1e92a3bab56e9213116b0c9566407c799fba7bfce29e31f"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2179,13 +2179,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34806,
+          "dcat:byteSize": 34789,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "f5f36d80af1ac383f63db883638c84664cfd6ceb1492f14ef904420c7199279f"
+            "spdx:checksumValue": "b9730fafde32be28cb3cd162c314552d73b53cc73f34a28cee08e040e74bf9d3"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2238,13 +2238,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 31725,
+          "dcat:byteSize": 31708,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "f7fa13713b721875029c7ebcbdd27063a4de4c22c9e6d75f2c80c117cc11ecfe"
+            "spdx:checksumValue": "b03bf402cd039285aee0d4a02675ae350c3641f015a41a9ceeb1a97d4e2df2b8"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2297,15 +2297,15 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 33123,
+          "dcat:byteSize": 33804,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "92a3afbbbbcbc61061714f208d340494469aee4a77dfc163f535f5ca2211aef6"
+            "spdx:checksumValue": "df1698b4ec957c744205a780cd42193d157d643b9221a93bc6e68117ce2a470e"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         },
         {
           "@type": "dcat:Distribution",
@@ -2317,22 +2317,22 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/markdown"
           },
-          "dcat:byteSize": 1711,
+          "dcat:byteSize": 2064,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "796902342ec4c0173d47c99637805305eb7e475651660af6261cad5421016f36"
+            "spdx:checksumValue": "e004e16be6ce148e72153f33abd7b7404b630129a6e0ee996b7f67779b0c2cea"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         }
       ],
       "dcat:landingPage": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/"
       },
-      "dct:modified": "2026-12-16",
-      "gbs:contentFingerprint": "sha256:326f4b8218a136fca76f9662634ea25d9e24cb1cafc7e52f9b5846ddddf60b9c"
+      "dct:modified": "2026-12-17",
+      "gbs:contentFingerprint": "sha256:e62acccf97fdd3a2f3a9c1430fa9892f0fe8e92493a57af7c4cbcaf0b5ecaa9a"
     },
     {
       "@type": "dcat:Dataset",
@@ -2356,15 +2356,15 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 37055,
+          "dcat:byteSize": 37687,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "bb33bed906f88f0fab32050a395f4827c717817598890f24add82d9284545ed9"
+            "spdx:checksumValue": "40e8b18cfa50995e176fa774e8d103a68661d586fdfc06b544b4fcfae09e60ea"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         },
         {
           "@type": "dcat:Distribution",
@@ -2376,22 +2376,22 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/markdown"
           },
-          "dcat:byteSize": 3413,
+          "dcat:byteSize": 4110,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "9b6d5badc60a0b7c034d449801bf5390ad182b07c1c4cfa87604149c73169cf7"
+            "spdx:checksumValue": "fbc63763f10d18ec239f017a62f31d51f6c119ef5fafbb0820ad4c9388ede0d3"
           },
-          "dct:modified": "2026-12-16"
+          "dct:modified": "2026-12-17"
         }
       ],
       "dcat:landingPage": {
         "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/"
       },
-      "dct:modified": "2026-12-16",
-      "gbs:contentFingerprint": "sha256:c5523db1e7c7c86ca89e70f35242387ad7b71fb885d8a0274e519af16175599e"
+      "dct:modified": "2026-12-17",
+      "gbs:contentFingerprint": "sha256:81bb1206f21c3c17cc859ac170fbb28b6421bebca4af586f81287f4848f15030"
     },
     {
       "@type": "dcat:Dataset",
@@ -2415,13 +2415,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34057,
+          "dcat:byteSize": 34040,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "a09bdc14cfce4f8989b080971c4ce65435e691996f4404137ab1c70f6267bf22"
+            "spdx:checksumValue": "bb5b1fc3cf4ec25ba36334058aa982b2aaccc14c754ecaa35c6e6437846d9632"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2474,13 +2474,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 44188,
+          "dcat:byteSize": 44171,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "2d137557a99cb2a02d36ff816a4e1e38981d30c23e01af1b139245da9b8206ff"
+            "spdx:checksumValue": "2c07511e24c970f228ae8fb42bcf24323b675baf7c39cfb146d3c9d21ba5d859"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2533,13 +2533,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 29604,
+          "dcat:byteSize": 29587,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "bc3072de066c9140ede98b0deae5bb285dcaf9b89d4464f18b7d494683bfb5f1"
+            "spdx:checksumValue": "40d67ea692f7c7624ffbfcb33e1dd918f083c595ac5597895fb817b496345ba9"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2592,13 +2592,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 30779,
+          "dcat:byteSize": 30762,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "98cfe77d371896ca6b1450cf86046be7856f2d9105e161f65ddfff5218acb6ac"
+            "spdx:checksumValue": "4a9b8049846a9f121cced211ba2502b9b1ea7914051849ffeb892e113779bcc7"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2651,13 +2651,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 29690,
+          "dcat:byteSize": 29673,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "e3efb102ecbb4003199b001e3c9acc6886e529e55a7046ba8d77a1925945a053"
+            "spdx:checksumValue": "e24bdaf1f471a72acf53eed8247528d023a24c3b7a8ddcc2090c3fa4dc1e5360"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2710,13 +2710,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 128741,
+          "dcat:byteSize": 128724,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "f8a26c934b9baf042d49a617d1da8e586e426831f33f911b00d3793aedcf9afc"
+            "spdx:checksumValue": "eef9984a2715a72b6c09fbe1e31b20b40d7391a6e7387df70ffb38050d1a128b"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2769,13 +2769,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 107845,
+          "dcat:byteSize": 107828,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "465b24823382e094fc548ff768c2555a072b8d0afa8986e60efe5b66536e1719"
+            "spdx:checksumValue": "a690e4b47913abd01f665e11213103485cee4d94a8fd54d629759efeb57fc858"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2828,13 +2828,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 114206,
+          "dcat:byteSize": 114189,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "c0a18eb7ac8b5467d3530732bcebc52a1b37d62a6c0e04bbf2209fde257ace8e"
+            "spdx:checksumValue": "91f9b5831a157f52edc5e39e58a5238d2990843ca368a5a396be34921f985c26"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2887,13 +2887,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 49588,
+          "dcat:byteSize": 49571,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "bba87802957e3aa828a1574c8664b95f76a5ab93dfec6ab163dae8863b5359e0"
+            "spdx:checksumValue": "561cf900d11a7771509b5886d6ee1ee29e5fbf0796b6be55186630c95635e1f7"
           },
           "dct:modified": "2026-12-16"
         },
@@ -2946,13 +2946,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 39911,
+          "dcat:byteSize": 39894,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "9f759bbf7d9e47defe147dc20d788087e90c4091fa5550d76a33c8e04f26a7cb"
+            "spdx:checksumValue": "507c205866f5e341431aceb4d9b0340bf998f79afd75f956d6f4b48fe07a2fa7"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3005,13 +3005,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 35076,
+          "dcat:byteSize": 35059,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "e7eba0a9d0d7eff8dd5b4b089300bd8aef94d1a29fbc857cc85c9e0f6b64b319"
+            "spdx:checksumValue": "0474d7a16159e1719b032513ad7959c19c291dff238c68f233c57896a22655ce"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3064,13 +3064,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 74545,
+          "dcat:byteSize": 74528,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "b080b5351335d7c4fcf059d6b6e9c4be88150a7d553e346c6b717b6f647caa92"
+            "spdx:checksumValue": "098559f34400d5e0e39da05a5a8daa9e9584bcfe93baf8bc759cc660528bc2e6"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3123,13 +3123,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 39219,
+          "dcat:byteSize": 39202,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "46a6704acec24db74ef5e6d893b0eae267ba6b1931fe7b67472381ecc6fa2bfb"
+            "spdx:checksumValue": "d5f57c82d1d2bdb09401fec91dfb8de2e6ba1d92b8767689bafd3221cddf082c"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3182,13 +3182,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 32273,
+          "dcat:byteSize": 32256,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "589ed665e8926eb37be62cd442aeaaf584da604c8968ab54c2376f2cc3df6ab1"
+            "spdx:checksumValue": "a4d8ac3e4d39c1edeb77399bd0b49c6ff8dd088d809e94442a19c921fbd16203"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3241,13 +3241,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 36279,
+          "dcat:byteSize": 36262,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "c30946bde8f51f27116dd470ead138b89573f632ee78a23a1d14c60c8f1355ee"
+            "spdx:checksumValue": "05c6a073b201cd9fb497b408d6fcbbaeea556bae6716edd52b14a4bd9ac064f3"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3300,13 +3300,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 34860,
+          "dcat:byteSize": 34843,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "3bb8154bbed194bacab50f5b43464e9fb9d28f49b15e8c027e3f7de85db6f252"
+            "spdx:checksumValue": "cc3e9cb79116fbcad663f5fe5dc9b889e4e9c934d312c60016ad850f220abbef"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3359,13 +3359,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 42401,
+          "dcat:byteSize": 42384,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "4ed8bd6c48cdfeae6cb20561c5e01bb2a711aa52eb79ac2386d17f84b0998cce"
+            "spdx:checksumValue": "82b42937221693972f7f38a8e128e96bb26e5dc434f377553eec4f45cdad72ac"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3418,13 +3418,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 32127,
+          "dcat:byteSize": 32110,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "6e1ad3a2ffbb607ef43d469f51760b8388c795f3b73a0cc903b70b6cc9156e00"
+            "spdx:checksumValue": "4b86f77f60b90754b20bde49095f3120928b76a4f81229985135fbe9e0a49f5d"
           },
           "dct:modified": "2026-12-16"
         },
@@ -3477,13 +3477,13 @@
           "dcat:mediaType": {
             "@id": "https://www.iana.org/assignments/media-types/text/html"
           },
-          "dcat:byteSize": 31089,
+          "dcat:byteSize": 31072,
           "spdx:checksum": {
             "@type": "spdx:Checksum",
             "spdx:algorithm": {
               "@id": "spdx:checksumAlgorithm_sha256"
             },
-            "spdx:checksumValue": "5fccc05ec3a194436f58a656864d95634e9784841d8fa8b3b5ced1a8887a4915"
+            "spdx:checksumValue": "07defb0386c40b8563886ccfffd6e98e44b2a18980def85058ed5e5541869e36"
           },
           "dct:modified": "2026-12-16"
         }
