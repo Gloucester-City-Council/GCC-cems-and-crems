@@ -91,17 +91,22 @@
     var first = panel.querySelector('button');
     if (first) first.focus();
   }
-  function closePanel() {
+  // keepFocus: closed by a click elsewhere, so focus stays where the person clicked.
+  function closePanel(keepFocus) {
     panel.hidden = true;
     launcher.setAttribute('aria-expanded', 'false');
-    launcher.focus();
+    if (keepFocus !== true) launcher.focus();
   }
 
   if (tools && launcher && panel) {
     launcher.addEventListener('click', function () {
       if (panel.hidden) openPanel(); else closePanel();
     });
-    panel.querySelector('.a11y-close').addEventListener('click', closePanel);
+    panel.querySelector('.a11y-close').addEventListener('click', function () { closePanel(); });
+    // A click or tap anywhere outside the panel and its button closes the panel.
+    document.addEventListener('pointerdown', function (e) {
+      if (!panel.hidden && !tools.contains(e.target)) closePanel(true);
+    });
     panel.querySelector('[data-step="-1"]').addEventListener('click', function () { step(-1); });
     panel.querySelector('[data-step="1"]').addEventListener('click', function () { step(1); });
     contrastButton.addEventListener('click', function () { settings.contrast = !settings.contrast; apply(); });
