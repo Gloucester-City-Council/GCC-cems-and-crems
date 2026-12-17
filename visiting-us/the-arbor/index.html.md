@@ -1,6 +1,6 @@
 # The Arbor
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/ | Last changed: 2026-12-16
 
 The Arbor is made up of two hospitality suites, the Mulberry Room and the Willows Tea Room. Both are a short walk from the chapel, in the grounds at Coney Hill.
 

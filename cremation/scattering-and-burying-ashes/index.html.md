@@ -1,6 +1,6 @@
 # Scattering and burying ashes
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/ | Last changed: 2026-12-16
 
 You can ask us to scatter or bury ashes in our grounds at Coney Hill, or bury them in a grave or memorial.
 

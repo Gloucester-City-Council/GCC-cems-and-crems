@@ -1,6 +1,6 @@
 # Renewing a 20 year memorial
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/ | Last changed: 2026-12-16
 
 Many of our memorials last for 20 years. When that time ends, you can renew the memorial for another 20 years.
 

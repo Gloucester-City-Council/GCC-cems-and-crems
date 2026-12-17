@@ -1,6 +1,6 @@
 # Accessibility statement
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/ | Last changed: 2026-12-16
 
 We want everyone to be able to use this site, whatever their circumstances. This statement explains what we have done and how to tell us when something is not working.
 

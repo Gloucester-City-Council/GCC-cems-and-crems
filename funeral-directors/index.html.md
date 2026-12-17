@@ -1,6 +1,6 @@
 # Information for funeral directors
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/ | Last changed: 2026-12-16
 
 How to book cremations and burials with us, which forms to use, and the rules grave owners need to sign.
 

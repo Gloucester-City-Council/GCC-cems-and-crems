@@ -1,6 +1,6 @@
 # When a baby dies
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/ | Last changed: 2026-12-16
 
 We are so sorry for your loss. This page explains what happens when a baby is cremated at Gloucester Crematorium or buried in one of our cemeteries, and the choices you can make.
 

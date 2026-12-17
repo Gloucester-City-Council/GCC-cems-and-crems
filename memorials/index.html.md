@@ -1,6 +1,6 @@
 # Choosing a memorial
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/ | Last changed: 2026-12-16
 
 We offer a wide range of memorials at Gloucester Crematorium. They last for 20 years, 50 years or a lifetime.
 

@@ -2,9 +2,11 @@
 
 > Gloucester City Council's bereavement services. We run Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. This site explains arranging a funeral, cremation, burial, memorials, fees, forms, visiting the sites and support after a death.
 
+Content release 2026-12-16.b31223ff0d.
+
 # A place to say goodbye
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/ | Last changed: 2026-12-16
 
 Whatever stage you are at, start by telling us what you are looking for.
 
@@ -75,7 +77,7 @@ Your funeral director can contact us on your behalf. If you would rather talk to
 
 # Arranging a funeral
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/ | Last changed: 2026-12-16
 
 There is no rush. Most families work through this with a funeral director, who will contact us on your behalf. This page sets out the steps and the choices you will be asked to make.
 
@@ -177,7 +179,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # What to do when someone dies
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/ | Last changed: 2026-12-16
 
 What happens next depends on where the person died. This page covers registering the death, the coroner, and who to tell.
 
@@ -263,7 +265,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # When a baby dies
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/ | Last changed: 2026-12-16
 
 We are so sorry for your loss. This page explains what happens when a baby is cremated at Gloucester Crematorium or buried in one of our cemeteries, and the choices you can make.
 
@@ -344,7 +346,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Deaths abroad and repatriation
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/ | Last changed: 2026-12-16
 
 Losing someone can feel even harder when it happens outside the UK, or when they need to be taken to another country. This page takes you through the steps in order.
 
@@ -433,7 +435,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Help with funeral costs
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/ | Last changed: 2026-12-16
 
 You may be able to get help to pay for a funeral if you are on a low income or the person who died was a child.
 
@@ -496,7 +498,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Public health funerals
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/ | Last changed: 2026-12-16
 
 If someone dies in Gloucester and nobody is making suitable arrangements for their funeral, the council must arrange a cremation or burial. This is sometimes called a national assistance funeral or a welfare funeral.
 
@@ -599,7 +601,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Cremation
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/ | Last changed: 2026-12-16
 
 Gloucester Crematorium is at Coney Hill, set in more than 65 acres planted with cherry and rose trees. The chapel seats 120 people.
 
@@ -682,7 +684,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Types of cremation service
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/ | Last changed: 2026-12-16
 
 We offer five types of cremation service, from a direct cremation with no service to a double length service in the chapel.
 
@@ -747,7 +749,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Webcasts and tributes
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/ | Last changed: 2026-12-16
 
 Every service in our chapel includes the Obitus music library. You can also add photo tributes, a live webcast for people who cannot be there, and keepsake copies.
 
@@ -807,7 +809,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Collecting ashes
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/ | Last changed: 2026-12-16
 
 After a cremation, the ashes are kept safely at the crematorium until you tell us what you would like to do. This page explains how to collect them.
 
@@ -886,7 +888,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Scattering and burying ashes
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/ | Last changed: 2026-12-16
 
 You can ask us to scatter or bury ashes in our grounds at Coney Hill, or bury them in a grave or memorial.
 
@@ -962,7 +964,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Burials and choosing a grave
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/ | Last changed: 2026-12-16
 
 Choosing a grave is an important decision. Each type of grave gives you different choices about memorials, upkeep and personal touches.
 
@@ -1056,7 +1058,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Woodland burial ground
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/ | Last changed: 2026-12-16
 
 A lasting legacy in nature. Our woodland burial ground is a permanent protected habitat, created so that wildlife can flourish and families have a peaceful, natural place of remembrance.
 
@@ -1127,7 +1129,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Exhumation
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/ | Last changed: 2026-12-16
 
 An exhumation is the removal of human remains or cremated remains from their place of burial or interment. Exhumations are uncommon and are only permitted in exceptional circumstances.
 
@@ -1198,7 +1200,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Choosing a memorial
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/ | Last changed: 2026-12-16
 
 We offer a wide range of memorials at Gloucester Crematorium. They last for 20 years, 50 years or a lifetime.
 
@@ -1258,7 +1260,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Plaques
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/ | Last changed: 2026-12-16
 
 A plaque in one of our gardens, for 20 years. We write to you when the 20 years end and offer to renew it.
 
@@ -1336,7 +1338,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Rose trees and tree plaques
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/ | Last changed: 2026-12-16
 
 A rose tree, shrub or bush in our rose gardens with a plaque beside it, for 20 years. We write to you when the 20 years end and offer to renew it.
 
@@ -1406,7 +1408,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Memorial benches
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/ | Last changed: 2026-12-16
 
 A permanent bench where you can sit and remember a loved one.
 
@@ -1478,7 +1480,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # 50 year memorials
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/50-year-memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/50-year-memorials/ | Last changed: 2026-12-16
 
 A memorial that lasts for 50 years.
 
@@ -1522,7 +1524,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Lifelong memorials
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/ | Last changed: 2026-12-16
 
 A memorial that is kept forever at Gloucester Crematorium.
 
@@ -1570,7 +1572,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Renewing a 20 year memorial
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/ | Last changed: 2026-12-16
 
 Many of our memorials last for 20 years. When that time ends, you can renew the memorial for another 20 years.
 
@@ -1626,7 +1628,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Visiting us
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/ | Last changed: 2026-12-16
 
 Opening times, how to find us, looking after a grave and searching our records.
 
@@ -1668,7 +1670,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # The Arbor
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/ | Last changed: 2026-12-16
 
 The Arbor is made up of two hospitality suites, the Mulberry Room and the Willows Tea Room. Both are a short walk from the chapel, in the grounds at Coney Hill.
 
@@ -1739,7 +1741,7 @@ Ask us about menus, layouts and dietary requirements.
 
 # What's on
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/ | Last changed: 2026-12-16
 
 Everything on this page is free and open to all. You do not need to book, and you do not need to tell us you are coming.
 
@@ -1776,7 +1778,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Caring for a grave
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/ | Last changed: 2026-12-16
 
 We maintain the grounds of both Coney Hill Cemetery and Gloucester Old Cemetery so they stay peaceful places of remembrance. The care of an individual grave is the responsibility of the grave owner.
 
@@ -1822,7 +1824,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Cemetery rules
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/ | Last changed: 2026-12-16
 
 These rules apply at Coney Hill Cemetery and Gloucester Old Cemetery on Tredworth Road. They keep graves safe and the grounds easy to maintain.
 
@@ -1910,7 +1912,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Regulations and your rights
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/ | Last changed: 2026-12-16
 
 Balancing personal choice with safe and respectful spaces. Regulations help us keep our cemeteries and crematorium grounds safe, attractive and accessible for everyone who visits.
 
@@ -1976,7 +1978,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Family history
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/family-history/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/family-history/ | Last changed: 2026-12-16
 
 Researching your family history can be a valuable connection to past generations. We hold burial and cremation records for Gloucester, and you are welcome to search them.
 
@@ -2020,7 +2022,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # War graves
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/ | Last changed: 2026-12-16
 
 Gloucester Old Cemetery holds 254 Commonwealth war graves, and there are 8 at Coney Hill Cemetery. You are welcome to visit them.
 
@@ -2063,7 +2065,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Contact us
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/ | Last changed: 2026-12-16
 
 Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.
 
@@ -2157,7 +2159,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Support after a death
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/support/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/support/ | Last changed: 2026-12-16
 
 Grief does not follow a timetable. These are the things we offer, all free, and all open to anyone.
 
@@ -2209,7 +2211,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Bereavement support organisations
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/support/support-organisations/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/support/support-organisations/ | Last changed: 2026-12-16
 
 Grief is a natural response to loss, and everyone experiences it differently. There is no right or wrong way to grieve, and support is there whenever you feel ready.
 
@@ -2289,7 +2291,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Letters to a Loved One
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/support/letters-to-a-loved-one/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/support/letters-to-a-loved-one/ | Last changed: 2026-12-16
 
 Many people find comfort in keeping a connection with someone after they have died. Post boxes in our grounds are a place to leave letters, cards, messages, poems or drawings for someone you miss.
 
@@ -2323,7 +2325,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Accessibility statement
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/ | Last changed: 2026-12-16
 
 We want everyone to be able to use this site, whatever their circumstances. This statement explains what we have done and how to tell us when something is not working.
 
@@ -2367,7 +2369,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Fees and charges
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/ | Last changed: 2026-12-16
 
 These fees apply from 1 April 2026 to 31 March 2027. Prices that include VAT at 20% are marked.
 
@@ -2407,7 +2409,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Burial fees
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/burial/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/burial/ | Last changed: 2026-12-16
 
 These fees apply from 1 April 2026 to 31 March 2027. Prices that include VAT at 20% are marked.
 
@@ -2545,7 +2547,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Cremation fees
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/ | Last changed: 2026-12-16
 
 These fees apply from 1 April 2026 to 31 March 2027. Prices that include VAT at 20% are marked.
 
@@ -2642,7 +2644,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Memorial fees
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/memorials/ | Last changed: 2026-12-16
 
 These fees apply from 1 April 2026 to 31 March 2027. Prices that include VAT at 20% are marked.
 
@@ -2778,7 +2780,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Forms and documents
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/ | Last changed: 2026-12-16
 
 Forms to download and complete for cremations, burials and memorials. Your funeral director will usually complete the cremation and burial forms for you.
 
@@ -2834,7 +2836,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Information for funeral directors
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/ | Last changed: 2026-12-16
 
 How to book cremations and burials with us, which forms to use, and the rules grave owners need to sign.
 
@@ -2909,7 +2911,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Infant cremation policy
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/ | Last changed: 2026-12-16
 
 This policy is for funeral directors, hospital staff and other professionals. Parents can find a plain English guide on our page about when a baby dies.
 
@@ -2967,7 +2969,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Gallery
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/ | Last changed: 2026-12-16
 
 Photographs of the chapel, the Arbor, our gardens, memorials and cemeteries.
 
@@ -3210,7 +3212,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # The chapel
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/ | Last changed: 2026-12-16
 
 The chapel at Coney Hill seats 120 people.
 
@@ -3275,7 +3277,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Photos of The Arbor
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/ | Last changed: 2026-12-16
 
 The Arbor building holds the Mulberry Room and the Willows Tea Room.
 
@@ -3311,7 +3313,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Gardens of remembrance
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/ | Last changed: 2026-12-16
 
 Our gardens at Coney Hill are set in more than 65 acres.
 
@@ -3372,7 +3374,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Rose gardens
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/ | Last changed: 2026-12-16
 
 A standard rose tree can be chosen as a 20 year memorial, with a plaque beside it.
 
@@ -3429,7 +3431,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Memorials
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/ | Last changed: 2026-12-16
 
 Examples of the memorials you can choose. Letters in our brochure and fees list match each type.
 
@@ -3514,7 +3516,7 @@ Call us with any question, however small. Your funeral director can also contact
 
 # Cemeteries and woodland burial
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/ | Last changed: 2026-12-16
 
 Coney Hill Cemetery and the woodland burial ground.
 

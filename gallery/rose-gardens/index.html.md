@@ -1,6 +1,6 @@
 # Rose gardens
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/ | Last changed: 2026-12-16
 
 A standard rose tree can be chosen as a 20 year memorial, with a plaque beside it.
 

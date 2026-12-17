@@ -1,6 +1,6 @@
 # Cemeteries and woodland burial
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/ | Last changed: 2026-12-16
 
 Coney Hill Cemetery and the woodland burial ground.
 

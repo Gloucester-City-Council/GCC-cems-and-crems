@@ -1,0 +1,609 @@
+{
+  "@context": {
+    "gbs": "https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld#",
+    "schema": "https://schema.org/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@graph": [
+    {
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld",
+      "@type": "owl:Ontology",
+      "dct:title": "Gloucester Bereavement Services vocabulary",
+      "dct:description": "Terms used in the structured data of this site where schema.org has none: charging rules, who pays, what a fee includes, quoted evidence, content fingerprints and form deadlines. Rules are modelled to sit alongside the EU Core Public Service Vocabulary (CPSV-AP) and can be mapped to it.",
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://schema.org/"
+        },
+        {
+          "@id": "https://semiceu.github.io/CPSV-AP/"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:ChargingRule",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Charging rule",
+      "rdfs:comment": "A rule that changes what a person pays for one or more fees: who qualifies, who does not pay, what is already included, and so on. Each rule quotes the sentences on the site that state it.",
+      "rdfs:seeAlso": {
+        "@id": "http://purl.org/vocab/cpsv#Rule"
+      }
+    },
+    {
+      "@id": "gbs:RuleType",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Rule type",
+      "rdfs:comment": "The kind of charging rule."
+    },
+    {
+      "@id": "gbs:RuleStatus",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Rule status",
+      "rdfs:comment": "Whether the site states the rule in words, or a reading of the site was needed to decide which fees it covers."
+    },
+    {
+      "@id": "gbs:Evidence",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Evidence",
+      "rdfs:comment": "A sentence or phrase on the site, quoted word for word, that states a rule."
+    },
+    {
+      "@id": "gbs:SubmissionRequirement",
+      "@type": "rdfs:Class",
+      "rdfs:label": "Submission requirement",
+      "rdfs:comment": "When a form must reach the council, as stated on the site."
+    },
+    {
+      "@id": "gbs:Eligibility",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Eligibility",
+      "rdfs:comment": "Who or what the fee is for, such as an age band or where a cremation took place."
+    },
+    {
+      "@id": "gbs:Exemption",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Exemption",
+      "rdfs:comment": "Circumstances in which the person arranging the funeral does not pay the fee."
+    },
+    {
+      "@id": "gbs:ThirdPartyFunding",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Third-party funding",
+      "rdfs:comment": "Someone other than the person arranging the funeral pays the fee."
+    },
+    {
+      "@id": "gbs:IncludedCharge",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Included charge",
+      "rdfs:comment": "The fee already includes another charge, which must not be added again."
+    },
+    {
+      "@id": "gbs:AdditionalCharge",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Additional charge",
+      "rdfs:comment": "The fee is paid on top of another fee."
+    },
+    {
+      "@id": "gbs:Residency",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Residency",
+      "rdfs:comment": "The fee depends on whether the person who has died lived in Gloucester."
+    },
+    {
+      "@id": "gbs:RecurringCharge",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Recurring charge",
+      "rdfs:comment": "The fee is charged again for each period."
+    },
+    {
+      "@id": "gbs:Term",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Term",
+      "rdfs:comment": "How long the right or memorial paid for lasts."
+    },
+    {
+      "@id": "gbs:FreeAllowance",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Free allowance",
+      "rdfs:comment": "A number of uses that are free before the fee applies."
+    },
+    {
+      "@id": "gbs:Calculation",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Calculation",
+      "rdfs:comment": "The amount is worked out from other fees."
+    },
+    {
+      "@id": "gbs:Total",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Total",
+      "rdfs:comment": "The row is the sum of other fees, not a separate charge."
+    },
+    {
+      "@id": "gbs:Exclusion",
+      "@type": "gbs:RuleType",
+      "rdfs:label": "Exclusion",
+      "rdfs:comment": "Something the fee does not cover."
+    },
+    {
+      "@id": "gbs:Stated",
+      "@type": "gbs:RuleStatus",
+      "rdfs:label": "Stated",
+      "rdfs:comment": "The site says this in words, and the fees it covers are named."
+    },
+    {
+      "@id": "gbs:Interpreted",
+      "@type": "gbs:RuleStatus",
+      "rdfs:label": "Interpreted",
+      "rdfs:comment": "The site says this, but deciding which fees it covers needed a reading of the page. The service should confirm it."
+    },
+    {
+      "@id": "gbs:ruleType",
+      "@type": "rdf:Property",
+      "rdfs:label": "rule type",
+      "rdfs:comment": "The kind of rule.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "gbs:RuleType"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:ruleStatus",
+      "@type": "rdf:Property",
+      "rdfs:label": "rule status",
+      "rdfs:comment": "Whether the rule is stated or interpreted.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "gbs:RuleStatus"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:interpretation",
+      "@type": "rdf:Property",
+      "rdfs:label": "interpretation",
+      "rdfs:comment": "For an interpreted rule, the reading of the page that decided which fees it covers.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:appliesTo",
+      "@type": "rdf:Property",
+      "rdfs:label": "applies to",
+      "rdfs:comment": "A fee the rule applies to.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:subjectToRule",
+      "@type": "rdf:Property",
+      "rdfs:label": "subject to rule",
+      "rdfs:comment": "A charging rule that applies to this fee.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:condition",
+      "@type": "rdf:Property",
+      "rdfs:label": "condition",
+      "rdfs:comment": "In plain words, when the fee or rule applies. The quoted evidence is the authority; this is a summary of it.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        },
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:amountPayable",
+      "@type": "rdf:Property",
+      "rdfs:label": "amount payable",
+      "rdfs:comment": "What the person arranging the funeral pays when the condition in its description is met, which can differ from the listed price. When no amount payable applies, the listed price is what is paid.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        },
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:MonetaryAmount"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:fundedBy",
+      "@type": "rdf:Property",
+      "rdfs:label": "funded by",
+      "rdfs:comment": "Who pays the fee instead of the person arranging the funeral. On an amount payable, it applies when that amount's condition is met.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        },
+        {
+          "@id": "schema:MonetaryAmount"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Organization"
+        },
+        {
+          "@id": "schema:FundingScheme"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:includesCharge",
+      "@type": "rdf:Property",
+      "rdfs:label": "includes charge",
+      "rdfs:comment": "A charge already included in this fee. Do not add it again.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Service"
+        },
+        {
+          "@id": "schema:Offer"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:chargedInAdditionTo",
+      "@type": "rdf:Property",
+      "rdfs:label": "charged in addition to",
+      "rdfs:comment": "A fee this one is paid on top of.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:totalOf",
+      "@type": "rdf:Property",
+      "rdfs:label": "total of",
+      "rdfs:comment": "A fee that this row adds up. The row is a total, not a separate charge.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:calculatedFrom",
+      "@type": "rdf:Property",
+      "rdfs:label": "calculated from",
+      "rdfs:comment": "The fee an amount is worked out from.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:calculation",
+      "@type": "rdf:Property",
+      "rdfs:label": "calculation",
+      "rdfs:comment": "How the amount is worked out, in the words of the site.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:chargingPeriod",
+      "@type": "rdf:Property",
+      "rdfs:label": "charging period",
+      "rdfs:comment": "How often the fee is charged, as an ISO 8601 duration.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Duration"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:freePeriod",
+      "@type": "rdf:Property",
+      "rdfs:label": "free period",
+      "rdfs:comment": "An initial period that is not charged, as an ISO 8601 duration.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Duration"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:freeAllowance",
+      "@type": "rdf:Property",
+      "rdfs:label": "free allowance",
+      "rdfs:comment": "How many uses are free before the fee applies.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Number"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:termOfRight",
+      "@type": "rdf:Property",
+      "rdfs:label": "term",
+      "rdfs:comment": "How long the right or memorial paid for lasts, as an ISO 8601 duration.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Duration"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:residencyRequirement",
+      "@type": "rdf:Property",
+      "rdfs:label": "residency requirement",
+      "rdfs:comment": "Whether the fee depends on where the person who has died lived: 'resident' (lived in Gloucester), 'non-resident' or 'any'.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:minimumAge",
+      "@type": "rdf:Property",
+      "rdfs:label": "minimum age",
+      "rdfs:comment": "The youngest age the fee applies to, inclusive.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:QuantitativeValue"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:ageLimit",
+      "@type": "rdf:Property",
+      "rdfs:label": "age limit",
+      "rdfs:comment": "The age at which the fee stops applying. A person who has reached this age uses a different fee.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:QuantitativeValue"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:includesStillborn",
+      "@type": "rdf:Property",
+      "rdfs:label": "includes stillborn",
+      "rdfs:comment": "The fee applies to a stillborn baby.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Boolean"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:excludes",
+      "@type": "rdf:Property",
+      "rdfs:label": "excludes",
+      "rdfs:comment": "Something the fee does not cover, in the words of the site.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        },
+        {
+          "@id": "schema:Offer"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:evidence",
+      "@type": "rdf:Property",
+      "rdfs:label": "evidence",
+      "rdfs:comment": "A quotation from the site that states the rule.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:ChargingRule"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "gbs:Evidence"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:quote",
+      "@type": "rdf:Property",
+      "rdfs:label": "quote",
+      "rdfs:comment": "The words on the site, exactly as written.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:Evidence"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:contentFingerprint",
+      "@type": "rdf:Property",
+      "rdfs:label": "content fingerprint",
+      "rdfs:comment": "A SHA-256 hash of the meaning of a page: the visible text of its main content, its link targets and image descriptions. It changes only when the content does, so it shows whether a cached copy is still current.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:WebPage"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:submissionDeadline",
+      "@type": "rdf:Property",
+      "rdfs:label": "submission deadline",
+      "rdfs:comment": "When the form must reach the council.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:DigitalDocument"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "gbs:SubmissionRequirement"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:minimumNotice",
+      "@type": "rdf:Property",
+      "rdfs:label": "minimum notice",
+      "rdfs:comment": "The least notice the council needs, as a quantity and unit.",
+      "schema:domainIncludes": [
+        {
+          "@id": "gbs:SubmissionRequirement"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:QuantitativeValue"
+        }
+      ]
+    },
+    {
+      "@id": "gbs:completedBy",
+      "@type": "rdf:Property",
+      "rdfs:label": "completed by",
+      "rdfs:comment": "Who usually fills the form in, in the words of the site.",
+      "schema:domainIncludes": [
+        {
+          "@id": "schema:DigitalDocument"
+        }
+      ],
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    }
+  ]
+}

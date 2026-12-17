@@ -1,6 +1,6 @@
 # Memorials
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/ | Last changed: 2026-12-16
 
 Examples of the memorials you can choose. Letters in our brochure and fees list match each type.
 

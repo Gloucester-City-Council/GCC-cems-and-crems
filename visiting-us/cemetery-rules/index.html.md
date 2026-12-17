@@ -1,6 +1,6 @@
 # Cemetery rules
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/ | Last changed: 2026-12-16
 
 These rules apply at Coney Hill Cemetery and Gloucester Old Cemetery on Tredworth Road. They keep graves safe and the grounds easy to maintain.
 

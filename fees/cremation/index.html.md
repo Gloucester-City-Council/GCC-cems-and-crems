@@ -1,6 +1,6 @@
 # Cremation fees
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/ | Last changed: 2026-12-16
 
 These fees apply from 1 April 2026 to 31 March 2027. Prices that include VAT at 20% are marked.
 

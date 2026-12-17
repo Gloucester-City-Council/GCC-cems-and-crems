@@ -1,6 +1,6 @@
 # Gardens of remembrance
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/ | Last changed: 2026-12-16
 
 Our gardens at Coney Hill are set in more than 65 acres.
 

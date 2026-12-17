@@ -1,6 +1,6 @@
 # Contact us
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/ | Last changed: 2026-12-16
 
 Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.
 

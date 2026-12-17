@@ -1,6 +1,6 @@
 # Burials and choosing a grave
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/ | Last changed: 2026-12-16
 
 Choosing a grave is an important decision. Each type of grave gives you different choices about memorials, upkeep and personal touches.
 

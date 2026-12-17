@@ -1,6 +1,6 @@
 # Memorial benches
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/ | Last changed: 2026-12-16
 
 A permanent bench where you can sit and remember a loved one.
 

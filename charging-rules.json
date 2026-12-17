@@ -1,0 +1,1118 @@
+{
+  "_readme": [
+    "Charging rules for the fee tables, so the structured data says what a person actually pays, not only the published price.",
+    "Each rule names the fee rows it applies to by their exact text and table caption, and quotes the sentences on the site that state it.",
+    "The build stops if a row or a quote is not on the page word for word, or if a £ amount in a quote does not match the fee it refers to.",
+    "status 'stated': the page says this in words. status 'interpreted': the page says it, but deciding which rows it covers took a reading of the page; 'interpretation' says what that reading was. Interpreted rules need the service to confirm them.",
+    "Rule types: Eligibility, Exemption, ThirdPartyFunding, IncludedCharge, AdditionalCharge, Residency, RecurringCharge, Term, FreeAllowance, Calculation, Total, Exclusion."
+  ],
+  "funders": {
+    "cff": {
+      "name": "Children’s Funeral Fund for England",
+      "url": "https://www.gov.uk/childrens-funeral-fund",
+      "checkOn": "arranging-a-funeral/help-with-costs/"
+    }
+  },
+  "rules": [
+    {
+      "key": "adult-cremation-age",
+      "type": "Eligibility",
+      "status": "interpreted",
+      "interpretation": "The page gives these five prices as the prices for people aged 17 or over. Children under 17 use the two child fees in the same table.",
+      "name": "Cremation service fees are for people aged 17 or over",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Direct cremation, not attended, 9am to 10am",
+            "Sunrise cremation, 10 minute service including time to enter and leave, 9am to 10am",
+            "Classic cremation, 20 minute service with 5 minutes to enter and 5 minutes to leave",
+            "45 minute cremation, 35 minute service with 5 minutes to enter and 5 minutes to leave",
+            "Double cremation, 50 minute service with 5 minutes to enter and 5 minutes to leave"
+          ]
+        }
+      ],
+      "age": {
+        "minYears": 17
+      },
+      "condition": "The person who has died was aged 17 or over",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Prices for people aged 17 or over include the medical referee fee and the mercury abatement fee."
+        }
+      ]
+    },
+    {
+      "key": "adult-cremation-includes",
+      "type": "IncludedCharge",
+      "status": "stated",
+      "name": "Cremation service fees include the medical referee fee, the mercury abatement fee and the music library",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Direct cremation, not attended, 9am to 10am",
+            "Sunrise cremation, 10 minute service including time to enter and leave, 9am to 10am",
+            "Classic cremation, 20 minute service with 5 minutes to enter and 5 minutes to leave",
+            "45 minute cremation, 35 minute service with 5 minutes to enter and 5 minutes to leave",
+            "Double cremation, 50 minute service with 5 minutes to enter and 5 minutes to leave"
+          ]
+        }
+      ],
+      "includes": [
+        {
+          "row": {
+            "page": "fees/cremation/",
+            "table": "Cremation services",
+            "row": "Medical referee fee"
+          }
+        },
+        {
+          "name": "Mercury abatement fee"
+        },
+        {
+          "name": "Use of the Obitus music library"
+        }
+      ],
+      "condition": "Do not add the medical referee fee or the mercury abatement fee to these prices",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Prices for people aged 17 or over include the medical referee fee and the mercury abatement fee."
+        },
+        {
+          "page": "fees/cremation/",
+          "quote": "Their fee of £68.00 is already included in the price of every cremation service for people aged 17 or over, so you do not pay it twice."
+        },
+        {
+          "page": "fees/cremation/",
+          "quote": "All services include use of the Obitus music library."
+        },
+        {
+          "page": "cremation/types-of-service/",
+          "quote": "Every fee includes:"
+        },
+        {
+          "page": "cremation/types-of-service/",
+          "quote": "use of the Obitus music library"
+        }
+      ]
+    },
+    {
+      "key": "child-cremation-age",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Child cremation fees by age",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Stillborn baby or child up to 3 months old"
+          ]
+        }
+      ],
+      "age": {
+        "maxMonths": 3,
+        "includesStillborn": true
+      },
+      "condition": "A stillborn baby, or a child up to 3 months old",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Stillborn baby or child up to 3 months old"
+        }
+      ]
+    },
+    {
+      "key": "child-cremation-age-older",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Child cremation fee from 3 months to the 17th birthday",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Child from 3 months old up to their 17th birthday"
+          ]
+        }
+      ],
+      "age": {
+        "minMonths": 3,
+        "maxYears": 17
+      },
+      "condition": "A child from 3 months old up to their 17th birthday",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Child from 3 months old up to their 17th birthday"
+        }
+      ]
+    },
+    {
+      "key": "child-cremation-exemption",
+      "type": "Exemption",
+      "status": "stated",
+      "name": "No cremation or medical referee fee for a child under 17",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Stillborn baby or child up to 3 months old",
+            "Child from 3 months old up to their 17th birthday"
+          ]
+        },
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Medical referee fee"
+          ],
+          "condition": "When the cremation is for a child under 17"
+        }
+      ],
+      "amountPayable": 0,
+      "condition": "The person who has died was a child under 17",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "You do not pay the fees for a child under 17, or the medical referee fees for them."
+        },
+        {
+          "page": "cremation/types-of-service/",
+          "quote": "You do not pay for the cremation of a child under 17."
+        },
+        {
+          "page": "fees/",
+          "quote": "You do not pay for the burial or cremation of a child under 17."
+        },
+        {
+          "page": "arranging-a-funeral/help-with-costs/",
+          "quote": "You do not pay our burial or cremation fees for a child under 17, including the medical referee fee."
+        }
+      ]
+    },
+    {
+      "key": "child-interment-exemption",
+      "type": "Exemption",
+      "status": "stated",
+      "name": "No interment fee for a child under 17",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Stillborn baby or child up to 3 months old, depth up to 5ft",
+            "Child from 3 months old up to their 17th birthday, depth up to 5ft"
+          ]
+        }
+      ],
+      "amountPayable": 0,
+      "condition": "The person who has died was a child under 17",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "You do not pay for the burial or cremation of a child under 17."
+        },
+        {
+          "page": "arranging-a-funeral/when-a-baby-dies/",
+          "quote": "You do not pay for the cremation or burial of a baby or child under 17."
+        },
+        {
+          "page": "arranging-a-funeral/help-with-costs/",
+          "quote": "You do not pay our burial or cremation fees for a child under 17, including the medical referee fee."
+        }
+      ]
+    },
+    {
+      "key": "child-fees-funded",
+      "type": "ThirdPartyFunding",
+      "status": "stated",
+      "name": "Child burial and cremation fees are claimed from the Children’s Funeral Fund for England",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Stillborn baby or child up to 3 months old",
+            "Child from 3 months old up to their 17th birthday"
+          ]
+        },
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Medical referee fee"
+          ],
+          "condition": "When the cremation is for a child under 17"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Stillborn baby or child up to 3 months old, depth up to 5ft",
+            "Child from 3 months old up to their 17th birthday, depth up to 5ft"
+          ]
+        }
+      ],
+      "fundedBy": "cff",
+      "condition": "The person who has died was a child under 17. The council claims the fee; the family does not need to apply.",
+      "evidence": [
+        {
+          "page": "arranging-a-funeral/help-with-costs/",
+          "quote": "We claim these fees from the Children’s Funeral Fund for England, so you do not need to apply to us."
+        },
+        {
+          "page": "arranging-a-funeral/when-a-baby-dies/",
+          "quote": "We claim the fee from the Children’s Funeral Fund."
+        }
+      ]
+    },
+    {
+      "key": "medical-referee-standalone",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "The medical referee fee is only charged on its own in some situations",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Medical referee fee"
+          ]
+        }
+      ],
+      "condition": "Only charged on its own in some situations. It is already in every cremation service fee for people aged 17 or over, and not paid for a child under 17. Call 01452 396 902 to find out more.",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "The medical referee fee is only charged on its own in some situations."
+        },
+        {
+          "page": "fees/cremation/",
+          "quote": "Their fee of £68.00 is already included in the price of every cremation service for people aged 17 or over, so you do not pay it twice."
+        }
+      ]
+    },
+    {
+      "key": "four-pm-service",
+      "type": "AdditionalCharge",
+      "status": "stated",
+      "name": "A service at 4pm costs extra",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "4pm service, additional charge"
+          ]
+        }
+      ],
+      "condition": "The service is at 4pm. Charged on top of the cremation fee.",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "4pm service, additional charge"
+        },
+        {
+          "page": "cremation/types-of-service/",
+          "quote": "A service at 4pm costs £170.00 extra."
+        }
+      ]
+    },
+    {
+      "key": "body-parts",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Cremation of body parts when the cremation took place elsewhere",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Cremation of body parts, when the cremation took place elsewhere"
+          ]
+        }
+      ],
+      "condition": "The cremation of the person took place elsewhere",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Cremation of body parts, when the cremation took place elsewhere"
+        }
+      ]
+    },
+    {
+      "key": "organ",
+      "type": "AdditionalCharge",
+      "status": "interpreted",
+      "interpretation": "Linked as an extra to both chapel fees, because the organ row says 'any service in the chapel' and the burial fees page says the organ can be played at a burial service in the chapel. Cremation services held in the chapel are also services in the chapel.",
+      "name": "Use of the organ, for any service in the chapel",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "rows": [
+            "Use of organ, any service in the chapel"
+          ]
+        }
+      ],
+      "inAdditionTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Cremation services",
+          "row": "Use of chapel for a memorial service"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Chapel and grave ownership",
+          "row": "Use of chapel for a burial service"
+        }
+      ],
+      "condition": "Any service in the chapel. It cannot be played at the graveside.",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Use of organ, any service in the chapel"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "If you hold the burial service in the chapel, you can have the organ played. Use of the organ costs £28.00. It cannot be played at the graveside."
+        }
+      ]
+    },
+    {
+      "key": "scattering-ashes",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Scattering ashes: the fee depends on where the cremation took place",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Ashes and caskets",
+          "rows": [
+            "Scattering ashes, cremation at Gloucester, by appointment"
+          ],
+          "condition": "The cremation took place at Gloucester. By appointment."
+        },
+        {
+          "page": "fees/cremation/",
+          "table": "Ashes and caskets",
+          "rows": [
+            "Scattering ashes, cremation elsewhere"
+          ],
+          "condition": "The cremation took place elsewhere"
+        }
+      ],
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Scattering ashes, cremation at Gloucester, by appointment"
+        },
+        {
+          "page": "fees/cremation/",
+          "quote": "Scattering ashes, cremation elsewhere"
+        }
+      ]
+    },
+    {
+      "key": "holding-ashes",
+      "type": "RecurringCharge",
+      "status": "stated",
+      "name": "Holding ashes is charged each month after the first month",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Ashes and caskets",
+          "rows": [
+            "Holding ashes, per month after the first month"
+          ]
+        }
+      ],
+      "period": "P1M",
+      "freePeriod": "P1M",
+      "condition": "Charged per month. The first month is not charged.",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Holding ashes, per month after the first month"
+        }
+      ]
+    },
+    {
+      "key": "slideshow-extra-photos",
+      "type": "AdditionalCharge",
+      "status": "stated",
+      "name": "Extra 25 photos for a simple slideshow",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Multimedia services",
+          "rows": [
+            "Extra 25 photos for a simple slideshow"
+          ]
+        }
+      ],
+      "inAdditionTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Multimedia services",
+          "row": "Simple slideshow, up to 25 photos on a loop"
+        }
+      ],
+      "condition": "Added to a simple slideshow",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Extra 25 photos for a simple slideshow"
+        }
+      ]
+    },
+    {
+      "key": "additional-copies",
+      "type": "AdditionalCharge",
+      "status": "stated",
+      "name": "Each additional DVD, Blu-ray or USB copy",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Multimedia services",
+          "rows": [
+            "Each additional DVD, Blu-ray or USB copy"
+          ]
+        }
+      ],
+      "inAdditionTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Multimedia services",
+          "row": "DVD, Blu-ray or USB copy of a tribute or webcast"
+        }
+      ],
+      "condition": "Each copy after the first",
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Each additional DVD, Blu-ray or USB copy"
+        }
+      ]
+    },
+    {
+      "key": "downloads",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "A download costs less when ordered with a webcast or tribute",
+      "appliesTo": [
+        {
+          "page": "fees/cremation/",
+          "table": "Multimedia services",
+          "rows": [
+            "Download of a tribute or webcast, ordered on its own"
+          ],
+          "condition": "Ordered on its own"
+        },
+        {
+          "page": "fees/cremation/",
+          "table": "Multimedia services",
+          "rows": [
+            "Download link, ordered with a webcast or tribute"
+          ],
+          "condition": "Ordered with a webcast or tribute"
+        }
+      ],
+      "evidence": [
+        {
+          "page": "fees/cremation/",
+          "quote": "Download of a tribute or webcast, ordered on its own"
+        },
+        {
+          "page": "fees/cremation/",
+          "quote": "Download link, ordered with a webcast or tribute"
+        }
+      ]
+    },
+    {
+      "key": "burial-rights-residents",
+      "type": "Residency",
+      "status": "stated",
+      "name": "Burial rights fees for Gloucester residents",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Gloucester residents"
+        }
+      ],
+      "residency": "resident",
+      "condition": "The person who has died lived in Gloucester",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Fees are higher if the person who has died did not live in Gloucester."
+        }
+      ]
+    },
+    {
+      "key": "burial-rights-non-residents",
+      "type": "Residency",
+      "status": "stated",
+      "name": "Burial rights fees for non-residents",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Non-residents"
+        }
+      ],
+      "residency": "non-resident",
+      "condition": "The person who has died did not live in Gloucester",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Fees are higher if the person who has died did not live in Gloucester."
+        }
+      ]
+    },
+    {
+      "key": "interment-any-residency",
+      "type": "Residency",
+      "status": "stated",
+      "name": "Interment fees are the same for residents and non-residents",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Interment"
+        }
+      ],
+      "residency": "any",
+      "condition": "The same fee whether or not the person who has died lived in Gloucester",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "These fees are the same for residents and non-residents."
+        }
+      ]
+    },
+    {
+      "key": "woodland-includes-interment",
+      "type": "IncludedCharge",
+      "status": "stated",
+      "name": "Woodland burial includes interment",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Gloucester residents",
+          "rows": [
+            "Woodland burial, including interment"
+          ]
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Non-residents",
+          "rows": [
+            "Woodland burial, including interment"
+          ]
+        }
+      ],
+      "includes": [
+        {
+          "name": "Interment"
+        }
+      ],
+      "condition": "Do not add an interment fee",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Woodland burial, including interment"
+        }
+      ]
+    },
+    {
+      "key": "interment-age",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Interment fees by age and depth",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Stillborn baby or child up to 3 months old, depth up to 5ft"
+          ],
+          "condition": "A stillborn baby, or a child up to 3 months old. Depth up to 5ft.",
+          "age": {
+            "maxMonths": 3,
+            "includesStillborn": true
+          }
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Child from 3 months old up to their 17th birthday, depth up to 5ft"
+          ],
+          "condition": "A child from 3 months old up to their 17th birthday. Depth up to 5ft.",
+          "age": {
+            "minMonths": 3,
+            "maxYears": 17
+          }
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Person aged 17 or over, depth up to 5ft"
+          ],
+          "condition": "A person aged 17 or over. Depth up to 5ft.",
+          "age": {
+            "minYears": 17
+          }
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Person aged 17 or over, depth up to 7ft"
+          ],
+          "condition": "A person aged 17 or over. Depth up to 7ft.",
+          "age": {
+            "minYears": 17
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Stillborn baby or child up to 3 months old, depth up to 5ft"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Child from 3 months old up to their 17th birthday, depth up to 5ft"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Person aged 17 or over, depth up to 5ft"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Person aged 17 or over, depth up to 7ft"
+        }
+      ]
+    },
+    {
+      "key": "grave-for-three-child-first",
+      "type": "Calculation",
+      "status": "stated",
+      "name": "A grave bought and dug for three where the first burial is a child",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Stillborn baby or child up to 3 months old, depth up to 5ft",
+            "Child from 3 months old up to their 17th birthday, depth up to 5ft"
+          ]
+        }
+      ],
+      "calculation": {
+        "from": {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "row": "Person aged 17 or over, depth up to 7ft"
+        },
+        "less": "the child fee"
+      },
+      "condition": "A grave is bought and dug for three and the first burial is a child. The fee is £1,254.50 less the child fee. The page does not say who pays this amount.",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Where a grave is bought and dug for three and the first burial is a child, the fee is £1,254.50 less the child fee."
+        }
+      ]
+    },
+    {
+      "key": "extra-depth",
+      "type": "AdditionalCharge",
+      "status": "stated",
+      "name": "Extra depth, 7ft to 9ft",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Extra depth, 7ft to 9ft"
+          ]
+        }
+      ],
+      "condition": "The grave is dug from 7ft to 9ft",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Extra depth, 7ft to 9ft"
+        }
+      ]
+    },
+    {
+      "key": "shoring",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Shoring for a large coffin",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Shoring for a coffin over 7ft 2in long or 2ft 8in wide"
+          ],
+          "condition": "The coffin is over 7ft 2in long or 2ft 8in wide"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Interment",
+          "rows": [
+            "Shoring for a coffin over 7ft 2in long or 2ft 8in wide, reopened grave"
+          ],
+          "condition": "The coffin is over 7ft 2in long or 2ft 8in wide, and the grave is being reopened"
+        }
+      ],
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Shoring for a coffin over 7ft 2in long or 2ft 8in wide"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Shoring for a coffin over 7ft 2in long or 2ft 8in wide, reopened grave"
+        }
+      ]
+    },
+    {
+      "key": "ashes-in-a-grave",
+      "type": "Eligibility",
+      "status": "stated",
+      "name": "Burying or pouring ashes in a grave",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains in a grave",
+          "rows": [
+            "Burial of ashes in an earth grave with Exclusive Right of Burial"
+          ],
+          "condition": "An earth grave with Exclusive Right of Burial"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains in a grave",
+          "rows": [
+            "Burial of two sets of ashes at the same time and place"
+          ],
+          "condition": "Two sets of ashes buried at the same time and place"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains in a grave",
+          "rows": [
+            "Pouring ashes into a grave, cremation at Gloucester"
+          ],
+          "condition": "The cremation took place at Gloucester"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains in a grave",
+          "rows": [
+            "Pouring ashes into a grave, cremation elsewhere"
+          ],
+          "condition": "The cremation took place elsewhere"
+        }
+      ],
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Burial of ashes in an earth grave with Exclusive Right of Burial"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Burial of two sets of ashes at the same time and place"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Pouring ashes into a grave, cremation at Gloucester"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Pouring ashes into a grave, cremation elsewhere"
+        }
+      ]
+    },
+    {
+      "key": "cremated-remains-garden-total",
+      "type": "Total",
+      "status": "stated",
+      "name": "Cremated remains garden: total of the three fees",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains garden",
+          "rows": [
+            "Total"
+          ]
+        }
+      ],
+      "components": [
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains garden",
+          "row": "Burial rights for cremated remains"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains garden",
+          "row": "Interment fee"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Cremated remains garden",
+          "row": "Permission for a memorial"
+        }
+      ],
+      "condition": "This is the sum of the three fees above it in the table, not an extra charge. Do not add it to them.",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Total"
+        }
+      ]
+    },
+    {
+      "key": "additional-inscription",
+      "type": "AdditionalCharge",
+      "status": "stated",
+      "name": "Each additional inscription after the first",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Permission to place a memorial",
+          "rows": [
+            "Each additional inscription after the first"
+          ]
+        }
+      ],
+      "condition": "Each inscription after the first",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Each additional inscription after the first"
+        }
+      ]
+    },
+    {
+      "key": "grave-maintenance",
+      "type": "RecurringCharge",
+      "status": "stated",
+      "name": "Grave maintenance is charged each year",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Grave maintenance"
+        }
+      ],
+      "period": "P1Y",
+      "condition": "Charged per grave, each year",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Keeping tidy, per grave each year (includes VAT)"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Keeping tidy, Commonwealth war grave, each year (includes VAT)"
+        }
+      ]
+    },
+    {
+      "key": "record-searches",
+      "type": "FreeAllowance",
+      "status": "stated",
+      "name": "The first three record searches are free",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Family history records",
+          "rows": [
+            "Searching burial and cremation records, after the first 3 free searches (includes VAT)"
+          ]
+        }
+      ],
+      "freeAllowance": 3,
+      "condition": "The first three single person searches are free. The fee applies to searches after that.",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "Searching burial and cremation records, after the first 3 free searches (includes VAT)"
+        },
+        {
+          "page": "visiting-us/family-history/",
+          "quote": "The first three single person searches are free. After that there is a charge of £59.00 to search additional records."
+        }
+      ]
+    },
+    {
+      "key": "burial-rights-term",
+      "type": "Term",
+      "status": "stated",
+      "name": "Length of burial rights",
+      "appliesTo": [
+        {
+          "page": "fees/burial/",
+          "table": "Gloucester residents",
+          "rows": [
+            "Exclusive Right of Burial, 50 years",
+            "Renewal of burial rights, 50 years"
+          ],
+          "term": "P50Y"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Gloucester residents",
+          "rows": [
+            "Exclusive Right of Burial, 75 years"
+          ],
+          "term": "P75Y"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Gloucester residents",
+          "rows": [
+            "Exclusive Right of Burial, 99 years"
+          ],
+          "term": "P99Y"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Non-residents",
+          "rows": [
+            "Exclusive Right of Burial, 50 years"
+          ],
+          "term": "P50Y"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Non-residents",
+          "rows": [
+            "Exclusive Right of Burial, 75 years"
+          ],
+          "term": "P75Y"
+        },
+        {
+          "page": "fees/burial/",
+          "table": "Non-residents",
+          "rows": [
+            "Exclusive Right of Burial, 99 years"
+          ],
+          "term": "P99Y"
+        }
+      ],
+      "condition": "The right lasts for the number of years in the fee name",
+      "evidence": [
+        {
+          "page": "fees/burial/",
+          "quote": "When you buy a grave you are buying the Exclusive Right of Burial, not the land."
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Exclusive Right of Burial, 50 years"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Exclusive Right of Burial, 75 years"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Exclusive Right of Burial, 99 years"
+        },
+        {
+          "page": "fees/burial/",
+          "quote": "Renewal of burial rights, 50 years"
+        }
+      ]
+    },
+    {
+      "key": "twenty-year-memorials",
+      "type": "Term",
+      "status": "stated",
+      "name": "20 year memorials",
+      "appliesTo": [
+        {
+          "page": "fees/memorials/",
+          "table": "Bronze plaques"
+        },
+        {
+          "page": "fees/memorials/",
+          "table": "Granite and wall plaques"
+        },
+        {
+          "page": "fees/memorials/",
+          "table": "Benches"
+        },
+        {
+          "page": "fees/memorials/",
+          "table": "Trees and roses with plaques"
+        }
+      ],
+      "term": "P20Y",
+      "condition": "These memorials are listed under the heading '20 year memorials'",
+      "evidence": [
+        {
+          "page": "fees/memorials/",
+          "quote": "20 year memorials"
+        }
+      ]
+    },
+    {
+      "key": "memorial-renewal",
+      "type": "RecurringCharge",
+      "status": "stated",
+      "name": "Renewing a 20 year memorial",
+      "appliesTo": [
+        {
+          "page": "fees/memorials/",
+          "table": "Renewal for 20 years"
+        }
+      ],
+      "period": "P20Y",
+      "condition": "Renews the memorial for 20 years",
+      "evidence": [
+        {
+          "page": "fees/memorials/",
+          "quote": "Renewal for 20 years"
+        }
+      ]
+    },
+    {
+      "key": "lavender-lane-tablet",
+      "type": "Exclusion",
+      "status": "stated",
+      "name": "The Lavender Lane tablet itself is bought through a stonemason",
+      "appliesTo": [
+        {
+          "page": "fees/memorials/",
+          "table": "Granite and wall plaques",
+          "rows": [
+            "Lavender Lane memorial garden space and permission for a flat tablet"
+          ]
+        }
+      ],
+      "excludes": "The tablet, which is bought through a registered stonemason",
+      "condition": "This fee is for the garden space and permission only",
+      "evidence": [
+        {
+          "page": "fees/memorials/",
+          "quote": "Lavender Lane tablets are bought through a registered stonemason."
+        }
+      ]
+    }
+  ]
+}

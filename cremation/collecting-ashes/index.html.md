@@ -1,6 +1,6 @@
 # Collecting ashes
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/ | Last changed: 2026-12-16
 
 After a cremation, the ashes are kept safely at the crematorium until you tell us what you would like to do. This page explains how to collect them.
 

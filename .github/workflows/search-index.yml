@@ -14,6 +14,10 @@ on:
       - "llms.txt"
       - "llms-full.txt"
       - "graph.jsonld"
+      - "catalog.jsonld"
+      - "provenance.json"
+      - "robots.txt"
+      - "vocab/**"
       - "**/index.html.md"
   workflow_dispatch: {}
 
@@ -40,12 +44,16 @@ jobs:
       - name: Build metadata, search index and page chunks
         run: npm run build
 
+      - name: Check every published fee against the fee pages
+        run: npm run check
+
       - name: Check the output exists
         run: |
           test -f pagefind/pagefind.js || (echo "Missing pagefind/pagefind.js" && exit 1)
           test -s rag/chunks.jsonl || (echo "Missing rag/chunks.jsonl" && exit 1)
           test -s llms.txt || (echo "Missing llms.txt" && exit 1)
           test -s graph.jsonld || (echo "Missing graph.jsonld" && exit 1)
+          test -s catalog.jsonld || (echo "Missing catalog.jsonld" && exit 1)
 
       - name: Commit changes to this branch
         env:
@@ -53,7 +61,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pagefind rag llms.txt llms-full.txt graph.jsonld ':(glob)**/*.html' ':(glob)**/index.html.md'
+          git add pagefind rag llms.txt llms-full.txt graph.jsonld catalog.jsonld provenance.json robots.txt sitemap.xml vocab ':(glob)**/*.html' ':(glob)**/index.html.md'
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0

@@ -1,6 +1,6 @@
 # Regulations and your rights
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/ | Last changed: 2026-12-16
 
 Balancing personal choice with safe and respectful spaces. Regulations help us keep our cemeteries and crematorium grounds safe, attractive and accessible for everyone who visits.
 

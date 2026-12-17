@@ -1,6 +1,6 @@
 # What's on
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/ | Last changed: 2026-12-16
 
 Everything on this page is free and open to all. You do not need to book, and you do not need to tell us you are coming.
 

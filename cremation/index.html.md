@@ -1,6 +1,6 @@
 # Cremation
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/ | Last changed: 2026-12-16
 
 Gloucester Crematorium is at Coney Hill, set in more than 65 acres planted with cherry and rose trees. The chapel seats 120 people.
 

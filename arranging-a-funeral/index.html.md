@@ -1,6 +1,6 @@
 # Arranging a funeral
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/ | Last changed: 2026-12-16
 
 There is no rush. Most families work through this with a funeral director, who will contact us on your behalf. This page sets out the steps and the choices you will be asked to make.
 

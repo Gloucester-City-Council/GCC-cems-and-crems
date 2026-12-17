@@ -1,6 +1,6 @@
 # The chapel
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/ | Last changed: 2026-12-16
 
 The chapel at Coney Hill seats 120 people.
 

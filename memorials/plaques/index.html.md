@@ -1,6 +1,6 @@
 # Plaques
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/ | Last changed: 2026-12-16
 
 A plaque in one of our gardens, for 20 years. We write to you when the 20 years end and offer to renew it.
 

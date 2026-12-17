@@ -1,0 +1,3498 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "gbs": "https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld#",
+    "dct:modified": {
+      "@type": "xsd:date"
+    },
+    "dcat:byteSize": {
+      "@type": "xsd:nonNegativeInteger"
+    }
+  },
+  "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#catalog",
+  "@type": "dcat:Catalog",
+  "dct:title": "Gloucester Bereavement Services: machine-readable versions",
+  "dct:description": "Gloucester City Council's bereavement services. We run Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. This site explains arranging a funeral, cremation, burial, memorials, fees, forms, visiting the sites and support after a death. This catalogue lists every machine-readable version of the site, what each is for, its format, size and checksum, and when its content last changed. Compare a checksum or a page's content fingerprint with a cached copy to see whether it is still current.",
+  "dct:publisher": {
+    "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation",
+    "@type": "foaf:Organization",
+    "foaf:name": "Gloucester Bereavement Services"
+  },
+  "foaf:homepage": {
+    "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/"
+  },
+  "dcat:version": "2026-12-16.b31223ff0d",
+  "dct:modified": "2026-12-16",
+  "dcat:dataset": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#structured-data",
+      "dct:title": "Structured data for the whole site",
+      "dct:description": "Every page's schema.org graph merged into one file: the organisation, places, services, events, forms, every fee with a persistent identifier, and the charging rules that say what a person actually pays.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Merged graph",
+          "dct:description": "JSON-LD. Uses schema.org and the Gloucester Bereavement Services vocabulary for charging rules.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/graph.jsonld"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+          },
+          "dct:conformsTo": [
+            {
+              "@id": "https://schema.org/"
+            },
+            {
+              "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld"
+            }
+          ],
+          "dcat:byteSize": 569567,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "71dcfb4f1384e9245edf690a6997c02af942fd25e34b3ae380b2d2e4e8214462"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Vocabulary",
+          "dct:description": "Definitions of the terms used where schema.org has none.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+          },
+          "dct:conformsTo": [
+            {
+              "@id": "http://www.w3.org/2000/01/rdf-schema#"
+            }
+          ],
+          "dcat:byteSize": 16572,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "0986fd3f7abb0b0865ed4b937b5d9989ec9b99c16ee81fc0e4d6031a032f03d3"
+          }
+        }
+      ],
+      "dcat:version": "2026-12-16.b31223ff0d",
+      "dct:modified": "2026-12-16"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#ai-guide",
+      "dct:title": "Guide to the site for AI tools",
+      "dct:description": "A map of every page with its description and key facts, and every page as Markdown in one file.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "llms.txt",
+          "dct:description": "Start here. Lists every page by section, with links to Markdown copies.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/llms.txt"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dct:conformsTo": [
+            {
+              "@id": "https://llmstxt.org/"
+            }
+          ],
+          "dcat:byteSize": 14779,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "a92dcccc7a65602b2baf5a661bbe572ffc601a0d2b071a26bedc919ac5c2da28"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "llms-full.txt",
+          "dct:description": "Every page as Markdown, in one file.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/llms-full.txt"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dct:conformsTo": [
+            {
+              "@id": "https://llmstxt.org/"
+            }
+          ],
+          "dcat:byteSize": 165466,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "0a919c6fd565cc5c4bb1c0032bd6dda0fc1392451d1f54138a98dd289d6d6969"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:version": "2026-12-16.b31223ff0d",
+      "dct:modified": "2026-12-16"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#retrieval-chunks",
+      "dct:title": "Page text in chunks for retrieval",
+      "dct:description": "One JSON record per section of each page, with a link to that section, the heading path, the date the page last changed, and the identifiers of any fees and charging rules it covers.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Chunks",
+          "dct:description": "JSON Lines, one chunk per line.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/rag/chunks.jsonl"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/jsonl"
+          },
+          "dct:conformsTo": [
+            {
+              "@id": "https://jsonlines.org/"
+            }
+          ],
+          "dcat:byteSize": 365690,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "fbfeb0a9654e48d50dbe324e0ecf899b79e3f5eae6f209ceaa72c1d743eca67e"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Pages",
+          "dct:description": "One record per page: title, description, date last changed, fingerprint, Markdown address.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/rag/pages.json"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json"
+          },
+          "dcat:byteSize": 32075,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "fdc188246d1ff745bcc821fee35026207348599b765aea98640addf2a900159f"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:version": "2026-12-16.b31223ff0d",
+      "dct:modified": "2026-12-16"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#forms",
+      "dct:title": "Forms and documents",
+      "dct:description": "The forms and policies people download from the forms page.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Notice of cremation",
+          "dct:description": "Needed to book any cremation, usually filled in by your funeral director.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/notice-of-cremation.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 240906,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "596a3e80a2c63c84eefd8d52222fda0ab5c8d0f954f4986ad97a26c59eff07a8"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Cremation Form 1, application for cremation",
+          "dct:description": "Needed for every cremation. The applicant fills it in, usually the next of kin or executor.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/cremation-form-1-application-for-cremation.pdf"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/pdf"
+          },
+          "dcat:byteSize": 136763,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "c1abf7844d60d684281a095fd5acaeb26bb2f5bf0a47d364423dce506ce93895"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Cremation Form 2, application for cremation of body parts",
+          "dct:description": "Only needed when body parts are cremated separately. The applicant fills it in.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/cremation-form-2-body-parts.pdf"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/pdf"
+          },
+          "dcat:byteSize": 150300,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "adfde91aa4dc7e4aa69331338cd815f1dd25003cf1062f99fa19347890f2bfc2"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Cremation Form 3, application for cremation of a stillborn baby",
+          "dct:description": "Needed for a baby stillborn after 24 weeks of pregnancy. A parent fills it in, often with help from the hospital or funeral director.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/cremation-form-3-stillborn-baby.pdf"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/pdf"
+          },
+          "dcat:byteSize": 109574,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "044a5efa772ae25161f7ce411fb92170d8dcd874bc1d9d9a79b723e4ca8f5a44"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Notice of interment, lawn cemetery",
+          "dct:description": "Needed to book a burial in a lawn grave, usually filled in by your funeral director.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/notice-of-interment-lawn-cemetery.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 220502,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "8a32df53cb903ae9dea08765bb374642c6222164ccb4b403b37578118ae33e69"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Notice of interment, common grave",
+          "dct:description": "Needed to book a burial in a common grave, usually filled in by your funeral director.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/notice-of-interment-common-grave.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 200942,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "faace008843431e04ba28f0772388575abcd2294fbbf134fb8f653e33773b9e7"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Oak Court Gardens, burial of ashes",
+          "dct:description": "Needed to bury ashes in Oak Court Gardens. The person arranging it fills it in.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/oak-garden-courts-interment-of-cremated-remains.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 204603,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "b96774ab6a08bb922079d22c6b7ffe72267e8de4565606b6e683bb26bac345fc"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Memorial plaques order form",
+          "dct:description": "Use this to order a wall, kerb or granite book plaque. You fill it in yourself.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/memorial-plaques-order-form.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 200494,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "a1731b49ba05ca2e70590df6404960fda3ecc48dca9494938e906a0a9d4b739c"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Rose tree and tree plaque order form",
+          "dct:description": "Use this to order a rose tree, tree plaque, heart plaque or woodland post. You fill it in yourself.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/standard-rose-tree-plaque-order-form.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 205062,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "0931fcc25bc7311583c559ba75887faa37bc12f3f6b57fa489a80a2b238baf4c"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Sanctum 2000 order form",
+          "dct:description": "Use this to order a Sanctum 2000. You fill it in yourself.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/sanctum-2000-order-form.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 245741,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "a40183bb9d3395912ce1b1da1f99538fa12e72014984c95d63a4924446c85d7f"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Bench order form",
+          "dct:description": "Use this to order a wooden or granite bench. You fill it in yourself.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/bench-order-form.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 199344,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "52560bb15ca3b64214e36578359b79b489a4c94a3ba999ffe69324a407935b0e"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Lifelong memorial order form",
+          "dct:description": "Use this to order a Book of Remembrance entry or a Memory Lane block. You fill it in yourself.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/lifelong-memorial-order-form.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 195137,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "5704d21845ceebe31d23e61263ff8db468894e478726b996b3b64b81da1a944b"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Cemetery rules, cemetery copy",
+          "dct:description": "Signed by the grave owner before a burial. The funeral director returns it with the notice of interment.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/cemetery-rules-funeral-directors.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 191355,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "67528f5277f3af7f33c7ce3478b01a358f371e43a416d600fb1fdfddb7fa80e2"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Cemetery rules, customer copy",
+          "dct:description": "Signed by the grave owner before a burial. The family keeps this copy.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/cemetery-rules-public.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 190504,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "640a5d776fd5282d006ce732ce249f0d52788d785dbdc6754065ecc6fe339d30"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Infant cremation policy",
+          "dct:description": "Our full policy, for funeral directors and hospital staff.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/infant-cremation-policy.docx"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "dcat:byteSize": 190747,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9234683b12119194dc6c9b110e3416251a36d0a5413b2309367460a954106025"
+          }
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/"
+      }
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#sitemap",
+      "dct:title": "Sitemap",
+      "dct:description": "Every page address, with the date its content last changed.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "sitemap.xml",
+          "dct:description": "XML sitemap.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/sitemap.xml"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/application/xml"
+          },
+          "dct:conformsTo": [
+            {
+              "@id": "https://www.sitemaps.org/protocol.html"
+            }
+          ],
+          "dcat:byteSize": 6996,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e2a120ee9589a383adaaeb5ee559a3d74caf5b37123e31b1d589d7e56e2c79fb"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/home",
+      "dct:title": "Gloucester Bereavement Services",
+      "dct:description": "Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. Arranging a funeral, visiting a grave, fees, forms and support after a death.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 39212,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "47dd278c2c16032a0f08dcbdc7211297c87494636b2e2a166822079c8d0953da"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4113,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "4ddef8e1fa5c01ad45628852245368786ba36b2024be4f2078f4990241b458f2"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8ebc6a406c0b934476aa6811a4183de0ac5954c990ffe4de2795da7f4982667a"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/arranging-a-funeral",
+      "dct:title": "Arranging a funeral",
+      "dct:description": "There is no rush. Most families work through this with a funeral director, who will contact us on your behalf. This page sets out the steps and the choices you will be asked to make.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 39519,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9311e9472dbd20fb01b347cacf6285083b23fbdf75c25d13649c94228d6c27f3"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 6135,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "fb190671d6d88198096c6cdd5923e0506426f69bb65c8d4d6cf6e4c525b01e7a"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:44a6d3c5ec10ac19e10356b6504fad974e10f88ea38517deb292fd8aeff64d25"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/arranging-a-funeral-when-someone-dies",
+      "dct:title": "What to do when someone dies",
+      "dct:description": "What happens next depends on where the person died. This page covers registering the death, the coroner, and who to tell.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 38173,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "82eb3cdd42a4c75c581aabf699161831fe084a053c60c8452f2d5638e4d544e9"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4505,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "c7a68c98c6417e132b2984fd99f0a34963f7dcae2b58c77ecf2eaa7627ba7fea"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:829106a99411cc5bf7a41e44af72a3810853c7d692647ae03c2a469a95a26fc7"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/arranging-a-funeral-when-a-baby-dies",
+      "dct:title": "When a baby dies",
+      "dct:description": "We are so sorry for your loss. This page explains what happens when a baby is cremated at Gloucester Crematorium or buried in one of our cemeteries, and the choices you can make.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 37001,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "c006add311929bff35871e055198c417af04019d0fb8ab52bd6b114a07174624"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4229,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "1e9aff4ffe1f5e37d424f671590d4c4ed418c8c03f69d911b7b793f54c224189"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-a-baby-dies/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8c9b6abaf27d177b4aba7413da3c70ba69699637a2f8977315dca47cadb7ee1a"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/arranging-a-funeral-deaths-abroad",
+      "dct:title": "Deaths abroad and repatriation",
+      "dct:description": "Losing someone can feel even harder when it happens outside the UK, or when they need to be taken to another country. This page takes you through the steps in order.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 37145,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "b3a19f9bbafe382d2182817e0926598d7f69864d44fbd46a5947d4dae2340872"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4238,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "3db3e68768eb195de08a4d667c16b594c56f72860a6d1380fc961f8ac6511814"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:745860cbd1bec0501d4f62e6e19da118a93ddc2b5203c2ade4b861e763d27218"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/arranging-a-funeral-help-with-costs",
+      "dct:title": "Help with funeral costs",
+      "dct:description": "You may be able to get help to pay for a funeral if you are on a low income or the person who died was a child.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34265,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "3f0ac925e65ca11858bf575857b9e7112d075a35b53a0084237103d99a3094a1"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2636,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "7206f96407e1b4b54f16c2e7f9d762c173f97f63f95caeeaaa896bbd8c6c1eed"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:d8bfe065c750a975cdc3fbcdc04d97e8c48f22b3275c4d8bc980c79edffe792d"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/arranging-a-funeral-public-health-funerals",
+      "dct:title": "Public health funerals",
+      "dct:description": "If someone dies in Gloucester and nobody is making suitable arrangements for their funeral, the council must arrange a cremation or burial. This is sometimes called a national assistance funeral or a welfare funeral.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 39380,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "30356fa168e1bd542f9e21426323eaa0a23bf5e07e790acc8196f3f1e42e7a01"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4517,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "ca625075f7b4a3dc72c7394b85a0e7e37ef0bd0d0544abc43a0a5d6a8dbe9b1b"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:31eabaec6b3be4994619b5ec5fd285fc75bdc06025368601eeb75e4b6ad754ed"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/cremation",
+      "dct:title": "Cremation",
+      "dct:description": "Gloucester Crematorium is at Coney Hill, set in more than 65 acres planted with cherry and rose trees. The chapel seats 120 people.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 36796,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "afe8af64c1283e2eb76e4740327d6f24307e7022d1f158c5497c6677cc0b787d"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4126,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "33a935276b46434570569a41fbd18c6a437aa94f96e25897835d1b019390c496"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:bafaa894ce516f66f44f2ac4dc3a4c8aee5cc652faa719fbc9f8a572d6385d75"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/cremation-types-of-service",
+      "dct:title": "Types of cremation service",
+      "dct:description": "We offer five types of cremation service, from a direct cremation with no service to a double length service in the chapel.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 33038,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "a3f3a400f3e975fbfd29c6a36c9eb748c9cf338f8ccf3530d6ff50d4a7ffca58"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2719,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "ac1ae5af84a6d106f813d0b26a7593d16085b7beff8877f356b723b5f99066e7"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:775fcd6d5e6c9a65eced5a4b2235bec39ba62f4071157a3072b0494a2a15baf6"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/cremation-webcasts-and-tributes",
+      "dct:title": "Webcasts and tributes",
+      "dct:description": "Every service in our chapel includes the Obitus music library. You can also add photo tributes, a live webcast for people who cannot be there, and keepsake copies.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 32511,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e0ef659ceb60459d83309d74b00c438592610675d104f3c85d5f259f9ceb9e6b"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2137,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "2a78cf915311f33c0107ecb027d1a3592147de8f258abb4afa31c28a979c9ec5"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8ca3fd1e462b82e1d0c81b35df4ac9e91c46195e5f45edfcc5bdcd1c0bcf2035"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/cremation-collecting-ashes",
+      "dct:title": "Collecting ashes",
+      "dct:description": "After a cremation, the ashes are kept safely at the crematorium until you tell us what you would like to do. This page explains how to collect them.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34903,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "97337f00984502f612a7a191ac4b3f44882127ad73c869f334983201cad5acf1"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3700,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "551909d0ef2264bb768c2aef6046c5d08108c1cbc65afc0e50dfc3ee04f109cb"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/collecting-ashes/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8e3d04fb572e5abdbbc6f5dfe0e7d8d428aec05e1feb2b3e6b271f5549abb247"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/cremation-scattering-and-burying-ashes",
+      "dct:title": "Scattering and burying ashes",
+      "dct:description": "You can ask us to scatter or bury ashes in our grounds at Coney Hill, or bury them in a grave or memorial.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34983,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "61450114a681fc5d22bfef6debd54bd87b5f32c7c98624db34f2011cee4c169b"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3096,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "2583920bd75d43771eb26be062a0a09ac7f1b564e3df7a6d8a26da9c14ab10bc"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/scattering-and-burying-ashes/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:3978e3a7fd63d437688409ab09fed168ee727975571eaf677af06ea58f2a3528"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/burials",
+      "dct:title": "Burials and choosing a grave",
+      "dct:description": "Choosing a grave is an important decision. Each type of grave gives you different choices about memorials, upkeep and personal touches.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 39698,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "2775d3c0121084724f1bb0e7133e18f617ce3b20e109739a1e47b09500943f5b"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 5129,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "1f60522a593c45b927799c79dd76415c27da5ae25e6d4ec6e72da3785382661c"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:f578cf19173da1849ecb6132e5d76f3172a008356a0d58153f1d8646c85fb672"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/burials-woodland-burial-ground",
+      "dct:title": "Woodland burial ground",
+      "dct:description": "A lasting legacy in nature. Our woodland burial ground is a permanent protected habitat, created so that wildlife can flourish and families have a peaceful, natural place of remembrance.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 35023,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "3d1a8ec69e1e3c5aac091ff9ccbd5186fb7aa70af83da2757daf69f2989ac0fa"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3465,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "2c3de9a1796e2faa08c96553bd9ff64667e02b120a843d4387d0b89b41a88f85"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:cbc1f8cb08aabda6b1e50414414a057fb58af31903cc6c6d1c24fd07a0b75cfd"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/burials-exhumation",
+      "dct:title": "Exhumation",
+      "dct:description": "An exhumation is the removal of human remains or cremated remains from their place of burial or interment. Exhumations are uncommon and are only permitted in exceptional circumstances.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34679,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "ab86043b0dcfba7ab156541cc8a8acf8e85b187ebfd8efd3a99e1762314d1987"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3668,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "01807cd56d48c42e357d7cf5cd59cd7b4b2e7d2fcd9f279d27b5162256e10b63"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:643f88e41214982f62d34dbaef313f51b0f38b1026e9bad2f0da8da89e767c87"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials",
+      "dct:title": "Choosing a memorial",
+      "dct:description": "We offer a wide range of memorials at Gloucester Crematorium. They last for 20 years, 50 years or a lifetime.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34118,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "f8d23274f65cecda9877e40f0351b714ce5e6bfd59bbc494e92c111540138746"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3107,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "348e058e4fa72ecb50b54f67471fdbc62296469774c832bb5e64aaa55e61a0d6"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:eb6fc9d04abdcd01adf76bf7eee8494781ac1a48fafeb5e8623b17940d4d32f3"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials-plaques",
+      "dct:title": "Plaques",
+      "dct:description": "A plaque in one of our gardens, for 20 years. We write to you when the 20 years end and offer to renew it.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 35202,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "610e84037cb88b0409d618da2c924a0be5cbfb2d22e0611c69056b1cc7ea7199"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3489,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "0d976ce22938b33cff94ba6ac58e6ce6c5bf8cdf86849d404b453365943c64bd"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/plaques/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:3ef1575be808c0764846ab69bcf5e10e9981f8c405d001d3ec394ec359e3ba9a"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials-rose-trees-and-tree-plaques",
+      "dct:title": "Rose trees and tree plaques",
+      "dct:description": "A rose tree, shrub or bush in our rose gardens with a plaque beside it, for 20 years. We write to you when the 20 years end and offer to renew it.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34386,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "fffa8093c5ae47d0b3e3788f58def745c885ddc6864f167f64caf2e8dced7c04"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3260,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "22cf53069e989df2db8b084bf9be764368a4f42c4ce596cd0cefae2918d806cb"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:7c4c05aa02962e3f754fdff4cc340b20a75adcd3c9c93b7c084e561ac7ae3d06"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials-benches",
+      "dct:title": "Memorial benches",
+      "dct:description": "A permanent bench where you can sit and remember a loved one.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 33924,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "bff5805a528b09a1412d20673ea5fd9f20f38eb13c892e9c0aeb27adffa65f96"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3480,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "fff7b1a01612bf8970faa6ea4abf83732e6a60d7a5532075f69bcefb3d77ff8f"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/benches/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:49b8db3d01095085945b948eb2f2aef590a3f49fc8e69fa5e355ccf1c2e9390d"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials-50-year-memorials",
+      "dct:title": "50 year memorials",
+      "dct:description": "A memorial that lasts for 50 years: two sets of ashes in a niche below ground in Oak Court Gardens, under a granite tablet with your inscription.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/50-year-memorials/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 32022,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "b644b75c4db49f9bf720c2fd00951391fa319f62a01a64f38749d31b4b5e655e"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/50-year-memorials/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2004,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e813adbd6b90a09c78a1c8a0d211a56f8763d37a5013d3400a8377cf3289f192"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/50-year-memorials/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:893160ad5b808311a594f5884f68c2386eefb54b20d062f53eaa19e3eb7ade2a"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials-lifelong-memorials",
+      "dct:title": "Lifelong memorials",
+      "dct:description": "A memorial that is kept forever at Gloucester Crematorium.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 32073,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "d676baf49c705e993494098bcb32e8cd26292d8f5980e0ab6682a0a24919ac4d"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2083,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "1e1550a885e8dc5f83036ca6864e2e495eefe6e796f322c7aec776d1ab460174"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:50bda6dbd8803dfc017b97b87a09eb2485886329ec51f96001cd4065b744d07a"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/memorials-renewing-a-memorial",
+      "dct:title": "Renewing a 20 year memorial",
+      "dct:description": "Many of our memorials last for 20 years. When that time ends, you can renew the memorial for another 20 years.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 31732,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "93d3f6722de795869bc578c324b7d4df7089363b496b368dee0f756f3b5d4ddf"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2079,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "52534ed07633cd56644f6a9154c52595ee78b43f1a1a22b2567534f55ebf9ded"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/renewing-a-memorial/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:6777913f7823d9fb49ebc535b384f60fcaaca8a833070aa1977b93553f229728"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us",
+      "dct:title": "Visiting us",
+      "dct:description": "Opening times, how to find us, looking after a grave and searching our records.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 33143,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "54e8fc2271dfa43e647643f88a6dc2bcdcc1834f3b7296a9ce4a706c54cdbc06"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2206,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "bfc32c786d2a832fe9bd3c97b3918cbc3b8e61aedb721d7f9ef0f7d5a6350af3"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:5e7276c2965e5b40b648c60757dc6d837fcb9d09f1f6d477b99ce78797d02ecc"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-the-arbor",
+      "dct:title": "The Arbor",
+      "dct:description": "The Arbor is made up of two hospitality suites, the Mulberry Room and the Willows Tea Room. Both are a short walk from the chapel, in the grounds at Coney Hill.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 36512,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e4bd516ba8ca8b4447042e3557a1f966bf8ee3dde3a5d4a17c060137623cb592"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3574,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "832a824277e98bb171eb75649da92e5f487f5767030e7a48bc4de9613024bc35"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/the-arbor/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:5d98cd08c7f1e8b1045c6be2e24bfa69c1cae85628781e2ffd2db76f00ed0eb4"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-whats-on",
+      "dct:title": "What's on",
+      "dct:description": "Everything on this page is free and open to all. You do not need to book, and you do not need to tell us you are coming.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 32996,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "473b8ace372363872a4f1e7f399f119fc3eaed225149aebcc79a3e4de655ce2e"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1664,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "531c857d053e9d0ebf9335abbee2d7e1fa18115726436e7a32bde9f6a97534c1"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/whats-on/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:182f1ec4e2051f18d08ba7fa2b4a4826401e622e5f6c1c6d052484fd21a5023d"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-caring-for-a-grave",
+      "dct:title": "Caring for a grave",
+      "dct:description": "We maintain the grounds of both Coney Hill Cemetery and Gloucester Old Cemetery so they stay peaceful places of remembrance. The care of an individual grave is the responsibility of the grave owner.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 31490,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "b5fb0d77bf7d5c541619aceb01bf917e42b10ed988706299f6c4ff11e83eeaa9"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1926,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "1b30f5091b7f76a44fb465299785d5dcca14caae7acb29c4eee490475554d577"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:26f782cc4c80c1f63c746eee559ed3c21de034c9713817f62fd5961b5fb8404b"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-cemetery-rules",
+      "dct:title": "Cemetery rules",
+      "dct:description": "These rules apply at Coney Hill Cemetery and Gloucester Old Cemetery on Tredworth Road. They keep graves safe and the grounds easy to maintain.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 36612,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "00bc00dd22567aafb0db5412bb043de373febc7b68daa5cb8408bfbeb40dfb40"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4323,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "41083e998178651d3d59f302e0e2a5fa04d189a93c091fda18b3321c3144db01"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/cemetery-rules/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:3c2eec7c1def0dd10063562a511f758058c4b2646a94a07981bb4e582546ffbd"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-regulations-and-your-rights",
+      "dct:title": "Regulations and your rights",
+      "dct:description": "Balancing personal choice with safe and respectful spaces. Regulations help us keep our cemeteries and crematorium grounds safe, attractive and accessible for everyone who visits.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34806,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "f5f36d80af1ac383f63db883638c84664cfd6ceb1492f14ef904420c7199279f"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3424,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "d0ecfe5bb3117efe8e9e670d162ffeb2b00251d9417c1b13ce7a6d692c8ec290"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/regulations-and-your-rights/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:429f95773f146853bae1867ce2b316f9810f3ebb977d1d71a8b3085988945ec4"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-family-history",
+      "dct:title": "Family history",
+      "dct:description": "Researching your family history can be a valuable connection to past generations. We hold burial and cremation records for Gloucester, and you are welcome to search them.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/family-history/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 31725,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "f7fa13713b721875029c7ebcbdd27063a4de4c22c9e6d75f2c80c117cc11ecfe"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/family-history/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1912,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "ec5d1079b93c98e1e821a1f424d6d4833c805f981e9d16a39f66c56559391fbd"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/family-history/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:a03875947387f3b1c269ae6bde4f5bd87663457b01b72371cb0dddba1dd086b5"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/visiting-us-war-graves",
+      "dct:title": "War graves",
+      "dct:description": "Gloucester Old Cemetery holds 254 Commonwealth war graves, and there are 8 at Coney Hill Cemetery. You are welcome to visit them.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 33123,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "92a3afbbbbcbc61061714f208d340494469aee4a77dfc163f535f5ca2211aef6"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1711,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "796902342ec4c0173d47c99637805305eb7e475651660af6261cad5421016f36"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:326f4b8218a136fca76f9662634ea25d9e24cb1cafc7e52f9b5846ddddf60b9c"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/contact",
+      "dct:title": "Contact us",
+      "dct:description": "Our phone numbers, email addresses and opening times. Our office is at Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 37055,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "bb33bed906f88f0fab32050a395f4827c717817598890f24add82d9284545ed9"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3413,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9b6d5badc60a0b7c034d449801bf5390ad182b07c1c4cfa87604149c73169cf7"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/contact/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:c5523db1e7c7c86ca89e70f35242387ad7b71fb885d8a0274e519af16175599e"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/support",
+      "dct:title": "Support after a death",
+      "dct:description": "Grief does not follow a timetable. These are the things we offer, all free, and all open to anyone.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34057,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "a09bdc14cfce4f8989b080971c4ce65435e691996f4404137ab1c70f6267bf22"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2155,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "d6df0f186ca0dd947c74632a7050ac2d104a508f71590706e14b13362ff35fe1"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:927be29d8b432244b227ebe1cd5f52348927490059fe9006e87094f0c96b5ebf"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/support-support-organisations",
+      "dct:title": "Bereavement support organisations",
+      "dct:description": "Grief is a natural response to loss, and everyone experiences it differently. There is no right or wrong way to grieve, and support is there whenever you feel ready.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/support-organisations/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 44188,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "2d137557a99cb2a02d36ff816a4e1e38981d30c23e01af1b139245da9b8206ff"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/support-organisations/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 6154,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "01dbd72ffc18e8a75d7f406817a81bc8942452b39224c32588be794b270a231a"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/support-organisations/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8056067d1b3a5840a10df74659bfc9f53f270e147e9d3d317cb9291f0bef0ed0"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/support-letters-to-a-loved-one",
+      "dct:title": "Letters to a Loved One",
+      "dct:description": "Many people find comfort in keeping a connection with someone after they have died. Post boxes in our grounds are a place to leave letters, cards, messages, poems or drawings for someone you miss.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/letters-to-a-loved-one/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 29604,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "bc3072de066c9140ede98b0deae5bb285dcaf9b89d4464f18b7d494683bfb5f1"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/letters-to-a-loved-one/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1533,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e3ce55b5a97e5d4c0d7760831b933e9ab5c8fa965b98825ccfb4eaa078183f5a"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/support/letters-to-a-loved-one/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:f27dc905658fc4067e59b38ebb2f87281d8e412e3aea90eb94d88f452d8c7d0e"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/accessibility",
+      "dct:title": "Accessibility statement",
+      "dct:description": "We want everyone to be able to use this site, whatever their circumstances. This statement explains what we have done and how to tell us when something is not working.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 30779,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "98cfe77d371896ca6b1450cf86046be7856f2d9105e161f65ddfff5218acb6ac"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1855,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "274d4a1d55af53a5204d6851c06b8043b7c4439d07f0d444d9fa70c73925ec2c"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/accessibility/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:48670bff3b62a821740a9106a84708dfac7ab51b4c444f5fb060146afd2dff28"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/fees",
+      "dct:title": "Fees and charges",
+      "dct:description": "Cremation, burial and memorial fees at Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery, and how to pay.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 29690,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e3efb102ecbb4003199b001e3c9acc6886e529e55a7046ba8d77a1925945a053"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1924,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9f9cc2b4c3871fe63a19dc1c07b19a0f08adb435c3f019651dc77f03ef360e34"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:fff2dbba53d545ceb65ddb439e6e6905f6ecab1159ab511a6113bc12413a53c6"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/fees-burial",
+      "dct:title": "Burial fees",
+      "dct:description": "Fees for burial rights, interments, burying ashes, memorial permits, grave maintenance and family history records, with prices for residents and non-residents.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/burial/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 128741,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "f8a26c934b9baf042d49a617d1da8e586e426831f33f911b00d3793aedcf9afc"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/burial/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4858,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9af281d94866cde3a3fa3f5897598ddeec006914b072e1e5528b86ebc0f0e6e8"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/burial/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:d090035b8d2aa39eb89ceb9707eb467e244c919a507e7140e35a976ca0096587"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/fees-cremation",
+      "dct:title": "Cremation fees",
+      "dct:description": "Fees for cremation services, ashes and caskets, and music, photo tributes and webcasts at Gloucester Crematorium, and how to pay.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 107845,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "465b24823382e094fc548ff768c2555a072b8d0afa8986e60efe5b66536e1719"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4097,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e6cd3ccf6ce7452cc33d411d713cdaa3b2c274e918988bed9156c9be3a79a9bb"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/cremation/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8de14d863149af1ea098807f725b513ff1bf560d71f3964c0daec3f3a823ea35"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/fees-memorials",
+      "dct:title": "Memorial fees",
+      "dct:description": "Fees for plaques, benches, trees and roses, renewing a 20 year memorial, lifelong memorials, keepsakes and urns.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/memorials/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 114206,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "c0a18eb7ac8b5467d3530732bcebc52a1b37d62a6c0e04bbf2209fde257ace8e"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/memorials/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 5046,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "1a75602ae6b669c5619ea61e010a7c34905c6b8669a1faa52a44dfa6352dec8b"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/fees/memorials/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:257f887e99785fa1a304fa758e53a04010fea70efde614be55f470c0a3ca3873"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/forms",
+      "dct:title": "Forms and documents",
+      "dct:description": "Forms to download and complete for cremations, burials and memorials. Your funeral director will usually complete the cremation and burial forms for you.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 49588,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "bba87802957e3aa828a1574c8664b95f76a5ab93dfec6ab163dae8863b5359e0"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 5105,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "06a4b5e8a665d259426a563213951e88fd4315273be5eb5391da63ffc357fe31"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/forms/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:324cc70d8e0e462c0f727995f66d6c69c19511a03578394b2d9cc676847cce2c"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/funeral-directors",
+      "dct:title": "Information for funeral directors",
+      "dct:description": "How to book cremations and burials with us, which forms to use, and the rules grave owners need to sign.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 39911,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9f759bbf7d9e47defe147dc20d788087e90c4091fa5550d76a33c8e04f26a7cb"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 4835,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e95f26b26b9db089f701550f685ab1f907dd79707a9f25595a70c958654da03a"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8e921b53b1342362445345f8110c53ee833a9f31fdd261900094dd248e4464ab"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/funeral-directors-infant-cremation-policy",
+      "dct:title": "Infant cremation policy",
+      "dct:description": "This policy is for funeral directors, hospital staff and other professionals. Parents can find a plain English guide on our page about when a baby dies.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 35076,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e7eba0a9d0d7eff8dd5b4b089300bd8aef94d1a29fbc857cc85c9e0f6b64b319"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2985,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "c39335ec06bc968c733ca75bb042fcdd426effed45fe1eebf7f3cc8f19138810"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8bac55ad3d44150c9ce2f251bfd9d479f83acbfe2044f8975f2cb07b6038fe62"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery",
+      "dct:title": "Gallery",
+      "dct:description": "Photographs of the chapel, the Arbor, our gardens, memorials and cemeteries.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 74545,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "b080b5351335d7c4fcf059d6b6e9c4be88150a7d553e346c6b717b6f647caa92"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 9476,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "481636514116e3291ae8d36f6a3a35b6ae6cb5d21b1ee3c9d0361bf30cc6e1ac"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:dafe83c673a132c5aa95a9ac7ac4e0c921586eec961c854e6ce88f45dbf022b8"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery-chapel",
+      "dct:title": "The chapel",
+      "dct:description": "Photos of the chapel at Gloucester Crematorium, Coney Hill, inside and out. The chapel seats 120 people.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 39219,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "46a6704acec24db74ef5e6d893b0eae267ba6b1931fe7b67472381ecc6fa2bfb"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2559,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "9bbefe66170a8d534d5e2425fd8128cd874e67b96828872666ff256878d615d1"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/chapel/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:8743c94dd7730bed61905fe84900af685266bffba60e47c6fee07b136cf2389b"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery-the-arbor",
+      "dct:title": "Photos of The Arbor",
+      "dct:description": "The Arbor building holds the Mulberry Room and the Willows Tea Room.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 32273,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "589ed665e8926eb37be62cd442aeaaf584da604c8968ab54c2376f2cc3df6ab1"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1191,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "6fe3a8f0f265ce7d01f7c222a2356349dbf0879d069294bb44d0ef6028ff647d"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:d8b5729004fbd6466260a634ecb13270ec14de5e4aa603a37389b22c2eedc8ab"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery-gardens-of-remembrance",
+      "dct:title": "Gardens of remembrance",
+      "dct:description": "Our gardens at Coney Hill are set in more than 65 acres.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 36279,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "c30946bde8f51f27116dd470ead138b89573f632ee78a23a1d14c60c8f1355ee"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 2258,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "101b82de9a1a24ce385719a8bdf8c25f549a6f703043c6f804fa5803301f2592"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/gardens-of-remembrance/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:ca6c0e0b00194e56c62c1ccba2bd4580c51a220b97594b2454cc06e2d1785aec"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery-rose-gardens",
+      "dct:title": "Rose gardens",
+      "dct:description": "A standard rose tree can be chosen as a 20 year memorial, with a plaque beside it.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 34860,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "3bb8154bbed194bacab50f5b43464e9fb9d28f49b15e8c027e3f7de85db6f252"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1899,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "4f2dd32e94cfe2da153b76a1ac040334c4e472c2c14ca2d33c77f40379a65ba7"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/rose-gardens/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:b885720169f2c042ba14d6502a8c163b96e450ad746f2f34b824328da1871e97"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery-memorials",
+      "dct:title": "Memorials",
+      "dct:description": "Examples of the memorials you can choose. Letters in our brochure and fees list match each type.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 42401,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "4ed8bd6c48cdfeae6cb20561c5e01bb2a711aa52eb79ac2386d17f84b0998cce"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 3301,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "b15f0d60e03bf3b4c538eaabb4817e3eb43be277e167faddf597d34329642748"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/memorials/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:1290086f6f4c3411bfb127eb29ed4d185855c7ead2929251d45c076f1343d7e9"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/gallery-cemeteries-and-woodland-burial",
+      "dct:title": "Cemeteries and woodland burial",
+      "dct:description": "Coney Hill Cemetery and the woodland burial ground.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 32127,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "6e1ad3a2ffbb607ef43d469f51760b8388c795f3b73a0cc903b70b6cc9156e00"
+          },
+          "dct:modified": "2026-12-16"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Markdown",
+          "dct:description": "The main content of the page as Markdown.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/index.html.md"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/markdown"
+          },
+          "dcat:byteSize": 1544,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "e2ddf8e9965668838a2769f76fdffd22b9d78de78899f0a924fe6596e1218dc5"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/cemeteries-and-woodland-burial/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:740c90c3fc10b941ce827158a1b4cf1f7b30f44156f26bf1b63b32e097321d52"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld#page/search",
+      "dct:title": "Search this site",
+      "dct:description": "Search Gloucester Bereavement Services, or browse a list of every page.",
+      "dct:publisher": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/#organisation"
+      },
+      "dct:language": {
+        "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:title": "Web page",
+          "dct:description": "HTML, with schema.org JSON-LD in the head.",
+          "dcat:downloadURL": {
+            "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/search/"
+          },
+          "dcat:mediaType": {
+            "@id": "https://www.iana.org/assignments/media-types/text/html"
+          },
+          "dcat:byteSize": 31089,
+          "spdx:checksum": {
+            "@type": "spdx:Checksum",
+            "spdx:algorithm": {
+              "@id": "spdx:checksumAlgorithm_sha256"
+            },
+            "spdx:checksumValue": "5fccc05ec3a194436f58a656864d95634e9784841d8fa8b3b5ced1a8887a4915"
+          },
+          "dct:modified": "2026-12-16"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "https://gloucester-city-council.github.io/GCC-cems-and-crems/search/"
+      },
+      "dct:modified": "2026-12-16",
+      "gbs:contentFingerprint": "sha256:7e1ce5bb6bfe7c6cf19cac992a1da45ef2bbdec044c6b250640eae58c098b072"
+    }
+  ]
+}

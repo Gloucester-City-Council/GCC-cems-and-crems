@@ -1,0 +1,206 @@
+{
+  "_readme": "Built by scripts/build-meta.mjs. A page's dateModified changes only when its content fingerprint does. Commit this file.",
+  "release": "2026-12-16.b31223ff0d",
+  "pages": {
+    "/": {
+      "fingerprint": "sha256:8ebc6a406c0b934476aa6811a4183de0ac5954c990ffe4de2795da7f4982667a",
+      "dateModified": "2026-12-16"
+    },
+    "accessibility/": {
+      "fingerprint": "sha256:48670bff3b62a821740a9106a84708dfac7ab51b4c444f5fb060146afd2dff28",
+      "dateModified": "2026-12-16"
+    },
+    "arranging-a-funeral/": {
+      "fingerprint": "sha256:44a6d3c5ec10ac19e10356b6504fad974e10f88ea38517deb292fd8aeff64d25",
+      "dateModified": "2026-12-16"
+    },
+    "arranging-a-funeral/deaths-abroad/": {
+      "fingerprint": "sha256:745860cbd1bec0501d4f62e6e19da118a93ddc2b5203c2ade4b861e763d27218",
+      "dateModified": "2026-12-16"
+    },
+    "arranging-a-funeral/help-with-costs/": {
+      "fingerprint": "sha256:d8bfe065c750a975cdc3fbcdc04d97e8c48f22b3275c4d8bc980c79edffe792d",
+      "dateModified": "2026-12-16"
+    },
+    "arranging-a-funeral/public-health-funerals/": {
+      "fingerprint": "sha256:31eabaec6b3be4994619b5ec5fd285fc75bdc06025368601eeb75e4b6ad754ed",
+      "dateModified": "2026-12-16"
+    },
+    "arranging-a-funeral/when-a-baby-dies/": {
+      "fingerprint": "sha256:8c9b6abaf27d177b4aba7413da3c70ba69699637a2f8977315dca47cadb7ee1a",
+      "dateModified": "2026-12-16"
+    },
+    "arranging-a-funeral/when-someone-dies/": {
+      "fingerprint": "sha256:829106a99411cc5bf7a41e44af72a3810853c7d692647ae03c2a469a95a26fc7",
+      "dateModified": "2026-12-16"
+    },
+    "burials/": {
+      "fingerprint": "sha256:f578cf19173da1849ecb6132e5d76f3172a008356a0d58153f1d8646c85fb672",
+      "dateModified": "2026-12-16"
+    },
+    "burials/exhumation/": {
+      "fingerprint": "sha256:643f88e41214982f62d34dbaef313f51b0f38b1026e9bad2f0da8da89e767c87",
+      "dateModified": "2026-12-16"
+    },
+    "burials/woodland-burial-ground/": {
+      "fingerprint": "sha256:cbc1f8cb08aabda6b1e50414414a057fb58af31903cc6c6d1c24fd07a0b75cfd",
+      "dateModified": "2026-12-16"
+    },
+    "contact/": {
+      "fingerprint": "sha256:c5523db1e7c7c86ca89e70f35242387ad7b71fb885d8a0274e519af16175599e",
+      "dateModified": "2026-12-16"
+    },
+    "cremation/": {
+      "fingerprint": "sha256:bafaa894ce516f66f44f2ac4dc3a4c8aee5cc652faa719fbc9f8a572d6385d75",
+      "dateModified": "2026-12-16"
+    },
+    "cremation/collecting-ashes/": {
+      "fingerprint": "sha256:8e3d04fb572e5abdbbc6f5dfe0e7d8d428aec05e1feb2b3e6b271f5549abb247",
+      "dateModified": "2026-12-16"
+    },
+    "cremation/scattering-and-burying-ashes/": {
+      "fingerprint": "sha256:3978e3a7fd63d437688409ab09fed168ee727975571eaf677af06ea58f2a3528",
+      "dateModified": "2026-12-16"
+    },
+    "cremation/types-of-service/": {
+      "fingerprint": "sha256:775fcd6d5e6c9a65eced5a4b2235bec39ba62f4071157a3072b0494a2a15baf6",
+      "dateModified": "2026-12-16"
+    },
+    "cremation/webcasts-and-tributes/": {
+      "fingerprint": "sha256:8ca3fd1e462b82e1d0c81b35df4ac9e91c46195e5f45edfcc5bdcd1c0bcf2035",
+      "dateModified": "2026-12-16"
+    },
+    "fees/": {
+      "fingerprint": "sha256:fff2dbba53d545ceb65ddb439e6e6905f6ecab1159ab511a6113bc12413a53c6",
+      "dateModified": "2026-12-16"
+    },
+    "fees/burial/": {
+      "fingerprint": "sha256:d090035b8d2aa39eb89ceb9707eb467e244c919a507e7140e35a976ca0096587",
+      "dateModified": "2026-12-16"
+    },
+    "fees/cremation/": {
+      "fingerprint": "sha256:8de14d863149af1ea098807f725b513ff1bf560d71f3964c0daec3f3a823ea35",
+      "dateModified": "2026-12-16"
+    },
+    "fees/memorials/": {
+      "fingerprint": "sha256:257f887e99785fa1a304fa758e53a04010fea70efde614be55f470c0a3ca3873",
+      "dateModified": "2026-12-16"
+    },
+    "forms/": {
+      "fingerprint": "sha256:324cc70d8e0e462c0f727995f66d6c69c19511a03578394b2d9cc676847cce2c",
+      "dateModified": "2026-12-16"
+    },
+    "funeral-directors/": {
+      "fingerprint": "sha256:8e921b53b1342362445345f8110c53ee833a9f31fdd261900094dd248e4464ab",
+      "dateModified": "2026-12-16"
+    },
+    "funeral-directors/infant-cremation-policy/": {
+      "fingerprint": "sha256:8bac55ad3d44150c9ce2f251bfd9d479f83acbfe2044f8975f2cb07b6038fe62",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/": {
+      "fingerprint": "sha256:dafe83c673a132c5aa95a9ac7ac4e0c921586eec961c854e6ce88f45dbf022b8",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/cemeteries-and-woodland-burial/": {
+      "fingerprint": "sha256:740c90c3fc10b941ce827158a1b4cf1f7b30f44156f26bf1b63b32e097321d52",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/chapel/": {
+      "fingerprint": "sha256:8743c94dd7730bed61905fe84900af685266bffba60e47c6fee07b136cf2389b",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/gardens-of-remembrance/": {
+      "fingerprint": "sha256:ca6c0e0b00194e56c62c1ccba2bd4580c51a220b97594b2454cc06e2d1785aec",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/memorials/": {
+      "fingerprint": "sha256:1290086f6f4c3411bfb127eb29ed4d185855c7ead2929251d45c076f1343d7e9",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/rose-gardens/": {
+      "fingerprint": "sha256:b885720169f2c042ba14d6502a8c163b96e450ad746f2f34b824328da1871e97",
+      "dateModified": "2026-12-16"
+    },
+    "gallery/the-arbor/": {
+      "fingerprint": "sha256:d8b5729004fbd6466260a634ecb13270ec14de5e4aa603a37389b22c2eedc8ab",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/": {
+      "fingerprint": "sha256:eb6fc9d04abdcd01adf76bf7eee8494781ac1a48fafeb5e8623b17940d4d32f3",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/50-year-memorials/": {
+      "fingerprint": "sha256:893160ad5b808311a594f5884f68c2386eefb54b20d062f53eaa19e3eb7ade2a",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/benches/": {
+      "fingerprint": "sha256:49b8db3d01095085945b948eb2f2aef590a3f49fc8e69fa5e355ccf1c2e9390d",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/lifelong-memorials/": {
+      "fingerprint": "sha256:50bda6dbd8803dfc017b97b87a09eb2485886329ec51f96001cd4065b744d07a",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/plaques/": {
+      "fingerprint": "sha256:3ef1575be808c0764846ab69bcf5e10e9981f8c405d001d3ec394ec359e3ba9a",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/renewing-a-memorial/": {
+      "fingerprint": "sha256:6777913f7823d9fb49ebc535b384f60fcaaca8a833070aa1977b93553f229728",
+      "dateModified": "2026-12-16"
+    },
+    "memorials/rose-trees-and-tree-plaques/": {
+      "fingerprint": "sha256:7c4c05aa02962e3f754fdff4cc340b20a75adcd3c9c93b7c084e561ac7ae3d06",
+      "dateModified": "2026-12-16"
+    },
+    "search/": {
+      "fingerprint": "sha256:7e1ce5bb6bfe7c6cf19cac992a1da45ef2bbdec044c6b250640eae58c098b072",
+      "dateModified": "2026-12-16"
+    },
+    "support/": {
+      "fingerprint": "sha256:927be29d8b432244b227ebe1cd5f52348927490059fe9006e87094f0c96b5ebf",
+      "dateModified": "2026-12-16"
+    },
+    "support/letters-to-a-loved-one/": {
+      "fingerprint": "sha256:f27dc905658fc4067e59b38ebb2f87281d8e412e3aea90eb94d88f452d8c7d0e",
+      "dateModified": "2026-12-16"
+    },
+    "support/support-organisations/": {
+      "fingerprint": "sha256:8056067d1b3a5840a10df74659bfc9f53f270e147e9d3d317cb9291f0bef0ed0",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/": {
+      "fingerprint": "sha256:5e7276c2965e5b40b648c60757dc6d837fcb9d09f1f6d477b99ce78797d02ecc",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/caring-for-a-grave/": {
+      "fingerprint": "sha256:26f782cc4c80c1f63c746eee559ed3c21de034c9713817f62fd5961b5fb8404b",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/cemetery-rules/": {
+      "fingerprint": "sha256:3c2eec7c1def0dd10063562a511f758058c4b2646a94a07981bb4e582546ffbd",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/family-history/": {
+      "fingerprint": "sha256:a03875947387f3b1c269ae6bde4f5bd87663457b01b72371cb0dddba1dd086b5",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/regulations-and-your-rights/": {
+      "fingerprint": "sha256:429f95773f146853bae1867ce2b316f9810f3ebb977d1d71a8b3085988945ec4",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/the-arbor/": {
+      "fingerprint": "sha256:5d98cd08c7f1e8b1045c6be2e24bfa69c1cae85628781e2ffd2db76f00ed0eb4",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/war-graves/": {
+      "fingerprint": "sha256:326f4b8218a136fca76f9662634ea25d9e24cb1cafc7e52f9b5846ddddf60b9c",
+      "dateModified": "2026-12-16"
+    },
+    "visiting-us/whats-on/": {
+      "fingerprint": "sha256:182f1ec4e2051f18d08ba7fa2b4a4826401e622e5f6c1c6d052484fd21a5023d",
+      "dateModified": "2026-12-16"
+    }
+  }
+}

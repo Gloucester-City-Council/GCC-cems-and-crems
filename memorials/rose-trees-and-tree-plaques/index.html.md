@@ -1,6 +1,6 @@
 # Rose trees and tree plaques
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/rose-trees-and-tree-plaques/ | Last changed: 2026-12-16
 
 A rose tree, shrub or bush in our rose gardens with a plaque beside it, for 20 years. We write to you when the 20 years end and offer to renew it.
 

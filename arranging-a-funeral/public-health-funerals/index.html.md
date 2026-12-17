@@ -1,6 +1,6 @@
 # Public health funerals
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/public-health-funerals/ | Last changed: 2026-12-16
 
 If someone dies in Gloucester and nobody is making suitable arrangements for their funeral, the council must arrange a cremation or burial. This is sometimes called a national assistance funeral or a welfare funeral.
 

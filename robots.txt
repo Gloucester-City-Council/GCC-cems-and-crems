@@ -1,0 +1,12 @@
+# Crawler policy for Gloucester Bereavement Services.
+# Built by scripts/build-meta.mjs from metadata.config.json. Edit the policy there.
+# Crawlers only read robots.txt at the root of a domain. On github.io this file sits in the
+# project folder and has no effect; it applies once the site has its own domain.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://gloucester-city-council.github.io/GCC-cems-and-crems/sitemap.xml
+
+# Guide for AI tools: https://gloucester-city-council.github.io/GCC-cems-and-crems/llms.txt
+# Catalogue of machine-readable versions: https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld

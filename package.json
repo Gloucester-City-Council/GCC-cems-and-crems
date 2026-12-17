@@ -6,7 +6,8 @@
   "scripts": {
     "build": "npm run build:meta && npm run build:search",
     "build:meta": "node scripts/build-meta.mjs",
-    "build:search": "node scripts/build-search.mjs"
+    "build:search": "node scripts/build-search.mjs",
+    "check": "node scripts/check-fees.mjs"
   },
   "devDependencies": {
     "jsdom": "^24.1.0",

@@ -1,6 +1,6 @@
 # Lifelong memorials
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/memorials/lifelong-memorials/ | Last changed: 2026-12-16
 
 A memorial that is kept forever at Gloucester Crematorium.
 

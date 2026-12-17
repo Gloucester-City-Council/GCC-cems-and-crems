@@ -1,6 +1,6 @@
 # Gallery
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/ | Last changed: 2026-12-16
 
 Photographs of the chapel, the Arbor, our gardens, memorials and cemeteries.
 

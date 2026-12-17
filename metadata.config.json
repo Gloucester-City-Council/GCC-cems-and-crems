@@ -12,60 +12,232 @@
     "name": "Gloucester Bereavement Services",
     "email": "crematorium@gloucester.gov.uk",
     "telephone": "01452 396 902",
-    "address": { "streetAddress": "Gloucester Crematorium, Coney Hill Road", "addressLocality": "Gloucester", "postalCode": "GL4 4PA" },
+    "address": {
+      "streetAddress": "Gloucester Crematorium, Coney Hill Road",
+      "addressLocality": "Gloucester",
+      "postalCode": "GL4 4PA"
+    },
     "checkOn": "contact/index.html",
     "contactPoints": [
-      { "name": "Crematorium and cemeteries office", "contactType": "cremations, burials, memorials and records", "telephone": "01452 396 902", "email": "crematorium@gloucester.gov.uk", "hours": { "text": "Monday to Friday, 9am to 4:30pm", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "16:30" } },
-      { "name": "The Arbor and Willows Tea Room", "contactType": "The Arbor, wake bookings and general help", "telephone": "01452 396705", "email": "heretohelp@gloucester.gov.uk", "hours": { "text": "Monday to Friday, 9am to 4pm", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "16:00" } },
-      { "name": "Bereavement Services Manager", "contactType": "manager", "telephone": "01452 396087" },
-      { "name": "Large print, Braille or audio versions", "contactType": "accessible formats", "telephone": "01452 396393" }
+      {
+        "name": "Crematorium and cemeteries office",
+        "contactType": "cremations, burials, memorials and records",
+        "telephone": "01452 396 902",
+        "email": "crematorium@gloucester.gov.uk",
+        "hours": {
+          "text": "Monday to Friday, 9am to 4:30pm",
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "16:30"
+        }
+      },
+      {
+        "name": "The Arbor and Willows Tea Room",
+        "contactType": "The Arbor, wake bookings and general help",
+        "telephone": "01452 396705",
+        "email": "heretohelp@gloucester.gov.uk",
+        "hours": {
+          "text": "Monday to Friday, 9am to 4pm",
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      },
+      {
+        "name": "Bereavement Services Manager",
+        "contactType": "manager",
+        "telephone": "01452 396087"
+      },
+      {
+        "name": "Large print, Braille or audio versions",
+        "contactType": "accessible formats",
+        "telephone": "01452 396393"
+      }
     ]
   },
   "places": [
     {
       "key": "coney-hill",
-      "types": ["Crematorium", "Cemetery"],
+      "types": [
+        "Crematorium",
+        "Cemetery"
+      ],
       "name": "Gloucester Crematorium and Coney Hill Cemetery",
-      "address": { "streetAddress": "Coney Hill Road", "addressLocality": "Gloucester", "postalCode": "GL4 4PA" },
-      "geo": { "latitude": 51.854471, "longitude": -2.218955 },
+      "address": {
+        "streetAddress": "Coney Hill Road",
+        "addressLocality": "Gloucester",
+        "postalCode": "GL4 4PA"
+      },
+      "geo": {
+        "latitude": 51.854471,
+        "longitude": -2.218955
+      },
       "telephone": "01452 396 902",
       "map": "https://www.google.com/maps/search/?api=1&query=Gloucester%20Crematorium%2C%20Coney%20Hill%20Road%2C%20Gloucester%20GL4%204PA",
-      "hours": [ { "text": "7am to 7pm", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "07:00", "closes": "19:00", "checkOn": "contact/index.html" } ],
-      "pages": ["", "contact/", "cremation/", "burials/", "burials/woodland-burial-ground/", "visiting-us/", "visiting-us/war-graves/"]
+      "hours": [
+        {
+          "text": "7am to 7pm",
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "07:00",
+          "closes": "19:00",
+          "checkOn": "contact/index.html"
+        }
+      ],
+      "pages": [
+        "",
+        "contact/",
+        "cremation/",
+        "burials/",
+        "burials/woodland-burial-ground/",
+        "visiting-us/",
+        "visiting-us/war-graves/"
+      ]
     },
     {
       "key": "old-cemetery",
-      "types": ["Cemetery"],
+      "types": [
+        "Cemetery"
+      ],
       "name": "Gloucester Old Cemetery",
-      "address": { "streetAddress": "Cemetery Road and Tredworth Road", "addressLocality": "Gloucester", "postalCode": "GL1 4QZ" },
-      "geo": { "latitude": 51.850448, "longitude": -2.234818 },
+      "address": {
+        "streetAddress": "Cemetery Road and Tredworth Road",
+        "addressLocality": "Gloucester",
+        "postalCode": "GL1 4QZ"
+      },
+      "geo": {
+        "latitude": 51.850448,
+        "longitude": -2.234818
+      },
       "map": "https://www.google.com/maps/search/?api=1&query=Gloucester%20Old%20Cemetery%2C%20Tredworth%20Road%2C%20Gloucester%20GL1%204QZ",
-      "pages": ["", "contact/", "burials/", "visiting-us/", "visiting-us/war-graves/", "visiting-us/family-history/"]
+      "pages": [
+        "",
+        "contact/",
+        "burials/",
+        "visiting-us/",
+        "visiting-us/war-graves/",
+        "visiting-us/family-history/"
+      ]
     },
     {
       "key": "the-arbor",
-      "types": ["EventVenue"],
+      "types": [
+        "EventVenue"
+      ],
       "name": "The Arbor",
       "containedIn": "coney-hill",
       "telephone": "01452 396705",
-      "hours": [ { "text": "Monday to Friday, 9am to 4pm", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "16:00", "checkOn": "visiting-us/the-arbor/index.html" } ],
-      "pages": ["", "visiting-us/the-arbor/", "gallery/the-arbor/"]
+      "hours": [
+        {
+          "text": "Monday to Friday, 9am to 4pm",
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "16:00",
+          "checkOn": "visiting-us/the-arbor/index.html"
+        }
+      ],
+      "pages": [
+        "",
+        "visiting-us/the-arbor/",
+        "gallery/the-arbor/"
+      ]
     },
     {
       "key": "willows-tea-room",
-      "types": ["CafeOrCoffeeShop"],
+      "types": [
+        "CafeOrCoffeeShop"
+      ],
       "name": "Willows Tea Room",
       "containedIn": "the-arbor",
       "telephone": "01452 396705",
-      "hours": [ { "text": "Monday to Friday, 10am to 4pm", "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "16:00", "checkOn": "visiting-us/the-arbor/index.html" } ],
-      "pages": ["visiting-us/the-arbor/", "visiting-us/whats-on/"]
+      "hours": [
+        {
+          "text": "Monday to Friday, 10am to 4pm",
+          "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "10:00",
+          "closes": "16:00",
+          "checkOn": "visiting-us/the-arbor/index.html"
+        }
+      ],
+      "pages": [
+        "visiting-us/the-arbor/",
+        "visiting-us/whats-on/"
+      ]
     }
   ],
   "services": [
-    { "key": "cremation", "name": "Cremation", "url": "cremation/", "place": "coney-hill", "pages": ["cremation/", "fees/cremation/", "funeral-directors/", "funeral-directors/infant-cremation-policy/", "gallery/chapel/"] },
-    { "key": "burial", "name": "Burial", "url": "burials/", "pages": ["burials/", "fees/burial/", "funeral-directors/"] },
-    { "key": "memorials", "name": "Memorials", "url": "memorials/", "pages": ["memorials/", "fees/memorials/", "gallery/memorials/"] },
-    { "key": "public-health-funerals", "name": "Public health funerals", "url": "arranging-a-funeral/public-health-funerals/", "pages": ["arranging-a-funeral/public-health-funerals/"] }
+    {
+      "key": "cremation",
+      "name": "Cremation",
+      "url": "cremation/",
+      "place": "coney-hill",
+      "pages": [
+        "cremation/",
+        "fees/cremation/",
+        "funeral-directors/",
+        "funeral-directors/infant-cremation-policy/",
+        "gallery/chapel/"
+      ]
+    },
+    {
+      "key": "burial",
+      "name": "Burial",
+      "url": "burials/",
+      "pages": [
+        "burials/",
+        "fees/burial/",
+        "funeral-directors/"
+      ]
+    },
+    {
+      "key": "memorials",
+      "name": "Memorials",
+      "url": "memorials/",
+      "pages": [
+        "memorials/",
+        "fees/memorials/",
+        "gallery/memorials/"
+      ]
+    },
+    {
+      "key": "public-health-funerals",
+      "name": "Public health funerals",
+      "url": "arranging-a-funeral/public-health-funerals/",
+      "pages": [
+        "arranging-a-funeral/public-health-funerals/"
+      ]
+    }
   ],
   "events": [
     {
@@ -78,18 +250,91 @@
       "endTime": "12:00",
       "place": "willows-tea-room",
       "free": true,
-      "pages": ["", "visiting-us/whats-on/", "support/"]
+      "pages": [
+        "",
+        "visiting-us/whats-on/",
+        "support/"
+      ]
     }
   ],
   "llmsSections": [
-    ["Arranging a funeral", "arranging-a-funeral/"],
-    ["Cremation", "cremation/"],
-    ["Burials", "burials/"],
-    ["Memorials", "memorials/"],
-    ["Fees and forms", "fees/", "forms/"],
-    ["Visiting us", "visiting-us/"],
-    ["Support after a death", "support/"],
-    ["For funeral directors", "funeral-directors/"],
-    ["About this site", "contact/", "accessibility/", "gallery/", ""]
+    [
+      "Arranging a funeral",
+      "arranging-a-funeral/"
+    ],
+    [
+      "Cremation",
+      "cremation/"
+    ],
+    [
+      "Burials",
+      "burials/"
+    ],
+    [
+      "Memorials",
+      "memorials/"
+    ],
+    [
+      "Fees and forms",
+      "fees/",
+      "forms/"
+    ],
+    [
+      "Visiting us",
+      "visiting-us/"
+    ],
+    [
+      "Support after a death",
+      "support/"
+    ],
+    [
+      "For funeral directors",
+      "funeral-directors/"
+    ],
+    [
+      "About this site",
+      "contact/",
+      "accessibility/",
+      "gallery/",
+      ""
+    ]
+  ],
+  "reviews": {
+    "_readme": "Record each page's last content review here, keyed by page path (\"/\" for the home page), for example \"fees/cremation/\": {\"date\": \"2027-03-15\", \"by\": \"Bereavement Services Manager\"}. The build adds lastReviewed and reviewedBy to that page's structured data. Nothing is recorded until the service reviews a page."
+  },
+  "sourceDomains": [
+    "www.gov.uk",
+    "www.legislation.gov.uk",
+    "www.gloucester.gov.uk",
+    "www.cwgc.org"
+  ],
+  "forms": {
+    "page": "forms/",
+    "sectionService": {
+      "Cremation": "cremation",
+      "Burial": "burial",
+      "Memorial order forms": "memorials"
+    },
+    "deadlines": [
+      {
+        "quote": "Burial notices must reach the crematorium office at least two working days before the burial, between 9am and 4:30pm, Monday to Friday.",
+        "forms": [
+          "Notice of interment, lawn cemetery",
+          "Notice of interment, common grave"
+        ],
+        "notice": {
+          "value": 2,
+          "unit": "working days"
+        }
+      }
+    ]
+  },
+  "crawlerPolicy": [
+    {
+      "userAgent": "*",
+      "allow": [
+        "/"
+      ]
+    }
   ]
 }

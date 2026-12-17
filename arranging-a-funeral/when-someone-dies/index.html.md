@@ -1,6 +1,6 @@
 # What to do when someone dies
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/when-someone-dies/ | Last changed: 2026-12-16
 
 What happens next depends on where the person died. This page covers registering the death, the coroner, and who to tell.
 

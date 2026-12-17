@@ -1,6 +1,6 @@
 # War graves
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/war-graves/ | Last changed: 2026-12-16
 
 Gloucester Old Cemetery holds 254 Commonwealth war graves, and there are 8 at Coney Hill Cemetery. You are welcome to visit them.
 

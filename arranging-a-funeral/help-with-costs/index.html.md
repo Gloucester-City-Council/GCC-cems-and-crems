@@ -1,6 +1,6 @@
 # Help with funeral costs
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/help-with-costs/ | Last changed: 2026-12-16
 
 You may be able to get help to pay for a funeral if you are on a low income or the person who died was a child.
 

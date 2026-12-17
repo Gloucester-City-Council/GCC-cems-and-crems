@@ -1,6 +1,6 @@
 # Woodland burial ground
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/woodland-burial-ground/ | Last changed: 2026-12-16
 
 A lasting legacy in nature. Our woodland burial ground is a permanent protected habitat, created so that wildlife can flourish and families have a peaceful, natural place of remembrance.
 

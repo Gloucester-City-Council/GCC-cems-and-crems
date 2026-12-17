@@ -1,6 +1,6 @@
 # Infant cremation policy
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/funeral-directors/infant-cremation-policy/ | Last changed: 2026-12-16
 
 This policy is for funeral directors, hospital staff and other professionals. Parents can find a plain English guide on our page about when a baby dies.
 

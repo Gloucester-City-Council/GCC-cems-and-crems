@@ -1,6 +1,6 @@
 # Exhumation
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/burials/exhumation/ | Last changed: 2026-12-16
 
 An exhumation is the removal of human remains or cremated remains from their place of burial or interment. Exhumations are uncommon and are only permitted in exceptional circumstances.
 

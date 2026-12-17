@@ -1,6 +1,6 @@
 # Caring for a grave
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/visiting-us/caring-for-a-grave/ | Last changed: 2026-12-16
 
 We maintain the grounds of both Coney Hill Cemetery and Gloucester Old Cemetery so they stay peaceful places of remembrance. The care of an individual grave is the responsibility of the grave owner.
 

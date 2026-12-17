@@ -8,7 +8,9 @@ Key facts, taken from the pages linked below:
 - Address: Gloucester Crematorium, Coney Hill Road, Gloucester GL4 4PA.
 - Gloucester Crematorium and Coney Hill Cemetery grounds: open every day, 7am to 7pm.
 - Fees: Prices on this site apply from 1 April 2026 to 31 March 2027.
+- A listed fee is not always what a person pays. You do not pay for the burial or cremation of a child under 17. Read the charging rules in graph.jsonld, or the notes under each fee table, before quoting a fee.
 - Every page is also available as Markdown by adding index.html.md to its address. Structured data (schema.org JSON-LD) is in each page and merged in graph.jsonld.
+- Content release 2026-12-16.b31223ff0d. Pages last changed on 2026-12-16. Each page gives its own date.
 
 ## Arranging a funeral
 
@@ -88,7 +90,9 @@ Key facts, taken from the pages linked below:
 
 ## Optional
 
+- [Catalogue](https://gloucester-city-council.github.io/GCC-cems-and-crems/catalog.jsonld): every machine-readable version of the site, with formats, sizes, checksums and dates (DCAT)
 - [Every page in one file](https://gloucester-city-council.github.io/GCC-cems-and-crems/llms-full.txt): all pages as Markdown
-- [Structured data](https://gloucester-city-council.github.io/GCC-cems-and-crems/graph.jsonld): the organisation, places, services, events and fees as schema.org JSON-LD
+- [Structured data](https://gloucester-city-council.github.io/GCC-cems-and-crems/graph.jsonld): the organisation, places, services, events, forms, every fee with its own identifier, and the charging rules (schema.org JSON-LD)
+- [Vocabulary](https://gloucester-city-council.github.io/GCC-cems-and-crems/vocab/gbs.jsonld): definitions of the terms used for charging rules
 - [Page text in chunks](https://gloucester-city-council.github.io/GCC-cems-and-crems/rag/chunks.jsonl): for retrieval, one JSON record per section
 - [Sitemap](https://gloucester-city-council.github.io/GCC-cems-and-crems/sitemap.xml)

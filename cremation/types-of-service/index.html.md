@@ -1,6 +1,6 @@
 # Types of cremation service
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/types-of-service/ | Last changed: 2026-12-16
 
 We offer five types of cremation service, from a direct cremation with no service to a double length service in the chapel.
 

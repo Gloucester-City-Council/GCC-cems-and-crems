@@ -1,6 +1,6 @@
 # Photos of The Arbor
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/gallery/the-arbor/ | Last changed: 2026-12-16
 
 The Arbor building holds the Mulberry Room and the Willows Tea Room.
 

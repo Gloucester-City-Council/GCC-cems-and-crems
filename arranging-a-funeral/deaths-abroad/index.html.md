@@ -1,6 +1,6 @@
 # Deaths abroad and repatriation
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/arranging-a-funeral/deaths-abroad/ | Last changed: 2026-12-16
 
 Losing someone can feel even harder when it happens outside the UK, or when they need to be taken to another country. This page takes you through the steps in order.
 

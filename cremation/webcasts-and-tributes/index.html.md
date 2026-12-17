@@ -1,6 +1,6 @@
 # Webcasts and tributes
 
-Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/
+Web page: https://gloucester-city-council.github.io/GCC-cems-and-crems/cremation/webcasts-and-tributes/ | Last changed: 2026-12-16
 
 Every service in our chapel includes the Obitus music library. You can also add photo tributes, a live webcast for people who cannot be there, and keepsake copies.
 
