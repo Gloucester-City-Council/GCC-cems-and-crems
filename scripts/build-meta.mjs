@@ -69,7 +69,7 @@ const visible = (k) => norm(byKey[keyOf(k)]?.doc.body.textContent || byKey[k]?.d
 
 const org = CFG.organisation;
 const ORG_ID = id('organisation');
-const COUNCIL = { '@type': 'GovernmentOrganization', '@id': CFG.council.id, name: CFG.council.name, url: CFG.council.url };
+const COUNCIL = { '@type': 'GovernmentOrganization', '@id': CFG.council.id, name: CFG.council.name, url: CFG.council.url, ...(CFG.council.sameAs ? { sameAs: CFG.council.sameAs } : {}) };
 const hoursSpec = (h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS(h.days), opens: h.opens, closes: h.closes });
 const ORG = {
   '@type': 'GovernmentOrganization',
@@ -310,7 +310,8 @@ function buildGraph(page) {
   const related = [...doc.querySelectorAll('aside .related a')].map((a) => abs(a.getAttribute('href'), url));
   const citations = [...main.querySelectorAll('a[href^="http"]')]
     .filter((a) => !a.closest('aside') && CFG.sourceDomains.includes(new URL(a.href).hostname))
-    .map((a) => ({ '@type': 'CreativeWork', name: clean(a.textContent).replace(/\s*\(opens in a new tab\)$/i, ''), url: a.href }))
+    // A link row also holds the site's name and an arrow: cite its label only.
+    .map((a) => ({ '@type': 'CreativeWork', name: clean((a.querySelector('.link-row-label') || a).textContent).replace(/\s*\(opens in a new tab\)$/i, ''), url: a.href }))
     .filter((c, i, all) => all.findIndex((x) => x.url === c.url) === i);
 
   const webpage = {

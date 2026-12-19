@@ -4,9 +4,14 @@
   "summary": "Gloucester City Council's bereavement services. We run Gloucester Crematorium, Coney Hill Cemetery and Gloucester Old Cemetery. This site explains arranging a funeral, cremation, burial, memorials, fees, forms, visiting the sites and support after a death.",
   "defaultImage": "img/chapel-entrance.jpg",
   "council": {
-    "id": "https://www.gloucester.gov.uk/#organization",
+    "_readme": "The council's @id is shared by every council site (the careers site uses it too), so search engines and AI tools can tell they describe one organisation. Keep it the same everywhere.",
+    "id": "https://www.gloucester.gov.uk/#organisation",
     "name": "Gloucester City Council",
-    "url": "https://www.gloucester.gov.uk"
+    "url": "https://www.gloucester.gov.uk",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q28401303",
+      "https://en.wikipedia.org/wiki/Gloucester_City_Council"
+    ]
   },
   "organisation": {
     "name": "Gloucester Bereavement Services",

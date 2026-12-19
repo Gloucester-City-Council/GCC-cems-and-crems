@@ -1,6 +1,6 @@
 {
   "_readme": "Built by scripts/build-meta.mjs. A page's dateModified changes only when its content fingerprint does. Commit this file.",
-  "release": "2026-12-17.94add3ada1",
+  "release": "2026-12-17.b9fb41a39a",
   "pages": {
     "/": {
       "fingerprint": "sha256:7287f1dcd89898e99a6df91c045bdf882db7356d4665003c0b78c23691fe9801",
